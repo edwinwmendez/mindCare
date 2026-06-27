@@ -1,0 +1,959 @@
+﻿37043 (1MB) TALL DE PROY 2-ING SIST E INFO (ASUC01585)
+Asistentes
+ALEJANDRO ANTONIO DE LA CRUZ CHARUN, ALONSO JENCO MENDOZA SOTO, ANDRE GABRIEL SERRANO VALENZA, BERTA QUINTO TAIPE, CARLOS ALBERTO ANGULO NIQUEN, CHRISTIAN EDUARDO ANCI PINTO, DANIEL MARCOS CHUMBIPUMA CABREJOS, DAVID LETONA RICRA, EDWIN WILSON MIRANDA PALOMINO, ELADIO JORGE ZERPA ORTEGA, IOMAR DAVID MACURI SANCHEZ, JESUS ENRIQUE GUERRERO PERALTA, JHON ANGEL AGUILAR TARQUI, JHONATAN EDSON HUAMANLAZO VILCHEZ, JHONY TAYPE SOTO, JUNIOR ABRAHAN LAURENTE ALARCON, LEONEL BORIS GONZALES PENAREZ, Sandra Analia Wong Durand, VICTOR FERNANDO MASIAS BACA, WASHINGTON OLARTE VELASQUEZ, YHON ELVIS QUISPE SANTOS
+Transcripción
+Sandra Analia Wong Durand: Hola, chicos.
+Sandra Analia Wong Durand: ¿Qué tal?
+Sandra Analia Wong Durand: Vamos unos minutos, por favor, hasta que se terminen de de sumar sus compañeros.
+00:05:00
+Sandra Analia Wong Durand: Muy bien, chicos, muy buenas noches con todos.
+Sandra Analia Wong Durand: Vamos a dar inicio a la sesión del día de hoy.
+Sandra Analia Wong Durand: Eh, vamos a hablar un poquito de los términos de usabilidad, esos conceptos de UX UI, que en este caso se se vienen viendo dentro de las organizaciones, ¿vale?
+Sandra Analia Wong Durand: Muy bien, dentro del proceso, en este caso de de la experiencia de usuario como tal, vamos a ver que, bueno, tenemos dos conceptos, ¿no?
+00:10:00
+Sandra Analia Wong Durand: En este caso, que es el UEC y el Uy, ¿no?
+Sandra Analia Wong Durand: En este caso, la experiencia de usuario eh se define como la sensación de sentimiento, ¿no?
+Sandra Analia Wong Durand: Eh, respuesta emocional, por llamar de alguna manera, valoración.
+Sandra Analia Wong Durand: satisfacción del usuario, ¿no?, respecto a un producto o servicio como tal, ¿no?
+Sandra Analia Wong Durand: El resultado de esta interacción eh se va a dar, obviamente, con el producto y la interacción, en este caso con el proveedor, ¿vale?
+Sandra Analia Wong Durand: Eh, en ese sentido tenemos pues aquí el concepto del UX, ¿no?
+Sandra Analia Wong Durand: Y como tal dentro del proceso vamos a evaluar eh bueno, la experiencia que ocurre cuando hay un proceso de interacción con un producto o servicio, sea este digital o no, porque nosotros hablamos en este caso de un contexto de experiencia,
+Sandra Analia Wong Durand: ¿no?
+Sandra Analia Wong Durand: Hoy en día en los restaurantes, por ejemplo, ¿no?
+Sandra Analia Wong Durand: Cuando van a donde Gastón, este, van ahí a a los restaurantes estos que que eh que son representantes del país, dicen, pues no vamos a vivir las experiencias, ¿no?
+Sandra Analia Wong Durand: El comer es una experiencia hoy en día.
+Sandra Analia Wong Durand: Entonces hablamos de forma general de un grado de experiencia que se da.
+Sandra Analia Wong Durand: Y lo mismo va a pasar en este caso con el contexto de interacción con el desarrollo del software, ¿vale?
+Sandra Analia Wong Durand: También hay un proceso de experiencia.
+Sandra Analia Wong Durand: En este caso, los diseñadores UX van a ser los encargados de hacer pues los productos fáciles, intuitivos, accesibles y valiosos.
+Sandra Analia Wong Durand: ¿Okay?
+Sandra Analia Wong Durand: Eh, básicamente para que puedan como tal eh puedan trabajarse y de alguna manera pues las personas que van a interactuar con el software tengan una grata experiencia, ¿no?
+Sandra Analia Wong Durand: Por eso que hoy en día se habla pues de de este manual de identidad que en las organizaciones como tal se maneja y se maneja obviamente eh de manera que se homologan, ¿no?
+Sandra Analia Wong Durand: por ejemplo, los logos, la papelería, los comunicados, los correos, los software en general de la organización.
+Sandra Analia Wong Durand: Entonces, el monal de identidad corporativa es una herramienta que de alguna manera va a permitir que las organizaciones como tal puedan, ¿no?, puedan en este caso proponer este un único estándar de utilización a nivel de marca, ¿vale?
+Sandra Analia Wong Durand: Entonces, eh de eso se encargan los diseñadores, profesora, que solamente son los de Sófon, ¿no?
+Sandra Analia Wong Durand: Obviamente que no.
+Sandra Analia Wong Durand: Eh, hay un en este caso un conjunto obviamente de de actividades que se van a ir trabajando.
+Sandra Analia Wong Durand: Eh, en este caso, la experiencia de usuario de todas maneras se va a ver influenciada, ¿no?, eh por expectativas y experiencias previas, ¿no?
+Sandra Analia Wong Durand: Cuando nosotros decimos, "Oye, este, ¿qué te gusta de pronto de un celular? ¿Qué podrían decir ustedes?
+Sandra Analia Wong Durand: ¿Qué les gusta de un celular cuando van a comprar un celular?
+Sandra Analia Wong Durand: ¿Qué qué es lo que rescatan de un celular o buscan?
+Sandra Analia Wong Durand: ¿Qué experiencia quieren tener con ese celular?
+Sandra Analia Wong Durand: Cuéntenme, chicos.
+Sandra Analia Wong Durand: Nada.
+Sandra Analia Wong Durand: Ahí me comentan, por favor.
+Sandra Analia Wong Durand: Un buen procesador y memoria.
+Sandra Analia Wong Durand: Muy bien.
+Sandra Analia Wong Durand: Para el rendimiento.
+Sandra Analia Wong Durand: ¿Qué más?
+Sandra Analia Wong Durand: ¿Qué más?
+Sandra Analia Wong Durand: Batería larga duración.
+Sandra Analia Wong Durand: Muy bien.
+Sandra Analia Wong Durand: Entonces, hay expectativas, ¿no es cierto?
+Sandra Analia Wong Durand: Hay expectativas en este caso que que se requiere en relación a a lo que nosotros vamos a utilizar o a esa interacción que vamos a tener, ¿no?
+Sandra Analia Wong Durand: Eh, definitivamente es un contexto de de un manejo multidisciplinario porque no solamente hablamos del software, hablamos de muchos aspectos de nuestra vida.
+Sandra Analia Wong Durand: eh ofrece una perspectiva más amplia, inclusiva acerca del uso y consumo de productos y bueno, hace especial el énfasis en crear servicios o productos que sean útiles y sobre todo valiosos, ¿no?, dentro del proceso, ¿no?
+Sandra Analia Wong Durand: Y obviamente fáciles también de utilizar, ¿no?
+Sandra Analia Wong Durand: Porque obviamente también eso es algo que que va a ir muy de la mano, ¿no?
+Sandra Analia Wong Durand: Entonces eh la experiencia de usuario puede ser tanto positiva como negativa.
+Sandra Analia Wong Durand: positiva, obviamente se orienta a la retención de usuarios, a ganar más usuarios, a incrementar de cuanto el contexto de ventas, disminuir costos y mejorar posen de marca, ¿no?
+Sandra Analia Wong Durand: En el contexto de experiencia negativa vamos a hablar de la pérdida obviamente de usuarios, eh aumentar en este caso los costos probablemente a nivel de organización y empeorar la imagen de marca, ¿no?
+Sandra Analia Wong Durand: dentro del contexto de experiencia, bueno, les hablaba del contexto de celular, de pronto el proceso de la experiencia de compra, que es otro tipo de experiencia que podríamos tener, el hecho de tener una atención de pronto en un contexto médico o el ir en este caso a un
+00:15:00
+Sandra Analia Wong Durand: restaurant bonito, ¿no?, en donde veamos pues toda una temática, ¿no?, que de alguna manera nos va a ayudar a ver las cosas de una manera distinta, ¿no?
+Sandra Analia Wong Durand: En este caso, la experiencia puede ser positiva o negativa, es algo que nosotros dijimos, pero dentro de los de las de las de pronto las experiencias que nosotros tenemos, vamos a darnos cuenta pues que hay cosas que eh que no tienen muchas veces ni pies ni cabeza,
+Sandra Analia Wong Durand: ¿no?
+Sandra Analia Wong Durand: Porque porque probablemente en el diseño, por ejemplo, acá dice centrado, ¿no?
+Sandra Analia Wong Durand: mi cursor acá dice centrado, ¿no?
+Sandra Analia Wong Durand: En esta parte de aquí que está embarcada y en la parte de aquí, bueno, debería ser, ¿no?, de esta forma, ¿no?
+Sandra Analia Wong Durand: Debería ser de esta forma.
+Sandra Analia Wong Durand: Entonces, eh como que no no cuadra ese centro, ¿no?
+Sandra Analia Wong Durand: Como que estaba a un lado.
+Sandra Analia Wong Durand: Entonces, por ejemplo, eso puede dejar o dar una mala experiencia o una experiencia negativa.
+Sandra Analia Wong Durand: Por otro lado, la experiencia como tal va a reflejarse en experiencia muchas veces de vida, ¿vale?
+Sandra Analia Wong Durand: y va a ir a través del tiempo teniendo pues una eh un traspaso al ámbito digital, ¿no?
+Sandra Analia Wong Durand: Tal es el caso de los tiquetes de avión, ¿no?, que antes pues eran de esta forma, ¿no?
+Sandra Analia Wong Durand: Eh, bueno, se mejoraron en ese caso el diseño, ¿no?
+Sandra Analia Wong Durand: Y hoy en día estamos hablando de plataformas digitales en donde vamos a tener nuestro famoso checking, ¿no?
+Sandra Analia Wong Durand: Entonces, dentro del manejo de experiencia de usuario, vamos a ver de que realmente pues a través del tiempo también las cosas obviamente tienden a evolucionar, tienden a mejorar y muchas veces hay un contraste con el contexto digital, ¿okay?
+Sandra Analia Wong Durand: A esto le llamamos la las famosas metáforas, ¿okay?
+Sandra Analia Wong Durand: las metáforas de vida, porque yo empiezo a, o sea, tengo una costumbre, obviamente durante muchos años probablemente, pero ahora tengo que pasar esa buena experiencia a un contexto digital, ¿no?
+Sandra Analia Wong Durand: Un contexto diferenciado, de automatizado, que es algo que realmente eh se hacen en frente a muchos de los procesos que hoy en día dentro de las organizaciones se viene trabajando, ¿no?
+Sandra Analia Wong Durand: Entonces, dentro del contexto vamos a ver pues que la mejor experiencia de usuario de alguna manera va a traer consigo no solamente un contexto de un bonito diseño, sino obviamente también un contexto de automatización, ¿no?
+Sandra Analia Wong Durand: Un contexto de accesibilidad y obviamente hoy en día pues que hablamos de los términos ecológicos que también muchas de las organizaciones también eh el contexto de responsabilidad social también lo contemplan como parte de su proceso, ¿vale?
+Sandra Analia Wong Durand: Entonces, ¿qué es la experiencia de usuario finalmente?
+Sandra Analia Wong Durand: Bueno, podríamos definir que la experiencia de usuario como tal es la sensación, sentimiento, respuesta emocional, ¿no?
+Sandra Analia Wong Durand: Valoración y satisfacción del usuario respecto a un producto o servicio, ¿vale?
+Sandra Analia Wong Durand: El resultado de la interacción con el producto y la intervención con su proveedor, ¿vale?
+Sandra Analia Wong Durand: Y el diseño de la experiencia de usuario vendría a ser pues el proceso que utilizan los equipos de diseño para crear productos que brinden experiencias significativas, ¿no?, y relevantes a los usuarios.
+Sandra Analia Wong Durand: Esto implica el diseño de todo el proceso del producto, incluido los aspectos marca, diseño, usabilidad, función, entre otros.
+Sandra Analia Wong Durand: Profesora, yo voy a ser ingeniero de sistemas, no soy diseñador.
+Sandra Analia Wong Durand: Probablemente eso te pase, ¿no?
+Sandra Analia Wong Durand: Entonces, pero ¿qué sucede?
+Sandra Analia Wong Durand: No hay hay algunas actividades que se van traslapando porque en el día a día muchas de las veces nos toca también ser diseñadores, no hay organizaciones que no tienen manuales de identidad corporativa y te dicen, "Oye, hazme una propuesta,
+Sandra Analia Wong Durand: ¿no?
+Sandra Analia Wong Durand: Una propuesta de desarrollo." Y bueno,
+Sandra Analia Wong Durand: nos va a tocar en este caso proponer una interfaz y ponerle incluso la paleta de colores, ¿no?
+Sandra Analia Wong Durand: rojo, amarillo, eh a la que finalmente podría ser en el futuro incluso la identidad corporativa, la organización, ¿no?
+Sandra Analia Wong Durand: Entonces nos va a tocar en algunas ocasiones.
+Sandra Analia Wong Durand: Ahora, si la organización como tal tiene un pool de diseñadores, ellos serán los que enmarquen en este caso la identidad corporativa.
+Sandra Analia Wong Durand: Muchas de las veces nos toca también a nosotros eh dar ese granito de arena, ¿no?
+Sandra Analia Wong Durand: Entonces, vamos a ver aquí, miren, eh en este en esta actividad, por ejemplo, ¿no?
+Sandra Analia Wong Durand: Teníamos como especificación de usuario, ¿no?
+Sandra Analia Wong Durand: Porque muchas de esas especificaciones de usuario también son eh medias extrañas, ¿no?
+Sandra Analia Wong Durand: Dicen, "Quiero que mis correos lleguen al móvil como llegan al y que me lleguen los mensajes de alerta como WhatsApp. Vale,
+Sandra Analia Wong Durand: entonces dentro de este proceso un poco lo que lo que se trabajó con esta especificación de usuario, eh en principio, bueno, se se trabajó para la SUNAT y empezamos a ver en este caso el manual de identidad corporativa,
+00:20:00
+Sandra Analia Wong Durand: ¿no?
+Sandra Analia Wong Durand: Eh, era un proyecto que de alguna manera pues nos enmarcaba ese proceso de desarrollo.
+Sandra Analia Wong Durand: Eh, vimos también los estándares para el desarrollo de aplicaciones responsivas, ¿no?
+Sandra Analia Wong Durand: Porque obviamente hay que ver porque esto lo querían trabajar en un mobile, eh, y bueno, para ello teníamos que haber pues porque ellos tenían una aplicación híbrida, ¿no?
+Sandra Analia Wong Durand: Eh, se trabaja en este caso de modo monocromático en principio para poder establecer un contexto de manejo de diseño.
+Sandra Analia Wong Durand: Ya este contexto de manejo de diseño nos va a permitir a nosotros poder evaluar como tal cómo es que va a darse incluso el movimiento, la forma, ¿no?, de lo que se va a visualizar a nivel de la pantalla,
+Sandra Analia Wong Durand: ¿vale?
+Sandra Analia Wong Durand: Luego de ello, pues trabajamos el contexto de color dentro de las eh de las pantallas y adicionalmente el contexto de iconografía, ¿vale?
+Sandra Analia Wong Durand: Iconografía que está aquí, que era también algo que como tal los usuarios querían pues tener algo un poco más personalizado, ¿vale?
+Sandra Analia Wong Durand: También el contexto iconografía.
+Sandra Analia Wong Durand: Finalmente, pues el usuario eh recordemos que al comienzo pues nos decía como el WhatsApp con el OLOK, pero finalmente se quedó con la forma del Gmail, ¿no?, que tiene esta opción de entrada de salida de en este caso los mensajes importantes
+Sandra Analia Wong Durand: y obviamente luego deja aquí el el mensaje visual mayor.
+Sandra Analia Wong Durand: Entonces eh finalmente el usuario pues también lo había visto en su exploración obviamente de vista.
+Sandra Analia Wong Durand: Por eso les digo que el tema de experiencia muchas veces también juega a favor y en este caso pues eh desarrolló como tal eh pidió, ¿no?, que se hiciera una prueba también con eso, ¿no?
+Sandra Analia Wong Durand: Eh, luego de ello pues eh se trabajó y se indexó propiamente todo el proyecto a la aplicación propiamente de la SUNAT, ¿no?, que hoy en día es el contexto de las notificaciones electrónicas.
+Sandra Analia Wong Durand: Entonces, ¿a qué vamos con este proceso?
+Sandra Analia Wong Durand: que dentro del manejo de de aplicaciones como tal, vamos a ver eh que muchas veces eh este proceso inicial es necesario, ¿no?
+Sandra Analia Wong Durand: Los usuarios se emocionan cuando ven el proceso de inicio o de diseño de su aplicación.
+Sandra Analia Wong Durand: mucha para este ejemplo este nosotros vemos personal de diseño exclusivo, ¿no?
+Sandra Analia Wong Durand: Trabajando 4 meses solamente en el contexto de manejo de diseño.
+Sandra Analia Wong Durand: Profesor, el contexto de diseño puede ser extenso?
+Sandra Analia Wong Durand: Sí, puede ser extenso, ¿no?
+Sandra Analia Wong Durand: Porque muchas veces va a depender también del usuario y la necesidad que el usuario tenga, ¿no?
+Sandra Analia Wong Durand: Como le digo, se trabaja en primero monocromático, luego pasamos al grado de color y luego, bueno, vamos viendo los detallitos, ¿no?
+Sandra Analia Wong Durand: Como en este caso son los iconos y se va trabajando en este caso incluso la redacción de textos, cómo se va a trabajar cada etapa de lo que va a precisarse en la pantalla y los grados de movimiento que como
+Sandra Analia Wong Durand: tal se dan.
+Sandra Analia Wong Durand: Eso es diseño.
+Sandra Analia Wong Durand: Y ahí eh ya salimos un poquito del contexto específico del de lo que es este en este caso el diseño como tal, sino también incluso eh hay un mix, ¿no?, con el contexto y manejo de la aplicación.
+Sandra Analia Wong Durand: Entonces, así no seas tu diseñador, nos va a tocar muchas veces hacer una una en este caso presentación, ¿no?, de interfaces y de movimiento del manejo de las interfaces en relación a lo que nosotros estamos proponiendo.
+Sandra Analia Wong Durand: Eh, muchas de las veces, por ejemplo, en estos proyectos, esto fue uno de los primeros proyectos que se hizo con UXUI, eh, pero en este caso en los siguientes proyectos, por ejemplo, el diseño ya lo proponían los propios analistas,
+Sandra Analia Wong Durand: ¿no?
+Sandra Analia Wong Durand: Entonces, con eso de alguna manera se ganaba un poco más de tiempo, pero habían usuarios que sí solicitaban explícitamente eh tener una etapa de diseño preliminar en donde ellos participaran, ¿no?
+Sandra Analia Wong Durand: Que obviamente es mucho más rico dentro de la interacción, pero sí pues puede ser muchas veces mucho más costoso también, ¿no?
+Sandra Analia Wong Durand: El hecho de poder trabajar con los usuarios ahí al costado.
+Sandra Analia Wong Durand: Entonces, dentro del contexto de manejo pues de de la experiencia de usuario, vamos a ver pues que hay diferentes tipos de profesiones, ¿no?
+Sandra Analia Wong Durand: El concepto de manejo de diseño visual, ¿no?
+Sandra Analia Wong Durand: el manejo de diseño de la interacción, ¿no?
+Sandra Analia Wong Durand: La investigación propiamente el usuario, cómo es el usuario, qué cosa le gusta, qué cosa no le gusta, que no, qué conoce, que no conoce.
+Sandra Analia Wong Durand: Por ejemplo, este usuario nos hablaba, oye, yo quiero como el principio se maquetó todo pareció al block y después dijo, "Oye, ¿sabes qué? Una reunión llegó y dijo,
+Sandra Analia Wong Durand: "He visto el Gmail, tiene otro comportamiento, me gustaría que sea de esa forma." ¿Pueden hacerlo?
+Sandra Analia Wong Durand: Sí, obvio podemos hacerlo, ¿no?
+Sandra Analia Wong Durand: Porque nosotros igual pues cobrábamos, así que normal, igualito podíamos seguir trabajando.
+Sandra Analia Wong Durand: Este y bueno, nos pidió que hiciéramos en este caso otra maquetación orientada al contexto de manejo de email.
+Sandra Analia Wong Durand: Luego dijo, "Mira, si es que yo no quiero tener los iconos así, quiero porque obviamente se le presenta una paleta de iconos, se trabaja con los iconos del del manual de identidad corporativa, en este caso, eh, no había mucho detalle.
+00:25:00
+Sandra Analia Wong Durand: Eh, se afinaron algunos algunos iconos como tal y se colocaron dentro del proceso.
+Sandra Analia Wong Durand: Entonces, vamos a ver que también ahí nos va a tocar pues algo de desarrollo dentro del proceso.
+Sandra Analia Wong Durand: ¿Okay?
+Sandra Analia Wong Durand: Entonces, vamos a ir de lo concreto a lo abstracto.
+Sandra Analia Wong Durand: En este caso, eh cuando hablamos de un diseño visual, ¿no?
+Sandra Analia Wong Durand: Un manejo de interfaces, aquí estamos nosotros, el diseño de la interacción, ¿no?
+Sandra Analia Wong Durand: Vamos acá, acá, acá, ¿no?
+Sandra Analia Wong Durand: Acá y aquí el diseño de la experiencia como tal, ¿no?
+Sandra Analia Wong Durand: Que es algo que en este caso se va a ir trabajando en el contexto de manejo de diseño de interfaz.
+Sandra Analia Wong Durand: Este es el proceso, dice, de los diseñadores para crear interfaces en software y se centran en la experiencia o en el estilo.
+Sandra Analia Wong Durand: Dice, no se acuerdan que nosotros hablábamos de manual identidad corporativa y al comienzo les mostré los iconos, les mostré en este caso los tipos de letra.
+Sandra Analia Wong Durand: Bueno, es mucho más fácil cuando tenemos un manual de identidad corporativa.
+Sandra Analia Wong Durand: Si la organización no tiene un manual de identidad corporativa, sí estamos un poco complicados porque vamos a tener que proponerlo, pero si en este caso hubiera, vamos a tomarlo como referencia.
+Sandra Analia Wong Durand: ¿Okay?
+Sandra Analia Wong Durand: Eh, bueno, vamos a ir trabajando entonces eh el diseño de interfaces, ¿no?, que es un poquito lo que eh vamos a ver como en este caso va a presentarse ese software y bueno, cuál va a ser el estilo.
+Sandra Analia Wong Durand: Eh, la idea es que obviamente se pueda comunicar bien dice acá los valores de marca, ¿no?
+Sandra Analia Wong Durand: Muchas veces las organizaciones como tal obviamente buscan eso, ¿no?
+Sandra Analia Wong Durand: Por lo tanto, ¿por qué?
+Sandra Analia Wong Durand: Porque hoy en día incluso los software o las aplicaciones son la cara visible de la organización, ¿no?
+Sandra Analia Wong Durand: Entonces es necesario que dentro de este proceso también se considere eh el contexto de marca y el valor sobre todo que se le da, ¿no?
+Sandra Analia Wong Durand: Por eso que hablamos del concepto de manejo de iconos.
+Sandra Analia Wong Durand: Oye, no, mira, ¿sabes qué?
+Sandra Analia Wong Durand: vas a usar este icono para todas las aplicaciones, ¿no?
+Sandra Analia Wong Durand: Perdón, este icono es este logo, ¿no?
+Sandra Analia Wong Durand: Este logotipo para todas las todas las aplicaciones.
+Sandra Analia Wong Durand: Y es así como van a empezar eh como tal a ir desarrollando el concepto o manejo de marca, ¿vale?
+Sandra Analia Wong Durand: Eh, por ejemplo, ¿no?
+Sandra Analia Wong Durand: Cuando nosotros hablamos de interván, ¿qué colores maneja Interván?
+Sandra Analia Wong Durand: Hm.
+Sandra Analia Wong Durand: ¿Qué colores maneja intervalo?
+Sandra Analia Wong Durand: Verde, blanco, negro, por ahí, ¿no?
+Sandra Analia Wong Durand: BCP, BCP, naranja y azul.
+Sandra Analia Wong Durand: Muy bien.
+Sandra Analia Wong Durand: Entonces, cada organización tiene también sus colores, sus colores referenciales que están asociados obviamente a su diseño.
+Sandra Analia Wong Durand: Profesora, ¿esto va contrarrestar el contexto de manejo emocional?
+Sandra Analia Wong Durand: Sí, aunque ustedes no lo crean, aunque ustedes no lo crean, tiene un contexto de manejo de diseño emocional, ¿no?
+Sandra Analia Wong Durand: Detrás el por qué coloco este color de contraste, ¿no?
+Sandra Analia Wong Durand: Dentro de las organizaciones.
+Sandra Analia Wong Durand: Eh, generalmente pues se pone un color mucho más este más fuerte, uno más bajo, ¿no?
+Sandra Analia Wong Durand: que de modo que sea un tanto representativo para la para la organización como tal, pero si tiene un contexto y una explicación el por qué se le pone la teoría de colores en la psicología.
+Sandra Analia Wong Durand: Muy bien.
+Sandra Analia Wong Durand: Correcto.
+Sandra Analia Wong Durand: Entonces, hay un contexto específico dentro del proceso.
+Sandra Analia Wong Durand: Vale.
+Sandra Analia Wong Durand: Ay, me fue, me fue mucho.
+Sandra Analia Wong Durand: Un ratito, un ratito, por favor.
+Sandra Analia Wong Durand: Yeah.
+Sandra Analia Wong Durand: Bien, dentro del proceso entonces tenemos el diseño e interacción, obviamente en donde vamos a ver adicionalmente el contexto de interfaces, el comportamiento obviamente y la interactividad que van a tener las diferentes pantallas, ¿okay?
+Sandra Analia Wong Durand: En este caso eh vamos a evaluar eh la relación que tienen obviamente entre pantalla y pantalla, un poquito evaluar el camino, ¿no?
+Sandra Analia Wong Durand: ¿Cuál es el tipo de uso o proceso que se le da en este caso a las aplicaciones como tal, ¿no?
+Sandra Analia Wong Durand: Eh, cómo es que incluso tiene que ver mucho esto con el contexto del proceso de de del usuario, ¿no?
+00:30:00
+Sandra Analia Wong Durand: Entonces, vamos a ver aquí los diferentes pues este ahí están las interfaces con los emoticones, ¿no?
+Sandra Analia Wong Durand: la pantalla, ¿no?
+Sandra Analia Wong Durand: En este caso vamos a a crear una tarea, ¿no?
+Sandra Analia Wong Durand: Y cómo cómo es el proceso, ¿no?
+Sandra Analia Wong Durand: Propiamente de las actividades dentro de las organizaciones, ¿vale?
+Sandra Analia Wong Durand: Entonces, el título, ¿no?
+Sandra Analia Wong Durand: La asignación, la fecha, los detalles y obviamente los bocones, ¿no?
+Sandra Analia Wong Durand: Son temas que que se van a ir considerando, ¿vale?
+Sandra Analia Wong Durand: Eh, bueno, ahí tenemos también contexto de interacción.
+Sandra Analia Wong Durand: Vamos a ver eh también incluso, ¿no?, si hablamos por ejemplo de los temas táctiles dentro de las aplicaciones, vamos a ver también que aquí hay un manejo específico de cómo yo voy a interactuar mediante, en este caso, las manos con las tablets,
+Sandra Analia Wong Durand: ¿no?
+Sandra Analia Wong Durand: Con las tablets para poder en este caso determinar eh diferentes acciones como tal dentro de la aplicación.
+Sandra Analia Wong Durand: Entonces, eso también es otro otro manejo que que se va a ir dando dentro del proceso de desarrollo, ¿no?
+Sandra Analia Wong Durand: Manejo de interfaces hoy en día también, porque hay tantas pantallas táctiles que obviamente eh tienes que conocer un poco también de este manejo de de teoría que se da, ¿no?
+Sandra Analia Wong Durand: Entonces, vamos a ver que es lo que sucede en la interfaz y obviamente vamos a ver cómo es que esto se ve, se va a ver a nivel de frontend y obviamente también cómo es que el usuario como tal lo
+Sandra Analia Wong Durand: percibe, ¿no?
+Sandra Analia Wong Durand: ¿Cuál es la percepción en este caso del usuario en relación al uso propiamente de la de la aplicación, ¿vale?
+Sandra Analia Wong Durand: respecto a la usabilidad, que es otro concepto que también sea se hace mucha muchos de ustedes me han puesto que sea usable, ¿no?
+Sandra Analia Wong Durand: Que sea usable tiene que ver en este caso con la calidad de uso, ¿no?
+Sandra Analia Wong Durand: De en este caso o facilidad de uso respecto a bueno, obviamente eh cualquier producto o servicio como tal, ¿no?
+Sandra Analia Wong Durand: Se evalúa en ese sentido el grado de eficacia, eficiencia y satisfacción del usuario, en este caso en relación al uso, ¿no?, de este producto o servicio, ¿no?, que es lo que yo realmente quiero.
+Sandra Analia Wong Durand: Por lo tanto, dentro del contexto de manejo eh de desarrollo web o mobile, el concepto de usabilidad es una disciplina que va a estudiar como tal la forma de diseñar sitios web, ¿okay?, apps, entre otros, ¿no?
+Sandra Analia Wong Durand: Para que los usuarios puedan interactuar con ellos lo más fácil, cómoda e intuitivamente posible, ¿no?
+Sandra Analia Wong Durand: La mejor forma de crear un sitio web usable es realizando un diseño centrado en el usuario, ¿no?
+Sandra Analia Wong Durand: Diseñando por y para él, es decir, ¿qué es lo que el usuario necesita, ¿no?
+Sandra Analia Wong Durand: Muchas veces decimos, "Oye, pero ¿qué qué necesitará ese usuario?" Bueno,
+Sandra Analia Wong Durand: hay hay técnicas obviamente que utilizamos dentro de este proceso, ¿no?, que son el empat, el user persona, ¿no?, que vamos a ir detallando ahí qué es lo que necesita, cuáles son los usuarios que yo realmente quiero.
+Sandra Analia Wong Durand: No es lo mismo, no es lo mismo desarrollar un software para niños, ¿okay?, que no saben eh en ese caso leer muchas veces ni hablar, eh, que desarrollar un software para personas pues de la tercera edad.
+Sandra Analia Wong Durand: son contextos totalmente distintos, ¿no?
+Sandra Analia Wong Durand: En el caso de los niños, yo de pronto voy a desarrollar un software mucho más este colorido, de pronto un software de pronto con música, con sonidos, ¿no?
+Sandra Analia Wong Durand: Eh, de pronto que con botones para que el niño pues pueda interactuar.
+Sandra Analia Wong Durand: Mientras que en el caso de de los software para personas de la tercera edad, para empezar la letra tiene que ser mucho más grande, ¿no?
+Sandra Analia Wong Durand: pantallas muy específicas dentro del proceso para que en este caso se pueda trabajar o puede haber un grado de entendimiento en el caso de las personas de la tercera edad, ¿no?
+Sandra Analia Wong Durand: Tiene que ser mucho más eh digerible, mucho más fácil, ¿no?
+Sandra Analia Wong Durand: Mucho más rápida la la interacción y toma de decisión, incluso, ¿no?
+Sandra Analia Wong Durand: muchas veces pone botones sí, no, continuar y y no se le da mucha opción en este caso al usuario para que pueda eh no en este caso que tenga la facilidad sobre todo para poder desarrollar los trámites o algo que quiera hacer con la aplicación,
+Sandra Analia Wong Durand: ¿no?
+Sandra Analia Wong Durand: Porque muchas veces si lo ve complejo, ve muchos botones, mucha información, dice, "Uy, no, yo no, no lo puedo hacer." Entonces,
+Sandra Analia Wong Durand: hay formas diferentes, ¿no?, de percepción en relación de los usuarios.
+Sandra Analia Wong Durand: Aquí tenemos pues un ejemplo como Shopify, ¿no?
+Sandra Analia Wong Durand: E en la en la aplicación Amazon, que también no eh se caracteriza mucho Amazon por el contexto de la de la pantalla blanca, ¿no?
+00:35:00
+Sandra Analia Wong Durand: Dice, "¿Por qué no tiene diseño la pantalla de Amazon? ¿Por qué no tiene color?" Y eso básicamente es porque obviamente ellos lo que buscan dentro de
+Sandra Analia Wong Durand: su proceso es que el usuario al momento de ver la aplicación se centre en el producto.
+Sandra Analia Wong Durand: Okay.
+Sandra Analia Wong Durand: Inmediatamente no me importa que vea el diseño de mi pantalla, yo lo que quiero es que se centre en el producto, ¿no?
+Sandra Analia Wong Durand: En tiendas como Shopify, miren, el producto está aquí y aquí hay otro tipo de información.
+Sandra Analia Wong Durand: Entonces, el usuario empieza a distraerse propiamente, viendo, leyendo previamente, en lugar de ver directamente el contexto de manejo a producto.
+Sandra Analia Wong Durand: Entonces, son escenarios diferentes de percepción en relación al uso de aplicaciones como tal, ¿no?
+Sandra Analia Wong Durand: Aquí, bueno, ¿qué ventajas va a aportar un sitio web usable?
+Sandra Analia Wong Durand: Dice, no, si nosotros hablamos del contexto de usabilidad, bueno, definitivamente va a mejorar en este caso la experiencia y satisfacción de los usuarios.
+Sandra Analia Wong Durand: va a lograr un mayor una mayor comunicación y feedback con el usuario.
+Sandra Analia Wong Durand: Eh, obviamente mucho más tráfico, ¿no?, en el uso del mismo, manejo de visitas y obviamente eh una mayor utilización, ¿no?, de la aplicación.
+Sandra Analia Wong Durand: Ser más explícito.
+Sandra Analia Wong Durand: ¿Cómo se hace una página web usable?
+Sandra Analia Wong Durand: Bueno, conociendo a los usuarios, ¿no?
+Sandra Analia Wong Durand: Teniendo objetivos obviamente claros.
+Sandra Analia Wong Durand: En este caso, si nosotros podemos hacer entrevistas, podemos tener una interacción directa con el usuario, buenísimo.
+Sandra Analia Wong Durand: Y si no, bueno, como les dije, hay herramientas como el Empatimap, el User que nos van a ayudar un poquito a tener un entendimiento de cómo es nuestro usuario final, ¿okay?
+Sandra Analia Wong Durand: Hay que tener objetivos claros, un diseño simple y consistente propiamente, una navegación pues eh muy intuitiva en relación pues al uso de de aplicaciones y bueno, el contexto de accesibilidad también eso es importante eh dentro del proceso, ¿no?
+Sandra Analia Wong Durand: O sea, cuando hablamos de naveación intuitiva hablamos del proceso, obviamente que va a seguir la página, ¿no?
+Sandra Analia Wong Durand: dentro de todo, de cuál, a dónde va, dónde regresa, ¿no?
+Sandra Analia Wong Durand: Eh, el contexto de accesibilidad también, ¿no?
+Sandra Analia Wong Durand: La jerarquía visual y bueno, el diseño responsivo como tal, eh, dependiendo, obviamente, el manejo de herramientas que se utilice, ¿no?
+Sandra Analia Wong Durand: Entonces, existen múltiples abordajes, herramientas y procesos para organizar en este caso, el trabajo y para ello, pues tenemos las metodologías tradicionales, ¿no?, que ya de alguna manera nosotros la conocemos, ¿no?
+Sandra Analia Wong Durand: y la metodología áger, ¿no?
+Sandra Analia Wong Durand: Dentro del marco de metodología tradicional podemos citar un cascada y bueno, diferentes elementos que se orientan, obviamente, a poder trabajar ese desarrollo de software, ¿no?
+Sandra Analia Wong Durand: hay un tiempo mucho más eh amplio dentro del contexto de desarrollo y en ese sentido eh vamos a ver que eh el tiempo en sí que se le puede asignar a un diseño dentro de un marco tradicional pues eh pueden
+Sandra Analia Wong Durand: ser 2 meses, 3 meses, un mes, 4 meses, 5 meses y tranquilamente vamos trabajando un buen diseño.
+Sandra Analia Wong Durand: Un buen diseño, ¿okay?
+Sandra Analia Wong Durand: Mientras que en el marco ágel esto de alguna manera se estropea, ¿no?
+Sandra Analia Wong Durand: Porque eh estamos orientándonos a trabajar producto y lo máximo que vamos a tener pues son 6 semanas, o sea, no hay más que estamos hablando de mes y medio, ¿no?
+Sandra Analia Wong Durand: Si es que la organización defina que un sprint sea de 6 semanas, si no, pues estamos hablando entre dos y 4 semanas, que es el promedio de definición de un sprint.
+Sandra Analia Wong Durand: Entonces, dentro del contexto de marco de agilidad, hay otro proceso adicional que nos va a ayudar eh para poder nosotros tener en este caso la la las maquetas previas, ¿no?
+Sandra Analia Wong Durand: Vamos a trabajar con eh marcos diferenciados, ¿no?
+Sandra Analia Wong Durand: Eh, que en este caso es el design tanking, ¿vale?
+Sandra Analia Wong Durand: El designing es esa etapa preliminar que nos va a permitir poder hacer una evaluación, ¿no?, a nivel de contexto de usuario y de necesidad para poder en este caso diseñar de forma efectiva los prototipos o la maquetación
+Sandra Analia Wong Durand: de que el usuario está concibiendo en su cerebrito, ¿vale?
+Sandra Analia Wong Durand: Eh, el entrar a un contexto de manejo de marco ágil con las pantallas o prototipos ya desarrollados de por sí es un gran paso, ¿vale?
+Sandra Analia Wong Durand: Es un gran paso.
+Sandra Analia Wong Durand: Y bueno, para poder desarrollar este contexto de designing, yo me voy a tomar pues entre un tr y 5 días.
+Sandra Analia Wong Durand: Va a depender obviamente del manejo de la disponibilidad propiamente del usuario final.
+Sandra Analia Wong Durand: ¿Vale?
+Sandra Analia Wong Durand: Hasta aquí consultas, dudas, me comentan, por favor.
+Sandra Analia Wong Durand: Todo claro.
+00:40:00
+Sandra Analia Wong Durand: Muy bien.
+Sandra Analia Wong Durand: Continuamos.
+Sandra Analia Wong Durand: Entonces, bien, dentro del contexto de Marcos Ángeles, bueno, vamos a hablar de un desarrollo iterativo, ¿no?
+Sandra Analia Wong Durand: Lo cual nos va a ayudar en este caso a poder ir perfeccionando en cada una de las etapas.
+Sandra Analia Wong Durand: Obviamente hay un contexto de manejo del énfasis en la entrega de valor y en ese sentido eh bueno, el entregar pues un software atractivo al usuario va a ser ese grado de valor y obviamente que cumpla con con el manejo de estándares que ellos solicitan,
+Sandra Analia Wong Durand: ¿no?
+Sandra Analia Wong Durand: Entonces eh tener en cuenta que aquí pues hablamos de un trabajo en equipo, ¿no?
+Sandra Analia Wong Durand: Eh en donde sí de todas maneras necesitamos pues la participación de un usuario, ¿no?
+Sandra Analia Wong Durand: Y acá tenemos el designing, incluso podríamos trabajar un design spring, ¿no?
+Sandra Analia Wong Durand: Un design spring o la técnica completa del designing para poder trabajarlo, ¿no?
+Sandra Analia Wong Durand: Si dentro del proceso, bueno, en el contexto de desarrollo vamos a hablar pues del marco Scram o CBAN o más Canban también Scramb y obviamente el manejo de testeo de productos que tiene que ver con link startup o design string,
+Sandra Analia Wong Durand: ¿no?
+Sandra Analia Wong Durand: Hablando de Link Startup, la semana pasada me parece que vimos un concepto, un manejo del manejo de médicas con Link Startup, en donde en este caso se da una visualización previa, ¿no?, eh del del contexto de manejo de la de la aplicación que yo vengo desarrollando,
+Sandra Analia Wong Durand: ¿no?
+Sandra Analia Wong Durand: Entonces, no es que necesariamente yo diga, "Oye, mira, este eh vamos a colocarle ahí una métrica." Bueno,
+Sandra Analia Wong Durand: la médica está muy relacionada al contexto o manejo de usabilidad, ¿no?
+Sandra Analia Wong Durand: Se acuerdan que les decía número de usuarios registrados, número de usuarios que utilizan la aplicación, porque no es lo mismo.
+Sandra Analia Wong Durand: Yo puedo tener 500 usuarios y solamente cinco utilizan la aplicación.
+Sandra Analia Wong Durand: Entonces, podríamos decir que la aplicación realmente es una aplicación que está siendo efectiva.
+Sandra Analia Wong Durand: ¿Qué dicen?
+Sandra Analia Wong Durand: ¿Está siendo efectiva o no?
+Sandra Analia Wong Durand: Podríamos hablar de efectividad cuando solamente decimos que de 500 usuarios registrados cinco lo utilizan.
+Sandra Analia Wong Durand: Imagínense, ¿no?, en universidad, ¿no?
+Sandra Analia Wong Durand: Lanzamos la superula virtual, eh, por darse un ejemplo, ¿no?
+Sandra Analia Wong Durand: 10,000 estudiantes y solamente pues lo utilizan o acceden no frecuentemente a revisar su material.
+Sandra Analia Wong Durand: 1000 estudiantes, obviamente no hay un grado de efectividad, ¿no es cierto?
+Sandra Analia Wong Durand: Entonces, ciertamente dentro del proceso eh hay que hacer una evaluación y el proceso link startup se orienta justamente evaluar el producto en ambiente productivo y su grado de usabilidad, su grado de uso.
+Sandra Analia Wong Durand: ¿Por qué es importante el grado de uso para ellos?
+Sandra Analia Wong Durand: Porque obviamente mientras que más usuarios tenga que utilicen su aplicación, obviamente hay un contexto de mayor ingreso, ¿no?
+Sandra Analia Wong Durand: Porque obviamente ellos están haciendo una inversión, ¿okay?
+Sandra Analia Wong Durand: y al hacer una inversión están trabajando con él.
+Sandra Analia Wong Durand: Vale, hasta aquí.
+Sandra Analia Wong Durand: ¿Consas, dudas?
+Sandra Analia Wong Durand: Totalmente.
+Sandra Analia Wong Durand: Claro.
+Sandra Analia Wong Durand: Rec, recuerden, por favor, que dentro del manejo del SCRAM, eh nosotros de todas maneras tenemos que llevar a ambiente productivo un proyecto, un proyecto que se va a trabajar específicamente, ¿no?
+Sandra Analia Wong Durand: Este, o va a estar eh funcionando, ¿no?
+Sandra Analia Wong Durand: No es que yo, oye, mira, voy a hacer mi sprint y lo dejo ahí.
+Sandra Analia Wong Durand: No, tiene que haber un proyecto que realmente esté funcionando.
+Sandra Analia Wong Durand: Ese producto o ese MVP, producto mínimo viable, yo tengo que hacer que se ejecute propiamente, ¿okay?
+Sandra Analia Wong Durand: Que se ejecute y que realmente lo utilicemos, ¿vale?
+Sandra Analia Wong Durand: Y a eso nosotros le llamamos el contexto de manejo del proyecto y voy a medir justamente ese MVP porque obviamente al estar funcionando yo puedo medirlo, ¿no?
+Sandra Analia Wong Durand: Imagínense, ¿no?
+Sandra Analia Wong Durand: Yo voy a hacer un sistema de recursos humanos y empiezo por el registro de CBS, ¿no?, de las personas.
+Sandra Analia Wong Durand: Entonces, el registro de SB sería esa etapa inicial en donde yo voy a ir trabajando propiamente y luego de que estoy trabajando este proceso de de manejo de registro de CBS, eh yo tengo que evaluar si realmente pues está teniendo acogida o no.
+Sandra Analia Wong Durand: Yo puedo lanzar mi página y mira, sabes que me llegan 10 CBS y yo de pronto mi meta era que pues que lleguen 1000 CBS, ¿no?
+Sandra Analia Wong Durand: En un método tradicional de pronto llegan 1000 CBS al día cuando sale un cargo eh y solamente llegan 10. Entonces algo está pasando con la aplicación que no está siendo efectivo, ¿vale?
+00:45:00
+Sandra Analia Wong Durand: No hay un grado de efectividad en su uso sobre todo.
+Sandra Analia Wong Durand: ¿Vale?
+Sandra Analia Wong Durand: Eh, muy bien.
+Sandra Analia Wong Durand: Entonces, vamos a ¿Qué horas son?
+Sandra Analia Wong Durand: Ya son 91. Vamos a darnos unos 10 minutitos de v, chicos, eh, y vamos a retornar para evaluar sus trabajos, ya para que no se nos vaya a ir el tiempo.
+Sandra Analia Wong Durand: Ya vamos a ir evaluando.
+Sandra Analia Wong Durand: Entonces, cada grupo se va preparando, por favor, con sus avances para ir revisándolos, ¿vale?
+Sandra Analia Wong Durand: Entonces, vamos a dar 10 minutos para que son 916 y 10 minutitos para que ustedes puedan este revisar y bueno, ir ir colocando la información que que han desarrollado.
+Sandra Analia Wong Durand: ¿Vale?
+Sandra Analia Wong Durand: Gracias.
+Sandra Analia Wong Durand: M.
+ANDRE GABRIEL SERRANO VALENZA: M.
+00:55:00
+Sandra Analia Wong Durand: Bien, chicos, vamos retomando, por favor, se van alistando.
+Sandra Analia Wong Durand: Ahora voy llamando por grupo ya y ahí me indican este cómo van avanzando.
+Sandra Analia Wong Durand: Ya vamos a hacer esta es la primera presentación de avance proyecto.
+Sandra Analia Wong Durand: Vamos con el NRC 37042. Vamos con el grupo uno.
+Sandra Analia Wong Durand: Tengo a Andrés Serrano, Eladio Serpa, Brian Hamán Yomar Macuri, Daniel Chumbipuma, Cristian Hamaní y David Letona.
+Sandra Analia Wong Durand: Tenemos presentación.
+Sandra Analia Wong Durand: Re acordar que cada presentación vale dos puntos del trabajo final por si acaso.
+Sandra Analia Wong Durand: Ya.
+Sandra Analia Wong Durand: Entonces vamos a poner acá esta es la presentación del 18 de junio.
+Sandra Analia Wong Durand: Presentar.
+Sandra Analia Wong Durand: Vamos con el segundo grupo.
+Sandra Analia Wong Durand: Eh, tengo a Laurente, Alarcón, Villar, Segura, Macías, Pinedo, Mamani, Aldana, Quito.
+Sandra Analia Wong Durand: A ver, ¿está alguien?
+Sandra Analia Wong Durand: Tampoco grupo dos me presentaron también.
+Sandra Analia Wong Durand: Vamos con grupo tres.
+Sandra Analia Wong Durand: Aldana Quinto, Yucra, Aratea, Quispe, Medrano, Álvarez.
+Sandra Analia Wong Durand: Tampoco hay nadie.
+Sandra Analia Wong Durand: No presentar.
+Sandra Analia Wong Durand: Grupo cuatro, piiri, Aguilar, An, Angulo, Aquino, Cabanñas, Cahuana.
+Sandra Analia Wong Durand: Tampoco.
+Sandra Analia Wong Durand: Grupo 5, Castilla, González, Amado, Quispe, Mamá, Casano, Hamalazo.
+01:00:00
+Sandra Analia Wong Durand: Tampoco.
+Sandra Analia Wong Durand: Uy, se no han avanzado nada.
+Sandra Analia Wong Durand: A ver, ¿quién me sorprende?
+JHONATAN EDSON HUAMANLAZO VILCHEZ: Docente, buenas noches.
+Sandra Analia Wong Durand: ¿Qué tal, Jonathan?
+JHONATAN EDSON HUAMANLAZO VILCHEZ: Tenemos el trabajo del PA2.
+JHONATAN EDSON HUAMANLAZO VILCHEZ: Entiendo que es eso para que puede
+Sandra Analia Wong Durand: No, lo que se va se tenía que presentar acá era la presentación del avance de desarrollo de acuerdo a las historias
+JHONATAN EDSON HUAMANLAZO VILCHEZ: ver
+Sandra Analia Wong Durand: de usuario.
+JHONATAN EDSON HUAMANLAZO VILCHEZ: si en es estamos coordinando con con los chicos, pero todavía no lo tenemos.
+JHONATAN EDSON HUAMANLAZO VILCHEZ: Sí. C.
+Sandra Analia Wong Durand: Ya.
+Sandra Analia Wong Durand: Bueno, vamos con grupo seis.
+Sandra Analia Wong Durand: Chocano con Dori de la Cruz, Charú de la Cruz, Quispe, Fernández, Dávila.
+Sandra Analia Wong Durand: Tampoco.
+Sandra Analia Wong Durand: Grupo S. Pilco, Tenorio, Chávez, Martín, Pariona.
+Sandra Analia Wong Durand: Grupo 8, Kispe Pelizan Sánchez, Torres, Yalico, grupo 8. tampoco.
+Sandra Analia Wong Durand: Y de los individuales tengo a eh Guerrero Peralta, Caruamaca, Ruis Morales, Noriega y Méndezría.
+Sandra Analia Wong Durand: ¿Alguien ha traído algo?
+Sandra Analia Wong Durand: ¿Alguno presente?
+Sandra Analia Wong Durand: No, ninguno.
+Sandra Analia Wong Durand: Ya vamos con el siguiente NRC.
+Sandra Analia Wong Durand: Bien, vamos con Taipe, grupo un Taipe, Suni, Lavado Sandoval, Ángeles, Asturima tampoco.
+Sandra Analia Wong Durand: Siguiente grupo.
+Sandra Analia Wong Durand: Prado de la Cruz, Doroteo, Estrella.
+Sandra Analia Wong Durand: Tampoco.
+Sandra Analia Wong Durand: Siguiente grupo.
+Sandra Analia Wong Durand: Miranda, Oscorima, Paredes, Pongo, Porras, Prado, Velázquez.
+Sandra Analia Wong Durand: Tampoco.
+Sandra Analia Wong Durand: Grupo 4, Estrada, Durán, Alzamora, Olarte, Quispe, Mendoza.
+Sandra Analia Wong Durand: Y de los individuales tengo a Maldonado, Cadillo, Fuentes, Hamán y Quiapasa.
+Sandra Analia Wong Durand: Me comentan, por favor, si hay alguien presente.
+Sandra Analia Wong Durand: Muy bien.
+Sandra Analia Wong Durand: Nadie.
+Sandra Analia Wong Durand: Ya vamos aar.
+Sandra Analia Wong Durand: Muy bien, chicos.
+Sandra Analia Wong Durand: Recordarles que estos dos puntos del trabajo final, así que estamos yendo sobre 18 ahorita en el mejor escenarial.
+Sandra Analia Wong Durand: Si seguimos no presentando, vamos a llegar así menos menos.
+Sandra Analia Wong Durand: Ya tienen que hacer su presentación de avance software.
+Sandra Analia Wong Durand: Eso de acuerdo a los historias de usuario.
+Sandra Analia Wong Durand: Esa era la presentación.
+Sandra Analia Wong Durand: Voy a guardar esta nota.
+Sandra Analia Wong Durand: Vamos avanzando.
+Sandra Analia Wong Durand: Avanzamos con nuestra presentación y luego vemos el trabajo, el TV3.
+Sandra Analia Wong Durand: Ya.
+Sandra Analia Wong Durand: A ver, eh, okay, Lionel, ¿me avisas?
+Sandra Analia Wong Durand: Me avisas, no hay problema.
+Sandra Analia Wong Durand: Si es así, ya ahí le pongo el puntaje a tu grupo, ¿vale?
+Sandra Analia Wong Durand: Si hacen una presentación continua de alguna manera, pues ya garantizan sus notas, ¿no?
+Sandra Analia Wong Durand: Eso es importante, al menos el 50% del Ya.
+Sandra Analia Wong Durand: A ver, un momento, por favor.
+Sandra Analia Wong Durand: Voy a presentarla la propeta un ratito.
+01:05:00
+Sandra Analia Wong Durand: Muy bien, vamos a ver entonces lo que es el desining.
+Sandra Analia Wong Durand: Y bueno, básicamente como les comentaba, es un método eh que obviamente ayuda mucho en la resolución del problema del usuario, ¿no?
+Sandra Analia Wong Durand: En este caso, en lo que el usuario como tal está percibiendo propiamente para efectos de su eh desarrollo o automatización que pretenda hacer, ¿no?
+Sandra Analia Wong Durand: Para poder aplicar el contexto de manejo de designing, hay un contexto de utilización de técnicas y herramientas del pensamiento proyectual, ¿no?
+Sandra Analia Wong Durand: ¿Qué quiere decir eso?
+Sandra Analia Wong Durand: Muchas de las veces, incluso, ¿no?, eh, para conocer igual al usuario, hay psicólogos que acompañan este proceso de desining, lo cual es bastante interesante.
+Sandra Analia Wong Durand: Me acuerdo que la primera vez que yo llevé en este caso un proceso de de designing, porque obviamente nosotros también teníamos que un poquito vivir la experiencia, tenía que ver con el hecho de que, bueno, nos pusieron, me acuerdo,
+Sandra Analia Wong Durand: en la mesa diferentes este animalitos obviamente de juguete y nos dijeron, pues escógete uno, ¿no?
+Sandra Analia Wong Durand: Y luego pues diseñen en vez en base a ese animalito, incluso diseñen disñenlo con Legos, ¿no?
+Sandra Analia Wong Durand: que también fue bastante curioso y un poco la explicación ya pues no de este psicólogo en relación a esa información era de que como tal eh el hecho simple y llanamente de poder escoger a los animalitos ya era una identificación,
+Sandra Analia Wong Durand: ¿no?
+Sandra Analia Wong Durand: De pronto de de tu tipo de usuario, ¿no?
+Sandra Analia Wong Durand: De cómo era tu carácter, cómo cómo tú te visionabas, ¿no?
+Sandra Analia Wong Durand: Eh, obviamente habían animales pues muy dóciles como animales también muy agresivos, ¿no?
+Sandra Analia Wong Durand: dentro del equipo y eso identificaba un poco el contexto de la del carácter, ¿no?
+Sandra Analia Wong Durand: Por otro lado, eh el hecho de poder eh colocar, porque obviamente también te daban tiempos, ¿no?
+Sandra Analia Wong Durand: y y hacer rápidamente el diseño, en este caso de lo que tú pretendías hacer con tu animalito.
+Sandra Analia Wong Durand: También era otra otra otro reto que de alguna manera nos ponían para poder ver qué tanta información nosotros podíamos este traspasar pues a un contexto propiamente de diseño, ¿no?
+Sandra Analia Wong Durand: Entonces eh cuando hablamos de técnicas y hablamos de herramientas, justamente se está hablando de esta contextualización de manejo de información, ¿vale?
+Sandra Analia Wong Durand: en donde se utilizan pues una serie de características para poder conocer al tipo de usuario con el cual estamos interactuando, para poder saber específicamente cómo es que eh se viene llevando a cabo eh eh el proceso de de poder extraer realmente la información que realmente requerimos para el
+Sandra Analia Wong Durand: desarrollo, ¿no?
+Sandra Analia Wong Durand: Y bueno, poder desarrollar en este caso nuestro proyecto, ¿no?
+Sandra Analia Wong Durand: forma más sobre todo eh eh tener nuestras maquetas, que es un poco lo que el objetivo del designing, ¿no?
+Sandra Analia Wong Durand: Eh, dice, no, dice, es por sobre todo un nuevo modelo cultural sobre la forma en que trabajamos para resolver problemas.
+01:10:00
+Sandra Analia Wong Durand: Definitivamente, porque no hay una técnica en específica.
+Sandra Analia Wong Durand: Eh, obviamente el objetivo es que tengamos las maquetas, los prototipos, tengamos una idea de de qué es lo que el usuario quiere en este caso trabajar como tal dentro de su proyecto.
+Sandra Analia Wong Durand: Eh, cómo es que el usuario en este caso visualiza, ¿no?, eh el proyecto como tal, qué opciones, eh qué parte del proceso, ¿no?
+Sandra Analia Wong Durand: Entonces, eh vamos a decir que es una forma eh diferente, obviamente, de aplicarlo.
+Sandra Analia Wong Durand: dentro del proceso tú puedes pues trabajar con con Legos, puedes trabajar en este caso con cartón, con papelógrafo, composits, eh plastilina.
+Sandra Analia Wong Durand: Eh, realmente el proceso de diseño eh lo hacen con diferentes este materiales reciclados, incluso eh instrumentos, ¿no?
+Sandra Analia Wong Durand: Porque obviamente ahí el tiempo son talleres de uno, de tres o 5 días, ¿no?
+Sandra Analia Wong Durand: Va a depender mucho de la de del tiempo, en este caso que tenga el usuario, de la disponibilidad también para poder ser partícipe de este taller, ¿no?
+Sandra Analia Wong Durand: Obviamente cuando tenemos ya 5 días, lo que se busca allí es que el usuario en este caso pueda compartirnos como tal eh la información y nosotros poder maquetar también incluso esa información.
+Sandra Analia Wong Durand: Entonces, hay un trabajo que se hace también de maquetación, si se incorporan dentro del taller, si bien es cierto el taller es para los usuarios para que haya esta esta fase de descubrimiento de información, eh se incorpora también personas adicionales,
+Sandra Analia Wong Durand: ¿no?
+Sandra Analia Wong Durand: Eh, que en este caso son los programadores o los maquetadores, que de alguna manera, mientras que el usuario va pensando cómo quiera su aplicación, lo va trasladando un papel, un papelógrafo, un cartón, eh ya eso lo están maquetando,
+Sandra Analia Wong Durand: ¿no?
+Sandra Analia Wong Durand: todos esos prototipos lo empiezan a maquetar y obviamente al final del taller se le muestra al usuario, el usuario valida si realmente es lo que quiere y bueno, salimos de ese taller ganadores porque salimos con nuestras maquetas y eso es lo que realmente se busca,
+Sandra Analia Wong Durand: ¿no?
+Sandra Analia Wong Durand: Poderosísimo porque obviamente ya entramos con ese con ese input, ¿no?
+Sandra Analia Wong Durand: A a poder trabajar.
+Sandra Analia Wong Durand: Ahora vieron por ahí que decía design spring, en donde también pues podemos hacerlo incluso por sprint, ¿no?
+Sandra Analia Wong Durand: Va a depender, obviamente mucho la envergadura de proyecto.
+Sandra Analia Wong Durand: Hay proyectos pequeños, proyectos grandes, ¿no?
+Sandra Analia Wong Durand: Eh, nosotros hemos tenido incluso hasta de 20 personas, ¿no?
+Sandra Analia Wong Durand: Un proyecto en SCRAM.
+Sandra Analia Wong Durand: Eh, pero obviamente también hay proyectos de de manejo de scram de más de 100 personas, ¿no?
+Sandra Analia Wong Durand: Entonces, obviamente hacer un designing de todas las mecas a veces es complejo, ¿no?
+Sandra Analia Wong Durand: Porque son 300, 400 pantallas, eh, pero sin embargo puede hacerse por sprint, ¿no?
+Sandra Analia Wong Durand: Entonces, de pronto 50 pantallas, 30 pantallas, ya ir saliendo de a pocos en este caso con el desarrollo de proyecto.
+Sandra Analia Wong Durand: Entonces también es otro tipo de escenarios que se puede presentar.
+Sandra Analia Wong Durand: Va a depender en este caso de cómo esté siendo o llevándose a cabo el proyecto que nosotros vamos trabajando como tal.
+Sandra Analia Wong Durand: Vale, eso es eso es design tank.
+Sandra Analia Wong Durand: Vale, un ratito.
+Sandra Analia Wong Durand: Vamos a pasar en este caso por algunas etapas, ¿okay?
+Sandra Analia Wong Durand: Eh, parte del proceso viene con el contexto del empatizar y bueno, parte del contexto de empatizar es poder conocer en este caso al al usuario, poder llegar a él, poder hacer que el usuario en este caso se sienta relajado en ese ambiente,
+Sandra Analia Wong Durand: porque generalmente cuando vamos a una a un curso o algún taller a veces pues no estamos un poco a la expectativa, ¿no?
+Sandra Analia Wong Durand: Entonces, la idea eh de incorporar justamente el contexto de psicólogos a esta etapa era justamente de romper ese hielo, ¿no?
+Sandra Analia Wong Durand: Que el usuario pues se sienta lo más liberado posible de conocerlo, de darle los inputs necesarios para poder extraer la información que necesitábamos, ¿no?
+Sandra Analia Wong Durand: Imagínense hasta dónde llegamos, trabajar con psicólogos.
+Sandra Analia Wong Durand: Y bueno, justamente eh viene con el grado de empatizar.
+Sandra Analia Wong Durand: ¿Cuándo se coloca más de acuerdo a la experiencia que yo tengo el contexto de manejo de psicólogos?
+Sandra Analia Wong Durand: cuando obviamente sabemos que ya de por sí los usuarios son complicados, ¿no?
+Sandra Analia Wong Durand: Porque hay usuarios que sí sabemos que son muy chéveres, muy muy buena onda y y por otro lado también sabemos que a veces hay usuarios que de pronto tienen mucho grado de responsabilidad y obviamente ese grado de responsabilidad hace de que no necesariamente
+Sandra Analia Wong Durand: estén muy contentos, ¿no?, en su día a día.
+Sandra Analia Wong Durand: Entonces, o son usuarios que de pronto están muy estresados por su día a día también y dicen, "Oh, y aquí encima tengo que ir a un taller para explicar qué es lo que quiero." Como que a veces es complejo,
+Sandra Analia Wong Durand: ¿no?
+Sandra Analia Wong Durand: Entonces, el grado de empatizar es un poco romper el hielo, el poder conocer al usuario, eh saber hacia dónde nos estamos dirigiendo y poder en este caso eh trabajar ciertas características con ellos, ¿vale?
+01:15:00
+Sandra Analia Wong Durand: En el definir ya vamos en este caso andando un poquito en lo que queremos hacer, cuál es la idea de proyecto.
+Sandra Analia Wong Durand: Eh, vamos a idear en este caso los prototipos, los flujos, ¿no?
+Sandra Analia Wong Durand: Hacer el flujo como tal de de qué es lo que queremos, eh, qué botones de pronto o cómo queremos o visualizamos a nuestro entender el manejo de de todas las ideas de pronto que he definido en una etapa preliminar.
+Sandra Analia Wong Durand: Entonces, en el prototipo ya lo lo pongo en blanco y negro y coloco también el contexto de de la del flujo, ¿no?
+Sandra Analia Wong Durand: Y obviamente hay un grado de validación por el usuario, ¿no?
+Sandra Analia Wong Durand: Porque obviamente el usuario está trabajando probablemente en grupo con otras personas, pero está trabajando el contexto de manejo de proyecto, ¿vale?
+Sandra Analia Wong Durand: Eh, eso podría ser, en este caso hacíamos taller de un día, incluso de 3 días, ¿no?
+Sandra Analia Wong Durand: Va a depender la la cantidad, pero cuando son talleres de 5 días y se incorpora, como les dije, maquetadores para que en este caso puedan ya tener un producto tangible, ¿no?, ya maquetado.
+Sandra Analia Wong Durand: Y en la etapa de validación o de evaluar es donde se les coloca o se les presenta en este caso las maquetas que ellos han ideado y bueno, se ajusta si es que hay que hacer ajustes, ¿no?
+Sandra Analia Wong Durand: Dentro del proceso.
+Sandra Analia Wong Durand: Y bueno, los usuarios salen emocionadísimos, ¿no?
+Sandra Analia Wong Durand: Porque dicen, "Wow, en una semana hemos hecho todo el proyecto." Lo que no saben que solo son maquetas,
+Sandra Analia Wong Durand: entonces hay interacción, hay todo, pero solo son interfaces, ¿no?
+Sandra Analia Wong Durand: Entonces, no hay detrás todavía trabajo, pero igual aún así los usuarios pues terminan muy contentos porque dicen, "Bueno, ha habido un esfuerzo dentro de este eh consolidado y con ello pues estamos estamos avanzando en algo, ¿no? Al menos ya ven más tangibilizado su proyecto,
+Sandra Analia Wong Durand: que es lo importante, ¿no?
+Sandra Analia Wong Durand: Eso es entonces el contexto de manejo designing.
+Sandra Analia Wong Durand: Vamos a ver ahora también los modelos mentales.
+Sandra Analia Wong Durand: Y dentro del proceso de manejo de modelos mentales, ¿se acuerdan que hace un momento pues hablábamos los tiquetes de avión, ¿no?
+Sandra Analia Wong Durand: Y como en el tiempo los mismos se han ido automatizando.
+Sandra Analia Wong Durand: Bueno, los modelos mentales en este caso son todo aquello que nuestra mente va a guardar en este caso y que cree que usará o necesitará recordar más adelante, no me equivocado.
+Sandra Analia Wong Durand: Pero lo más importante es que son representaciones y percepciones que tenemos de una realidad externa.
+Sandra Analia Wong Durand: No pueden variar entre entre personas de distintas culturas, creencias y edades, obviamente, pues no.
+Sandra Analia Wong Durand: Eh, de hecho que las culturas marcan mucho un grado de comportamiento humano definitivamente.
+Sandra Analia Wong Durand: Así que vamos a eh parte en este caso de lo que nosotros trasladamos incluso al contexto de automatización o desarrollo de software tiene mucho que ver en este caso eh con eso, ¿no?, que nosotros conocemos, ¿no?
+Sandra Analia Wong Durand: Entonces ahí hay que tener también un poco de precaución porque una cosa es sacar software a nivel nacional y otra cosa es sacar software a nivel internacional, ¿no?
+Sandra Analia Wong Durand: Que son cosas diferentes, ¿no?
+Sandra Analia Wong Durand: Entonces hay que tener un poco de de cuidado también con ello al momento de hacer los diseños, sobre todo, ¿no?
+Sandra Analia Wong Durand: Dice, "Se basan en lo que la persona cree que es real, o sea, yo pienso, asumo, ¿no? constantemente van variando y son creadas según las experiencias previas de las
+Sandra Analia Wong Durand: personas.
+Sandra Analia Wong Durand: ¿Okay?
+Sandra Analia Wong Durand: Entonces, van, ¿por qué se dice que van variando?
+Sandra Analia Wong Durand: Porque obviamente hay evolución, ¿no?
+Sandra Analia Wong Durand: Evolución en el contexto de manejo de diseño, ¿no?
+Sandra Analia Wong Durand: Eh, de muchos productos, ¿no?
+Sandra Analia Wong Durand: Que hoy en día de pronto vemos eh dentro de de las organizaciones o en nuestro mismo día a día, ¿no?
+Sandra Analia Wong Durand: Hay evolución, evolución del contexto de manejo y diseño, ¿no?
+Sandra Analia Wong Durand: Eh, es como la moda, ¿no?
+Sandra Analia Wong Durand: Va evolucionando, ¿vale?
+Sandra Analia Wong Durand: Entonces, dentro de este proceso, eh si por ejemplo nosotros buscamos, ¿no?, el contexto del buscador de Google, eh vamos a ver que eh dentro de la pestaña superior eh la caja superior, a ver, está acá mi mouse un
+Sandra Analia Wong Durand: ratito.
+Sandra Analia Wong Durand: Aquí, por ejemplo, eh está el mismo escenario, ¿no?, que el buscador de Google.
+Sandra Analia Wong Durand: Entonces, ya hay un contexto de manejo e interacción.
+Sandra Analia Wong Durand: Puedo hacer la búsqueda igual, ¿no?
+Sandra Analia Wong Durand: Dentro de este contexto.
+Sandra Analia Wong Durand: Otro proceso eh tiene que ver con el famoso disquet.
+Sandra Analia Wong Durand: Hoy en día ya no utilizamos los famosos disket.
+Sandra Analia Wong Durand: ¿O hay alguien que lo usa?
+Sandra Analia Wong Durand: ¿Utilizan los disquets o ya?
+Sandra Analia Wong Durand: Ya no, ya no se utiliza, ¿no es cierto?
+Sandra Analia Wong Durand: No se utiliza que imagínense antes para nosotros 1.44 de capacidad era lo máximo, pero hoy en día ya no se utiliza, ¿no es cierto?
+01:20:00
+Sandra Analia Wong Durand: Sin embargo, el contexto de la de la metáfora de guardar eh es algo que se ha quedado eh dentro y presente, ¿no?, en la mente de todas las personas.
+Sandra Analia Wong Durand: La mayoría de aplicaciones tiene el famoso disquet, ¿no?
+Sandra Analia Wong Durand: Es es una un icono bastante conocido que tú buscas, ¿no?, dentro de tu aplicación está el guardar y buscas el disquet a pesar pues no de que el disquet hoy en día ni se utiliza, pero eh bueno, obviamente cuando empezamos nosotros pues hacer utilización y manejo pues la computadora,
+Sandra Analia Wong Durand: ¿no?
+Sandra Analia Wong Durand: Las aplicaciones eh guardábamos en los disquets.
+Sandra Analia Wong Durand: Entonces es algo que a nivel de metáfora se ha quedado presente e en la cabeza de las personas, ¿no?
+Sandra Analia Wong Durand: y hablamos de pronto usted, bueno, ustedes son más jovencitos, de pronto ustedes incluso no hay hay gente que son mucho más joven que te dicen, "¿Y qué fue eso?" No,
+Sandra Analia Wong Durand: ¿cómo qué cosas se utilizaba?
+Sandra Analia Wong Durand: Te preguntan.
+Sandra Analia Wong Durand: Y bueno, porque obviamente no han tenido el grado de experiencia, ¿no?
+Sandra Analia Wong Durand: Sin embargo, es un icono que por lo pronto, por ahora, aún en muchas de las aplicaciones se viene utilizando, ¿vale?
+Sandra Analia Wong Durand: Eh, esa es una metáfora, ¿no?
+Sandra Analia Wong Durand: Entonces, cuando nosotros vamos a desarrollar un software y cuando ustedes ya me lo presentan la próxima semana, espero, eh vamos a tener en este caso eh probablemente ese famoso disquet, ¿no?, como parte de los iconos que que está en el en contexto de manejo de guardar,
+Sandra Analia Wong Durand: ¿vale?
+Sandra Analia Wong Durand: O están pensando hacer otro icono, cuéntenme qué otro icono se podría utilizar para el guardar.
+Sandra Analia Wong Durand: Hm.
+Sandra Analia Wong Durand: ¿Alguna idea?
+Sandra Analia Wong Durand: Nada.
+Sandra Analia Wong Durand: No sé, no opino.
+Sandra Analia Wong Durand: Me han abandonado por el fútbol, creo.
+Sandra Analia Wong Durand: Ah, muy bien.
+Sandra Analia Wong Durand: Entonces, esa es una metáfora que hoy en día pues se utiliza, ¿no?
+Sandra Analia Wong Durand: Vamos a ver entonces eh otra más, otra más conocida.
+Sandra Analia Wong Durand: Mira, acá tenemos en este caso el contexto del manejo del carrito, ¿no?
+Sandra Analia Wong Durand: El carrito de compras, ¿no?
+Sandra Analia Wong Durand: Nosotros vamos y hacemos compras en Totus, Plaza Vea, ¿no?
+Sandra Analia Wong Durand: Won con nuestro carrito de compras, ¿no?
+Sandra Analia Wong Durand: Vamos a Sodimac, también hay un carrito de compras.
+Sandra Analia Wong Durand: Sin embargo, cuando esto lo trasladamos a las aplicaciones, ¿no?
+Sandra Analia Wong Durand: También vemos nosotros el famoso carrito de compras, ¿no?
+Sandra Analia Wong Durand: Vemos el famoso carrito de compras.
+Sandra Analia Wong Durand: ¿Y eso qué quiere decir dentro de las aplicaciones?
+Sandra Analia Wong Durand: A ver, cuéntenme qué quiere decir el carrito de compras.
+Sandra Analia Wong Durand: Cuando dice, "Anda, mira tu carrito." ¿Qué cosas que qué cosa estamos viendo ahí en la aplicación?
+Sandra Analia Wong Durand: A ver, chicos, un minuto.
+Sandra Analia Wong Durand: A ver, para que googleen, busquen, piensen, escriban.
+Sandra Analia Wong Durand: Muy bien.
+Sandra Analia Wong Durand: A ver, ahí me han colocado Cristian y André me pone selección de productos, ¿no?
+Sandra Analia Wong Durand: Productos seleccionados para compra, agregados para la compra, listado de productos seleccionados, ¿no es cierto?
+Sandra Analia Wong Durand: Entonces, la experiencia que nosotros tenemos en nuestro día a día, la trasladamos en este caso al contexto de automatización, ¿vale?
+Sandra Analia Wong Durand: No, no es el carrito.
+Sandra Analia Wong Durand: Entonces asumimos o pensamos que hay productos de todas maneras dentro del carrito, ¿no?
+Sandra Analia Wong Durand: Que es lo que se ha comprado de pronto en una tienda, en este caso como Amazon, ¿no?, que es el ejemplo como tal.
+Sandra Analia Wong Durand: ¿Vale?
+Sandra Analia Wong Durand: Entonces ahí tenemos otra otra perspectiva también del contexto de manejo de metáforas, ¿vale?
+Sandra Analia Wong Durand: Lo otro eh tiene que ver con el hecho de poder aplicar o poder revisar, ¿no?
+Sandra Analia Wong Durand: Y este este mapa de pronto o o en este caso eh diagrama también lo vemos en las diferentes aplicaciones.
+Sandra Analia Wong Durand: Un momento, por favor, que estén tocando la puerta un ratito.
+Sandra Analia Wong Durand: Yeah.
+01:25:00
+Sandra Analia Wong Durand: En este caso, por ejemplo, estamos viendo eh el contexto del del WhatsApp, ¿no?
+Sandra Analia Wong Durand: En este caso eh cuando aperturas el WhatsApp y todo el flujo en este caso que sigue hasta finalizar.
+Sandra Analia Wong Durand: Entonces, dentro de las aplicaciones como tal, vas a darte cuenta, ¿no?, que hay una entrada y un final, ¿no?, cómo voy cerrando.
+Sandra Analia Wong Durand: Entonces, pero a través de todo el proceso hay un flujo de comunicación, ¿no?
+Sandra Analia Wong Durand: Y condicionales.
+Sandra Analia Wong Durand: Entonces, cuando yo ingreso en este caso al WhatsApp, obviamente yo tengo que ver qué cosa quiero hacer.
+Sandra Analia Wong Durand: No quiero mandar un chat, quiero hacer una llamada, quiero en este caso eh de pronto ver algún estado, ¿no?
+Sandra Analia Wong Durand: Quiero ver de pronto el estado de Andrés, entro y voy a ir a estados, obviamente, ¿no?
+Sandra Analia Wong Durand: Si yo quiero eh de pronto conversar con Daniel, entro, entro al chat, busco a Daniel y bueno, conversaré con Daniel, ¿no?
+Sandra Analia Wong Durand: Entonces, si quiero llamar por teléfono de pronto a Cristian, entro, busco en el busco en el chat y le doy clic al telefonito, ¿no?
+Sandra Analia Wong Durand: para llamar en este caso a Cristian, ¿vale?
+Sandra Analia Wong Durand: Entonces, hay flujos que nosotros vamos a manejar eh y en este caso vamos a utilizar como tal dentro de las aplicaciones, ¿no?
+Sandra Analia Wong Durand: Si de pronto ustedes ven las páginas web eh que hay en internet, muchas de ellas incluso tienen el mapa, ¿no?
+Sandra Analia Wong Durand: El famoso mapa que que se va dando eh en relación a todas las opciones y flujo o camino que sigue en este caso cada una de las páginas, ¿vale?
+Sandra Analia Wong Durand: Entonces también ahí hay un un contexto de trabajo que que hay que se trabaja dentro del proceso de diseño, ¿no?
+Sandra Analia Wong Durand: Porque usted dirán, "Ah, profesora, pero eso para qué me sirve, nos sirve para saber justamente el contexto de interacción o el flujo como tal que va a seguir en este caso la aplicación, ¿vale? Entonces,
+Sandra Analia Wong Durand: para eso es el el contexto de manejo de los flujos como tal.
+Sandra Analia Wong Durand: ¿Sí?
+Sandra Analia Wong Durand: Ahora, dentro de este proceso de diseño, vamos a trabajar, como comentábamos, el contexto de las interfaces.
+Sandra Analia Wong Durand: Y dentro del contexto de manejo de interfaces vamos a ver eh frente a una acción, ¿no?
+Sandra Analia Wong Durand: Como decíamos, frente a una acción, ¿qué es lo que en este caso va a ejecutarse?
+Sandra Analia Wong Durand: Como tal, ¿no?
+Sandra Analia Wong Durand: Entonces, vamos a ver.
+Sandra Analia Wong Durand: Eh, por ejemplo, no le pico aquí el botón, eh, va esta pantalla, ¿no?
+Sandra Analia Wong Durand: De esta pantalla de pronto le pica un botón, va la otra pantalla y de la otra pantalla le pica un botón, regresa a la pantalla anterior.
+Sandra Analia Wong Durand: Hay un contexto, en este caso de manejo de interfaces, ¿okay?
+Sandra Analia Wong Durand: Y dentro de este manejo de interfaces, el contexto de manejo del flujo de estas interfaces como tal.
+Sandra Analia Wong Durand: Eh, conforme nosotros vamos yendo navegando a través de de del proyectos, vamos a ver tipos de navegación también.
+Sandra Analia Wong Durand: Y en este caso podríamos ver la navegación jerárquica en donde conforme voy entrando voy picando una opción, por ejemplo, acá en general, me voy a play, dentro de play me voy a a a play automático y bueno, luego de ahí le voy a seleccionar recién el contexto automático.
+Sandra Analia Wong Durand: Cuando le voy dando en el back, no me va a ir llevando a la pantalla anterior nuevamente, ¿no?
+Sandra Analia Wong Durand: Me va llevando a la pantalla anterior.
+Sandra Analia Wong Durand: Entonces, cuando hablamos de navegación jerárquica, es frente a una acción, voy entrando un poco más dentro del proceso para poder ver, en este caso, el contexto de la aplicación.
+Sandra Analia Wong Durand: ¿Quién de ustedes va a ser mobile?
+Sandra Analia Wong Durand: Cuéntenme quiénes van a ser aplicaciones mobile.
+Sandra Analia Wong Durand: Todos van a hacer aplicaciones web.
+Sandra Analia Wong Durand: A ver si me ilumino y les pongo que sea un punto hoy día.
+Sandra Analia Wong Durand: A ver, ¿quiénes van a hacer aplicaciones mobile?
+Sandra Analia Wong Durand: Daniel me dice web.
+Sandra Analia Wong Durand: Vamos a ver.
+Sandra Analia Wong Durand: Vamos a ver para ponerle su punto de participación aunque sea un ratito.
+Sandra Analia Wong Durand: Voy a irme a mi a mi Excel de calificación.
+Sandra Analia Wong Durand: un ratito.
+Sandra Analia Wong Durand: Ya me van a ir contando ya cómo van este van a ir trabajando.
+01:30:00
+Sandra Analia Wong Durand: A ver, por favor, los voy buscando.
+Sandra Analia Wong Durand: Me colocan, por favor, su grupo y me colocan en qué van a trabajarlo, en web o mobile.
+Sandra Analia Wong Durand: A ver.
+Sandra Analia Wong Durand: A ver, Daniel grupo uno, ¿no?
+Sandra Analia Wong Durand: Trabajo en web.
+Sandra Analia Wong Durand: No trabajo en web.
+Sandra Analia Wong Durand: Bien, son los representantes de su grupo.
+Sandra Analia Wong Durand: A ver, de ahí teníamos también el grupo tres con Berta Quinto, grupo tres.
+Sandra Analia Wong Durand: Muy bien.
+Sandra Analia Wong Durand: Y ustedes van a trabajar también, Berta, van a trabajar en web, no web.
+Sandra Analia Wong Durand: También trabajo en otro punto.
+Sandra Analia Wong Durand: Vamos a grupo tres.
+Sandra Analia Wong Durand: Por ahí también vi a Leonel que me dijo, grupo cinco también que va a trabajar en web, ¿no?
+Sandra Analia Wong Durand: Leonel González.
+Sandra Analia Wong Durand: Leonel González también un web.
+Sandra Analia Wong Durand: ¿Y los demás en qué van a trabajar o no saben?
+Sandra Analia Wong Durand: No opinan.
+Sandra Analia Wong Durand: Grupo 4, Washington, Olarte, grupo 4. A ver, también vamos a trabajar en web.
+Sandra Analia Wong Durand: Ah, todos van casi todos van a trabajarme en web.
+Sandra Analia Wong Durand: Ya, por favor, en web, en español.
+Sandra Analia Wong Durand: Ah, en español.
+Sandra Analia Wong Durand: No quiero pantallas en inglés, les aviso.
+Sandra Analia Wong Durand: Ah, muy bien.
+Sandra Analia Wong Durand: Tengo entonces también a grupo cuatro, grupo uno, grupo tres, grupo CCO.
+Sandra Analia Wong Durand: Muy bien, muy bien.
+Sandra Analia Wong Durand: Entonces, ahí tenemos, por ejemplo, una connotación de trabajo, ¿no?
+Sandra Analia Wong Durand: Que vamos a hacer.
+Sandra Analia Wong Durand: Veo que todavía el resto, bueno, hay varios grupos que faltan para poder, en este caso, evaluar si van a hacer un trabajo en este caso en Web, pero bueno, hay hay ese contexto de trabajo que se va a hacer.
+Sandra Analia Wong Durand: Voy a voy a ver navegaciones en web en todo caso para traerla en la próxima sesión para que igual ustedes tengan una visión de eso, ¿no?
+Sandra Analia Wong Durand: De cómo vamos a ir trabajando dentro de este proceso.
+Sandra Analia Wong Durand: Ya.
+Sandra Analia Wong Durand: Eh, pero sí, bueno, ya el contexto de manejo de iconografía, manual de identidad, ¿qué es lo que pasa?
+Sandra Analia Wong Durand: Muchas de las veces dentro del proceso eh se dividen a veces el trabajo, ¿no?
+Sandra Analia Wong Durand: Profesora, yo voy a hacer una parte, el otro hace otra parte, porque obviamente hablamos de equipos scram.
+Sandra Analia Wong Durand: que van a hacer y obviamente se supone que se supone que hay reglas políticas y todo, pero a la hora de la integración uno hizo con pantalla verde, el otro hizo con pantalla roja.
+Sandra Analia Wong Durand: Entonces, por favor tengamos bastante cuidado en el contexto de manejo de la presentación, ¿vale?
+Sandra Analia Wong Durand: Eso porque se les comento como como lecciones aprendidas, ¿no?
+Sandra Analia Wong Durand: Que a veces también dentro del proceso lo vamos viendo.
+Sandra Analia Wong Durand: ¿Okay?
+Sandra Analia Wong Durand: Entonces, tenga un grado de homologación, obviamente dentro lo que se va a ir presentando.
+Sandra Analia Wong Durand: Eso es un poquito el contexto de manejo de navegación horizontal también que a veces se da, ¿no?, de dentro del contexto de de evaluaciones eh o carruseles, que también le pueden llamar, en algunos casos le llamamos carruseles, en contexto donde voy pasando,
+Sandra Analia Wong Durand: ¿no?
+Sandra Analia Wong Durand: Voy pasando en este caso para poder evaluar en este caso el manejo de artistas, ¿no?
+Sandra Analia Wong Durand: en esta pantalla como tal, eh ver evaluar el manejo de los de los tab también o los botones, ¿no?, que están en la parte superior, en la parte inferior, ¿no?
+Sandra Analia Wong Durand: Y cómo es que se van a visualizar también es otro contexto de de revisión que que se va viendo, ¿no?
+Sandra Analia Wong Durand: ¿Qué es lo que va a decir?
+Sandra Analia Wong Durand: va a estar de pronto eh en este caso eh disponible, ¿no?, para poderlo revisar o no.
+01:35:00
+Sandra Analia Wong Durand: Eh, eso también no eh se trabaja un contexto de manejo de botones entre las diferentes pantallas en el contexto de diseño, ¿no?
+Sandra Analia Wong Durand: Entonces, si yo digo que voy a trabajar con botones de tamaño small, todas las pantallas tienen que tener el mismo tipo de botón, ¿vale?
+Sandra Analia Wong Durand: con bordes redondeados, todas los botones deben ser similares, ¿okay?
+Sandra Analia Wong Durand: No puede haber diferencias, ¿okay?
+Sandra Analia Wong Durand: Es lo que yo les decía, ¿no?
+Sandra Analia Wong Durand: De pronto para las personas de la tercera edad, de pronto este botón o este botón mucho más grande, ¿no?
+Sandra Analia Wong Durand: Para que visualicen, porque generalmente pues hay muchas personas que son corta de vista, entonces también hay que evaluar ese proceso, ¿no?
+Sandra Analia Wong Durand: O para los niños incluso, ¿no?
+Sandra Analia Wong Durand: Para ponerle figuras para que ellos se identifiquen rápidamente.
+Sandra Analia Wong Durand: Eh, manejo de lista de selección también, ¿no?
+Sandra Analia Wong Durand: decir cuántos vamos a seleccionar, si es una o en este caso múltiples elementos.
+Sandra Analia Wong Durand: También hay que tenerlo eso claro y poderlo definir para que el usuario pueda en este caso hacer selección específica o no.
+Sandra Analia Wong Durand: Son detallitos, ¿no?
+Sandra Analia Wong Durand: Que en este caso también a veces se dan.
+Sandra Analia Wong Durand: Ahí está.
+Sandra Analia Wong Durand: También tenemos la única y la selección múltiple.
+Sandra Analia Wong Durand: Eh, tenemos también el contexto de los menús, ¿no?
+Sandra Analia Wong Durand: Si va a ser un menú vertical, eh, si va a tener colores, ¿no?, al momento de la selección, ¿no?, como este caso, cómo es que lo vamos a considerar dentro del proceso o cómo vamos a ir señalando, ¿no?,
+Sandra Analia Wong Durand: dentro de de cada actividad al momento de hacer la selección, cómo van a ser los submenús propiamente, también es algo que hay que ir colocando.
+Sandra Analia Wong Durand: Miren, acá está el botón.
+Sandra Analia Wong Durand: ¿Cómo está el botón?
+Sandra Analia Wong Durand: No, está el botón y cómo es que se visualiza de pronto la primera apertura también de del menú, ¿no?
+Sandra Analia Wong Durand: ¿Qué es lo que se visualiza como tal?
+Sandra Analia Wong Durand: ¿Y cómo se van a visualizar los otros menús, no?
+Sandra Analia Wong Durand: Conforme voy ingresando o voy entrando a cada uno de ellos también, ¿no?
+Sandra Analia Wong Durand: Entonces, eso también es otro contexto de evaluación.
+Sandra Analia Wong Durand: también el manejo de los textos, ¿no?
+Sandra Analia Wong Durand: El tamaño de de de texto que yo voy a aplicar es otro proceso también que yo debería ir considerando, ¿no?
+Sandra Analia Wong Durand: Si va a estar habilitado, si va a estar vacío el texto al momento que yo ingrese a la opción.
+Sandra Analia Wong Durand: Eso es algo que también tenemos que evaluar.
+Sandra Analia Wong Durand: Ahora, dentro del contexto de manejo de la prueba en la presentación que ustedes vayan a hacer, yo me imagino que ya a estas alturas ya tenemos la base de datos, ¿ya?
+Sandra Analia Wong Durand: Eh, entonces podemos como tal ir viendo e ir evaluando, ¿no?, propiamente eh cada tipo de datos, ¿ya?
+Sandra Analia Wong Durand: cada tipo de datos, no solamente viene el contexto de evaluación de datos, sino de validación del dato, ¿no?
+Sandra Analia Wong Durand: Eh, si de pronto tú me dices que es numérico, okay, la base de datos es numérica, pues ya no me vas a permitir en la validación ingresar un asteris con un carácter extraño o una letra.
+Sandra Analia Wong Durand: Entonces también llene el contexto de validación de la información, ¿ya?
+Sandra Analia Wong Durand: Y eso también va van a ser algunas pruebas que vamos a desarrollar eh conforme ustedes no vayan mostrando un poquito su aplicación.
+Sandra Analia Wong Durand: ¿Vale?
+Sandra Analia Wong Durand: Vamos a ver si el dato por defecto al aperturar una pantalla va a estar habilitado, no va a estar habilitado o enfocado, el cursor va a estar ahí.
+Sandra Analia Wong Durand: Si le doy enter el cursor se mueve, no se mueve.
+Sandra Analia Wong Durand: Es parte del proceso que yo voy a hacer en el diseño de la aplicación ya conforme yo voy a ir trabajando.
+Sandra Analia Wong Durand: Y bueno, tenemos también ahí el contexto.
+Sandra Analia Wong Durand: Bueno, esto es información.
+Sandra Analia Wong Durand: Les voy a subir la presentación.
+Sandra Analia Wong Durand: para que ustedes puedan ver un poquito est de Android y iOS, ¿no?
+Sandra Analia Wong Durand: Eh, para que bueno, soltaron el manejo de estándar, ¿no?
+Sandra Analia Wong Durand: Esto es información pública que ustedes también pueden disponer para poder trabajar su aplicación.
+Sandra Analia Wong Durand: Es es en el contexto bajo.
+Sandra Analia Wong Durand: Ya voy a buscarles información en contexto web.
+Sandra Analia Wong Durand: Bueno, ahí tenemos un poquito el contexto de manejo de diferencias, ¿no?
+Sandra Analia Wong Durand: Entre lo que es UX y UI, ¿no?
+Sandra Analia Wong Durand: E lo que es la experiencia de usuario y la interfaz de usuario.
+Sandra Analia Wong Durand: Son dos contextos diferenciados en este caso que que se van a ir evaluando.
+Sandra Analia Wong Durand: Y bueno, tomar en cuenta que dentro de un contexto de manejo de experiencia usuario, hay una parte eh que tiene que ver, como bien lo dije, con la parte emocional, ¿no?
+Sandra Analia Wong Durand: Hay que hay que hay que ver que que el usuario realmente se sienta satisfecho al momento de hacer la utilización del producto.
+Sandra Analia Wong Durand: Tiene que ver mucho con la necesidad que en este caso tiene el usuario.
+Sandra Analia Wong Durand: Hace un momento ustedes me han dicho, "¿Qué necesitamos en un celular? El en este caso yo valoro la memoria,
+Sandra Analia Wong Durand: el otro me dijo procesador, este el otro me dijo la cámara." Entonces hay diferentes perspectivas de
+Sandra Analia Wong Durand: necesidad.
+01:40:00
+Sandra Analia Wong Durand: Ya hay diferentes perspectivas de necesidad y eso tenemos que entenderlo.
+Sandra Analia Wong Durand: ¿Y cómo lo entendemos?
+Sandra Analia Wong Durand: En la medida que conocemos al usuario, si nosotros no tenemos un adecuado conocimiento de usuario, no vamos a poder en este caso determinar qué es lo más óptimo para el usuario como tal, ¿vale?
+Sandra Analia Wong Durand: Eh, bueno, el contexto de manejo de los Wframes o prototipos y bueno, el manejo interacción también, que es algo que el usuario como tal nos va a dar como información.
+Sandra Analia Wong Durand: Eh, cuando nosotros trabajamos la interfaz de usuario, es importante tomar en consideración la identidad, es decir, la los lo se acuerdan que hablábamos de los manuales de identidad.
+Sandra Analia Wong Durand: Entonces, eso es importante tomarlo en consideración, profesora, pero es que eso de pronto la organización no lo tiene.
+Sandra Analia Wong Durand: Si no lo tiene, tómate algo de internet y en este caso lo consideras como propuesta.
+Sandra Analia Wong Durand: Hay muchos realmente en internet, eh, y poder hacer realmente una propuesta, ¿no?, como tal.
+Sandra Analia Wong Durand: eh bastante fina al cliente.
+Sandra Analia Wong Durand: Eh, lo que no puede pasar es que pues haces por un lado una pantalla amarilla, otra roja, otra verde y no hay una coherencia en todo el contexto de manejo de diseño que tienes en la aplicación.
+Sandra Analia Wong Durand: Algunos incluso, ¿no?
+Sandra Analia Wong Durand: Eh, la parte del menú lo ponen a la derecha, a la izquierda, otros lo ponen centrado, arriba, abajo, eh no hay una coherencia, ¿no?
+Sandra Analia Wong Durand: Entonces tiene eso que estar muy bien eh diseñado, muy bien especificado propiamente, ¿vale?
+Sandra Analia Wong Durand: preocuparse un poquito por el diseño visual, el contexto de manejo color.
+Sandra Analia Wong Durand: Hay páginas de paletas de colores también, profesora Yamí, yo no sé muy bien eh en este caso cómo es el contexto de manejo de colores.
+Sandra Analia Wong Durand: Hay páginas de paletas de colores, eh bueno, hacer bocetos y bueno, el concepto también de letra, ¿no?
+Sandra Analia Wong Durand: Tamaño de letra, tipo de letra que en este caso se va a ir trabajando.
+Sandra Analia Wong Durand: Sí, hasta aquí consultas, dudas.
+Sandra Analia Wong Durand: Bien, otro contexto en este caso considera, bueno, está con el contexto de manejo de diseñador, tener cuenta para el contexto de UX manejo de interacciones, eso es importantísimo.
+Sandra Analia Wong Durand: Eh, tener en cuenta que también eh de alguna manera el diseñador UX es quien va a trazar pues las el camino, ¿no?, al usuario, es decir, la interacción, interactividad que va a haber, va a planificar en este caso el manejo de la información,
+Sandra Analia Wong Durand: los input de datos, ¿no?
+Sandra Analia Wong Durand: Porque al momento que tú haces ese relegamiento inicial de los prototipos y ya tú más o menos estás sabiendo qué datos van a ir trabajándose, ¿no?
+Sandra Analia Wong Durand: De hecho que sí.
+Sandra Analia Wong Durand: Entonces, datos que están en las interfaces tienen que estar en su base de data, entonces un cruzo también, un cruce también a nivel de trazabilidad que se hace.
+Sandra Analia Wong Durand: Ya, por favor, tengamos en cuenta eso y bueno, ser una persona que pues conoce o sabe hacer en este caso WFS, prototipos y y bueno, tiene esa pisca también de investigación, porque realmente no es que todo esté o la profesora lo dé toda la información,
+Sandra Analia Wong Durand: ¿no?
+Sandra Analia Wong Durand: Tenemos también que investigar, ¿no?
+Sandra Analia Wong Durand: En el campo laboral nos toca, ¿no?
+Sandra Analia Wong Durand: Muchas veces actualizarnos o ver cosas nuevas que eh podrían en este caso presentarse, ¿no?, para poder trabajar.
+Sandra Analia Wong Durand: Dentro del manejo de de visualización tenemos pues el diseñador visual, el color, el tipo de letra, ¿no?
+Sandra Analia Wong Durand: Eh, ¿cómo va a ser la estética visual?
+Sandra Analia Wong Durand: Como les digo, ¿no?
+Sandra Analia Wong Durand: El menú arriba, abajo, a la derecha, a la izquierda, dejo dos espacios.
+Sandra Analia Wong Durand: ¿Cómo cómo voy a manejar eso?
+Sandra Analia Wong Durand: ¿Cuáles son los tamaños de los botones?
+Sandra Analia Wong Durand: ¿Los tamaño de los textos?
+Sandra Analia Wong Durand: ¿Los voy a dejar habilitado no habilitado?
+Sandra Analia Wong Durand: Y bueno, el contexto de manejo de expertiz, sobre todo en manejo de maquetas, gráficas y diseño, ¿no?
+Sandra Analia Wong Durand: Esas son un poco las características de nuestros diseñadores en cada una de las etapas.
+Sandra Analia Wong Durand: ¿Vale?
+Sandra Analia Wong Durand: ¿Consultas, dudas?
+Sandra Analia Wong Durand: Hasta aquí me comentan, por favor.
+Sandra Analia Wong Durand: Muy bien, chicos.
+Sandra Analia Wong Durand: Vamos a darnos 10 minutitos más, por favor, de brequito de agüita y con ello poder continuar.
+Sandra Analia Wong Durand: Okay.
+Sandra Analia Wong Durand: 10 minutos entonces de descanso.
+Sandra Analia Wong Durand: Gracias.
+01:55:00
+Sandra Analia Wong Durand: Bien, chicos, retomamos.
+Sandra Analia Wong Durand: Vamos a ver el trabajo de la tercera.
+Sandra Analia Wong Durand: Sí,
+ANDRE GABRIEL SERRANO VALENZA: Ah, docente, ¿qué tal?
+Sandra Analia Wong Durand: André,
+ANDRE GABRIEL SERRANO VALENZA: Buenas noches, docente, una consulta para salir de dudas.
+ANDRE GABRIEL SERRANO VALENZA: La presentación de hoy día es solo sobre informarles sobre las historias de usuario,
+Sandra Analia Wong Durand: es el desarrollo, era ver el avance de desarrollo,
+ANDRE GABRIEL SERRANO VALENZA: el desarrollo del sistema,
+Sandra Analia Wong Durand: las historias de usuarios.
+Sandra Analia Wong Durand: Claro.
+ANDRE GABRIEL SERRANO VALENZA: o sea, las historias de usuario ya desarrollado en el sistema,
+Sandra Analia Wong Durand: Ah, sí, es correcto.
+ANDRE GABRIEL SERRANO VALENZA: ¿no?
+ANDRE GABRIEL SERRANO VALENZA: Que presentemos una diapositiva
+Sandra Analia Wong Durand: No, no, no, no.
+Sandra Analia Wong Durand: Yo no quiero presentación.
+ANDRE GABRIEL SERRANO VALENZA: o
+Sandra Analia Wong Durand: Yo lo que necesito es la el desarrollo del software.
+ANDRE GABRIEL SERRANO VALENZA: okay, muchas gracias.
+Sandra Analia Wong Durand: No se olviden que esto es un marco iterativo incremental, ¿no?
+ANDRE GABRIEL SERRANO VALENZA: No.
+Sandra Analia Wong Durand: Y aquí hay un contexto de validación interna que se hace.
+Sandra Analia Wong Durand: Eh, entonces dentro del marco Scam, pues de todas maneras hay un manejo de evaluación y seguimiento de cómo ustedes van haciendo y sobre todo de exposición de cómo vamos desarrollando el software, ¿no?
+Sandra Analia Wong Durand: Para eso no les he pedido que venga todo el equipo, les he hecho basta con que venga un miembro específico del equipo y lo pueda mostrar, ¿no?
+Sandra Analia Wong Durand: Eso constituye un puntaje previo para el trabajo final.
+Sandra Analia Wong Durand: Ya cada presentación vale dos puntos.
+Sandra Analia Wong Durand: Eh, y bueno, ya en el trabajo final de todas manos en realidad, ¿no?
+Sandra Analia Wong Durand: Si no han hecho presentación están yendo sobre 12. Ya, eso ténganlo en cuenta, por favor, para efectos de su trabajo final.
+Sandra Analia Wong Durand: Ya no quiero después caras tristes.
+Sandra Analia Wong Durand: Profesora, me falta un punto para pasar.
+Sandra Analia Wong Durand: Lo siento.
+Sandra Analia Wong Durand: Ya.
+Sandra Analia Wong Durand: Tengamos mucho cuidado con eso.
+Sandra Analia Wong Durand: Eso se lo dije desde la primera clase.
+Sandra Analia Wong Durand: Bien, vamos a ver el producto académico número tres y bueno, es un producto académico que en este caso nos
+Sandra Analia Wong Durand: muestra ya el contexto de la manejo del manejo de usabilidad.
+Sandra Analia Wong Durand: Voy a compartir ya un momento, por favor.
+Sandra Analia Wong Durand: Muy bien.
+Sandra Analia Wong Durand: En esta evaluación lo que ustedes tienen que trabajar es eh lo que son las interfaces, ¿okay?
+Sandra Analia Wong Durand: por cada historia de usuario, ¿no?
+Sandra Analia Wong Durand: Dice, "Desarrolla las interfaces por cada historia de usuario." Eh,
+Sandra Analia Wong Durand: para las cuatro historias de usuario de mayor prioridad se van a desarrollar los test de aceptación.
+Sandra Analia Wong Durand: ¿Okay?
+Sandra Analia Wong Durand: Los test de aceptación tienen una relación directa con los criterios de aceptación.
+Sandra Analia Wong Durand: Si los criterios de aceptación han sido bien trabajados, los test de aceptación van a estar bien trabajados.
+Sandra Analia Wong Durand: La diferencia es que en el test de aceptación, yo lo que voy a hacer es identificar en este caso, la información de entrada y la información de salida, el input y el output, por ejemplo, ¿no?
+Sandra Analia Wong Durand: Yo registro, en este caso mi tengo que registrar mi nombre, los datos en este caso pues Sandra, Analía, ¿no?
+Sandra Analia Wong Durand: Nombre, apellido, ¿no?
+Sandra Analia Wong Durand: Eh, son los datos, ¿no?
+Sandra Analia Wong Durand: Fecha de nacimiento, DNI, datos de ingreso, son las datos de de del input, ¿no?
+Sandra Analia Wong Durand: Y eso es lo que se va en el criterio de aceptación.
+Sandra Analia Wong Durand: La diferencia es que yo lo escribo a nivel de pseudocódigo y voy a identificar inputs y outputus.
+Sandra Analia Wong Durand: Eso lo vamos a a ver la próxima sesión, ¿vale?
+Sandra Analia Wong Durand: Que son los criterios de aceptación.
+Sandra Analia Wong Durand: Dice luego eh desarrolle cuatro propuestas de métricas de rendimiento de software.
+Sandra Analia Wong Durand: Eso ya lo vimos la clase pasada, pero en este caso está orientado no al desarrollo, sino al rendimiento de la aplicación.
+Sandra Analia Wong Durand: Eh, por eso les decía, ¿no?
+Sandra Analia Wong Durand: Por ejemplo, si yo en el entorno web tengo registro de usuario, por ejemplo, una métrica de de rendimiento de software podría ser o estar asociada de pronto al número de de usuarios registrados o al nivel de performance de pronto de capacidad de respuesta de
+Sandra Analia Wong Durand: la aplicación.
+Sandra Analia Wong Durand: También es eh este nivel de rendimiento se mide pose ejecución, ¿okay?
+Sandra Analia Wong Durand: postajecución en ambiente productivo.
+Sandra Analia Wong Durand: Eh, yo tengo que evaluar en este caso cómo es que está rindiendo el software que yo he desarrollado, ¿vale?
+Sandra Analia Wong Durand: Vimos la clase anterior contexto de métricas y vimos también el marco de Link Startup en donde también se trabajaba sobre todo métricas orientadas al manejo de rendimiento post ejecución, ¿vale?
+02:00:00
+Sandra Analia Wong Durand: Entonces, eso ya lo pueden ir trabajando.
+Sandra Analia Wong Durand: Y luego dice, "Desarrolla el acceso a esa aplicación que me invita a mostrar las interfaces", dice, ¿no?
+Sandra Analia Wong Durand: ¿Cómo que se va a trabajar y su video en YouTube.
+Sandra Analia Wong Durand: Bueno, ya la próxima sesión, ¿no?
+Sandra Analia Wong Durand: Eh, en este caso el trabajo es sobre el trabajo anterior, vamos a ir agregando.
+Sandra Analia Wong Durand: Y aquí están los test de aceptación, ¿no?
+Sandra Analia Wong Durand: Que es colocar igual los escenarios, ¿no?
+Sandra Analia Wong Durand: Vamos a poner escenario uno del criterio de aceptación y sus inputs y sus output nada más que son los datos de entrada, datos de salida, ¿no?
+Sandra Analia Wong Durand: La métricas de rendimiento, los prototipos y bueno, finalmente su video, ¿vale?
+Sandra Analia Wong Durand: Entonces, eh tenemos aquí el contexto de manejo de Mocaps.
+Sandra Analia Wong Durand: Ustedes pueden trabajarlo eso también en contexto de pronto de firma o el mismo MOCAUP de pronto para poder desarrollar estas interfaces preliminares.
+Sandra Analia Wong Durand: Ya, como les digo, para efectos de la presentación semanal, yo si necesito, menos la otra semana, pues no, profesora, la base de datos, ya avancé con los prototipos, ¿no?
+Sandra Analia Wong Durand: Ya estoy haciendo alguna indexación.
+Sandra Analia Wong Durand: Eh, busquen y céntrense en su producto mínimo viable, ¿no?
+Sandra Analia Wong Durand: Porque eso es lo importante lo que vamos a revisar.
+Sandra Analia Wong Durand: Céntrense en su producto mínimo viable y tienen que cumplir, obviamente con sus historias usuales.
+Sandra Analia Wong Durand: Ya, eso es consultas, dudas en relación al trabajo, sino para mostrarle los test de aceptación.
+Sandra Analia Wong Durand: ¿Alguna consulta, duda respecto al trabajo?
+Sandra Analia Wong Durand: Me comentan, por favor.
+Sandra Analia Wong Durand: Todo claro.
+Sandra Analia Wong Durand: Vamos entonces a ver los tres aceptaciones.
+Sandra Analia Wong Durand: Tengo un ejemplo de ti.
+02:05:00
+Sandra Analia Wong Durand: Bien, vamos a ver entonces este caso.
+Sandra Analia Wong Durand: Igual lo vuelvo a repetir la próxima sesión.
+Sandra Analia Wong Durand: Eh, dice, no, en este caso esta es una aplicación eh mobile web de eh de manejo de mantenimiento para el contexto de manejo de servicios eh de perdón, mantenimiento de vehículos, ¿okay?
+Sandra Analia Wong Durand: El servicio de mantenimiento de vehículos, ¿no?
+Sandra Analia Wong Durand: Eh, ¿qué es lo que va a hacer esta aplicación?
+Sandra Analia Wong Durand: va a registrar gastos de carga de combustible y servicio, control de mantenimiento del vehículo, registro de información de vehículo, comparación, en este caso, de indicadores de rendimiento del vehículo, registro de la ubicación del vehículo, eh genera agenda de citas para mantenimiento de vehículos y da
+Sandra Analia Wong Durand: notificaciones mobile and friendly, ¿no?
+Sandra Analia Wong Durand: una comunidad, en este caso, de gente que trabaja propiamente dentro de de o que está asociada en este caso al contexto de manejo de vehículos, ¿vale?
+Sandra Analia Wong Durand: Como parte del desarrollo, tengamos en cuenta que nosotros trabajamos, ¿no?, eh en principio la historia de usuario, que es como quiero para eh vamos a trabajar también los criterios de aceptación con escenarios, ¿no?
+Sandra Analia Wong Durand: En este caso, el usuario como técnico especialista, requiero registrar las características del auto y vincularlo al cliente para contar con un repositorio de vehículos actualizado, ¿no?
+Sandra Analia Wong Durand: El escenario va a ser se valida registro de vehículo y aquí tenemos, ¿no?, dado que se verificó que el sistema que la eh que la placa del vehículo no se encuentra registrada y el usuario selecciona la opción nuevo vehículo,
+Sandra Analia Wong Durand: cuando el usuario ingresa todos los campos obligatorios hace clic en el botón registrar, entonces el sistema verifica que se haya ingresado datos válidos en los campos placa, marca, modelo, año, motor, horsepower y el sistema muestra el mensaje que se haya registrado exitosamente los datos del vehículo.
+Sandra Analia Wong Durand: En este caso, este criterio de aceptación va a ser la base para hacer el test de aceptación, ¿okay?
+Sandra Analia Wong Durand: Va a ser la base del test de aceptación.
+Sandra Analia Wong Durand: Entonces, lo tomo como referencia el título de aceptación y lo voy a pasar a un contexto de test de aceptación.
+Sandra Analia Wong Durand: ¿Ya?
+Sandra Analia Wong Durand: ¿Qué es el test de aceptación?
+Sandra Analia Wong Durand: Vamos a colocar lo mismo dado cuando y entonces.
+Sandra Analia Wong Durand: Solo que la diferencia es que los datos y opciones de la aplicación lo pongo entre corchetes, ¿no?
+Sandra Analia Wong Durand: Esto es una eh definición para pseudo código, lo voy a poner entre corchetes, ¿no?
+Sandra Analia Wong Durand: Se verifica, que la placa del vehículo es dato, entonces vamos a colocarlo entre corchetes, no se encuentra registrada y el usuario selecciona una opción nuevo vehículo, también entre corchetes y así con cada uno de los datos, ¿no?
+Sandra Analia Wong Durand: Acá había placa, marca, modelo, año, motor.
+Sandra Analia Wong Durand: ¿Por qué?
+Sandra Analia Wong Durand: Porque esto nos va a permitir a nosotros registrar los inputs y los outputs.
+Sandra Analia Wong Durand: En este caso dice, ¿no?, que eh el usuario va a registrar placa, marca, modelo, año, motor horsepower, es decir, lo que se registra en la aplicación vendría a ser el input.
+Sandra Analia Wong Durand: Y dice, "Y el sistema muestra el mensaje que se haya registrado exitosamente los datos del vehículo." Por lo tanto,
+Sandra Analia Wong Durand: la salida en relación al registro de datos va a ser el contexto de mensaje.
+Sandra Analia Wong Durand: ¿Okay?
+Sandra Analia Wong Durand: Entonces, esto es el test de aceptación propiamente de la aplicación.
+Sandra Analia Wong Durand: ¿Queda claro?
+Sandra Analia Wong Durand: Me comentan, por favor, consultas, dudas, chicos.
+ALEJANDRO ANTONIO DE LA CRUZ CHARUN: maestra, este, al final vamos a tener que entregar un video con el código desarrollado, ¿verdad?
+ALEJANDRO ANTONIO DE LA CRUZ CHARUN: en base a los temas que nos llevó en la primera clase.
+Sandra Analia Wong Durand: Sí, así es.
+Sandra Analia Wong Durand: ¿Alguna consulta adicional?
+ALEJANDRO ANTONIO DE LA CRUZ CHARUN: Si o así tiene que estar desplegado en un dominio o puede ser este un dominio de
+Sandra Analia Wong Durand: un dominio de prueba,
+ALEJANDRO ANTONIO DE LA CRUZ CHARUN: prueba.
+Sandra Analia Wong Durand: no hay problema que yo tenga acceso.
+Sandra Analia Wong Durand: Igual me van a compartir ahí las fuentes y bueno, el acceso.
+Sandra Analia Wong Durand: Vale, muy bien, chicos.
+Sandra Analia Wong Durand: Entonces, eso vendría a ser en este caso el test de aceptación.
+Sandra Analia Wong Durand: Ya también en este caso podrían entonces trabajar, ¿no?, el contexto de interfaces, podrían trabajar el contexto de las métricas y podrían trabajar o ir avanzando con su trabajo para el manejo de los test de aceptación.
+Sandra Analia Wong Durand: ¿Vale?
+Sandra Analia Wong Durand: Eso es.
+02:10:00
+Sandra Analia Wong Durand: ¿Alguna consulta adicional?
+Sandra Analia Wong Durand: Me comentan, por favor, algo que no haya quedado claro.
+Sandra Analia Wong Durand: Ah, me preocupa su silencio.
+Sandra Analia Wong Durand: Ah, bueno, si no hay consultas, no hay dudas, nos quedamos hasta aquí, chicos, el día de hoy.
+Sandra Analia Wong Durand: Muchísimas gracias a todos por su participación.
+Sandra Analia Wong Durand: que tengan muy buenas noches.
+ALEJANDRO ANTONIO DE LA CRUZ CHARUN: Maestra, este, una consulta adicional, disculpe.
+Sandra Analia Wong Durand: Sí, Alejandro,
+ALEJANDRO ANTONIO DE LA CRUZ CHARUN: Se va a tener que hacer las pruebas documentadas, por ejemplo, en Selenium, automatizar pruebas, así.
+Sandra Analia Wong Durand: no sería un plus, ¿no?
+Sandra Analia Wong Durand: Que ustedes en todo caso quieran colocarlo así.
+Sandra Analia Wong Durand: En realidad yo voy a pedir este sí que se ejecuten pruebas, pero no necesariamente automatizadas.
+Sandra Analia Wong Durand: Porque necesito saber que el el grado de conocimiento que tienen ustedes, ¿no?
+Sandra Analia Wong Durand: El grado de explicación que tienen ustedes.
+Sandra Analia Wong Durand: Por eso es que ese seguimiento se manda.
+ALEJANDRO ANTONIO DE LA CRUZ CHARUN: este, por ejemplo, con lo que viene siendo entradas y salidas.
+Sandra Analia Wong Durand: Claro.
+Sandra Analia Wong Durand: Así es.
+ALEJANDRO ANTONIO DE LA CRUZ CHARUN: Ah, ya sería mejor.
+ALEJANDRO ANTONIO DE LA CRUZ CHARUN: Gracias.
+ALEJANDRO ANTONIO DE LA CRUZ CHARUN: que tenga
+Sandra Analia Wong Durand: Muy bien,
+ALEJANDRO ANTONIO DE LA CRUZ CHARUN: una
+Sandra Analia Wong Durand: muy bien, chicos.
+Sandra Analia Wong Durand: Gracias.
+Sandra Analia Wong Durand: Nos vemos.
+Sandra Analia Wong Durand: Hasta luego, cuídense.
+La reunión finalizó después de 02:12:45 👋
+Esta transcripción editable se generó automáticamente y puede contener errores. Los usuarios también pueden cambiar el texto después de que se cree.

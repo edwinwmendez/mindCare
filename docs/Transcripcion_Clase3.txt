@@ -1,0 +1,1022 @@
+﻿37043 (1MB) TALL DE PROY 2-ING SIST E INFO (ASUC01585)
+Asistentes
+ALEJANDRO ANTONIO DE LA CRUZ CHARUN, ALONSO JENCO MENDOZA SOTO, AMELL EDISON ASTURIMA HUANACO, ANDRE GABRIEL SERRANO VALENZA, ARTURO HILDEBRANDO AMADO ROJAS, BERTA QUINTO TAIPE, BRYANS WILLIANS HUAMAN YAURI, CARLOS ALBERTO ANGULO NIQUEN, CARLOS YUDIÑO QUISPE QQUECAÑO, CHRISTIAN EDUARDO ANCI PINTO, CHRISTIAN HUAMANI GUTIERREZ, DANIEL MARCOS CHUMBIPUMA CABREJOS, DAVID EDUARDO SUNI PEUTURI, DAVID LETONA RICRA, EDWIN WILSON MIRANDA PALOMINO, HECTOR JOSE IQUIAPAZA LEONARDO, HENRY PRADO CABRERA, IOMAR DAVID MACURI SANCHEZ, JHON ANGEL AGUILAR TARQUI, JHONN WAGNER PINEDO MARCELO, JUNIOR ABRAHAN LAURENTE ALARCON, LEONEL BORIS GONZALES PENAREZ, Lorena Sherley Carhuamaca Canchanya, MARLON ALONSO RUIZ MORALES, MILTON VELASQUEZ RAURAU, RAUL ANGEL YUCRA PALERO, ROBERTH JHON SANDOVAL MARINES, RONALD JORGE PILCO QUISPE, Sandra Analia Wong Durand, SURIEL ABDEL DE LA CRUZ ORTIZ, VICTOR FERNANDO MASIAS BACA, VICTOR GIOVANNY ANGELES OCROSPOMA, WASHINGTON OLARTE VELASQUEZ, YHON ELVIS QUISPE SANTOS
+Transcripción
+Sandra Analia Wong Durand: Hola, chicos, ¿cómo están?
+Sandra Analia Wong Durand: Muy buenas noches.
+Sandra Analia Wong Durand: Vamos a dar unos minutos, por favor, para que se terminen de incorporar sus compañeros y dar inicio.
+00:05:00
+Sandra Analia Wong Durand: Bien, chicos, muy buenas noches con todos.
+Sandra Analia Wong Durand: Vamos a dar inicio a la sesión del día de hoy.
+Sandra Analia Wong Durand: En esta oportunidad vamos a darle respecto al contexto de la gestión de la configuración en principio, ¿ya?
+00:10:00
+Sandra Analia Wong Durand: eh que justamente trae relación un poco cuáles son los ambientes en realidad que hoy día se pueden manejar, ¿no?
+Sandra Analia Wong Durand: Vamos a hablar este concepto en específico y luego bueno, vamos aondar un poquito más en cómo hoy en día maneja la contextualización ya bueno, de manera mucho más resumida con el contexto de manejo de divops incluso, ¿no?
+Sandra Analia Wong Durand: Dentro del manejo de de conceptos es importante poder conocer este concepto de gestión en la configuración que tiene mucho que ver, ¿no?
+Sandra Analia Wong Durand: Y que es citado incluso en muchos de los marcos de mejora como un elemento clave dentro del proceso, ¿no?
+Sandra Analia Wong Durand: Es quien de alguna manera incluso da pie a estos nuevos modelos que son pues divops, MLOPS, eh que muchos de ellos se basan justamente en este principio que es la gestión de la configuración.
+Sandra Analia Wong Durand: tener en cuenta que esta es una disciplina, ¿no?, que es parte en realidad de cómo vamos nosotros a asegurar la calidad del producto durante el desarrollo y en este caso, cómo es que los miembros del equipo en general van a organizar
+Sandra Analia Wong Durand: en las diferentes partes de las aplicaciones, no solamente las aplicaciones, sino incluso eh cómo se va a organizar la documentación asociada, ¿no?, a la a los proyectos que se van a ir desarrollando.
+Sandra Analia Wong Durand: La idea, obviamente, es que todo esto sea dentro de un contexto de eh de orden, ¿no?, dentro del proceso, ya sea a nivel, en este caso, documentación y a nivel de lo que es la programación como tal, ¿vale?
+Sandra Analia Wong Durand: Como propósito, el gestión de la configuración va a tener algunos elementos, en este caso, pues la identificación de la configuración en principio, luego el control propiamente de la configuración, el manejo de reportería y bueno, el contexto de auditoría,
+Sandra Analia Wong Durand: ¿no?
+Sandra Analia Wong Durand: En todo proceso siempre vamos a a ver que es importante el manejo de, obviamente una vez que desplegamos un proceso si controlarlo, evaluar cómo en este caso se va llevando y luego hacer pues procesos de
+Sandra Analia Wong Durand: auditoría que de alguna manera de fiabilidad a la ejecución de forma adecuada, ¿no?
+Sandra Analia Wong Durand: Entonces, la gestión de la configuración es un proceso que en este caso es visto propiamente por diferentes marcos, como les dije, de mejoras, como en este caso es el CMMI y la NTP 1227, ¿no?
+Sandra Analia Wong Durand: En donde hay capítulos específicos de gestión de la configuración y prácticas específicas de la gestión de la configuración para su ejecución dentro contexto y marco de desarrollo de software.
+Sandra Analia Wong Durand: Aquí vamos a dar un pincelado, ¿no?, de lo que en alguna son algunas de las cosas que vamos a ver en lo que es gestión de la configuración, pero tengamos en cuenta esos cuatro parámetros, ¿no?
+Sandra Analia Wong Durand: Dentro del contexto de la gestión de la configuración, vamos a ver pues que la gestión como tal hay la identificación, ¿no?
+Sandra Analia Wong Durand: Eh, la gestión de cambios, que es parte también del proceso, porque nosotros dentro del del contexto en principio vamos a decir, "Oye, ¿y qué utilizamos?", No, muchos de ustedes me van a comentar, ¿no?, eh, ¿qué repositorios estamos utilizando?
+Sandra Analia Wong Durand: Oh, mira, yo estoy utilizando mi Google, Google One, mi de pronto eh, estoy utilizando de pronto un hardvest, utilizando de pronto eh un GitHub, ¿no?
+Sandra Analia Wong Durand: Cada uno tendrá pues una eh un repositorio específico en donde va a hacer su almacenamiento en este caso, ya sea de información como de codificación, ¿vale?
+Sandra Analia Wong Durand: Eh, por eso es el contexto de identificación de configción y probablemente ustedes dentro de este proceso van a identificar o a decir, "Oye, mira, este, internamente pongámonos los estándares, ¿no? cómo hacer la codificación,
+Sandra Analia Wong Durand: cómo ponerle nombre a los módulos, cómo ponerle nombre a las variables y siamos algún estándar.
+Sandra Analia Wong Durand: A eso le llamamos también gestión de la configuración.
+Sandra Analia Wong Durand: ¿Cómo es que en este caso vas a determinar propiamente qué nombre le vas a dar en este caso a cada uno de los componentes?
+Sandra Analia Wong Durand: ¿Cuál va a ser el estándar?
+Sandra Analia Wong Durand: ¿Cómo en este caso vas a versionar?
+Sandra Analia Wong Durand: Y cuando tú versionas y congelas, va a llegar un momento en donde digan, "Oye, ya terminamos propiamente en este caso, la la codificación ya está okay, ya lo probamos, ya lo revisamos." Okay,
+Sandra Analia Wong Durand: ahora congela la fuente.
+Sandra Analia Wong Durand: Vas a poner comentario diciendo, "Oye, esta es la versión 1.1 finalizada, la versión 1.0 finalizada, la versión 0.99 99 porque quiero que antes de ser uno quiero que la mis lo revise. El equipo se pone de acuerdo para poder determinar en este caso incluso la
+Sandra Analia Wong Durand: nomenclatura que le va a poner a los componentes, ¿no?
+Sandra Analia Wong Durand: Entonces eh a eso le llamamos gestión de la configuración.
+Sandra Analia Wong Durand: hablamos de un contexto de repositorio, un contexto de orden de ese repositorio y un contexto propiamente de nomenclatura y un manejo de versionamiento.
+00:15:00
+Sandra Analia Wong Durand: Ahí son tres elementos que vamos a ver dentro del contexto de la identificación de la gestión de la configuración, ¿vale?
+Sandra Analia Wong Durand: Por otro lado, eh vamos a manejar en este caso los cambios propiamente que se van a manejar dentro del proceso, porque eh probablemente nosotros tengamos ya nuestra fuente congelada y en el camino pues la MIS o la Miss nos dijo de que de pronto
+Sandra Analia Wong Durand: hay que incorporar un cambio o en este caso eh hay un hueco dentro de la aplicación que hemos identificad que de pronto sanearlo.
+Sandra Analia Wong Durand: Entonces dentro del proceso siempre de todo desarrollo puede pasar que nos incorporen cambios en el camino, ¿no?
+Sandra Analia Wong Durand: Entonces, de ser así, yo voy a abrir mi fuente congelada y voy a incorporar el cambio.
+Sandra Analia Wong Durand: Pero todos los cambios, obviamente siempre tienen que ser documentados porque nosotros estamos hablando de un cambio frente a una release que ya está cerrada y culminada, ¿no?
+Sandra Analia Wong Durand: Entonces, yo lo puedo dejar de pronto en la versión uno, hago una réplica, ¿no?, como buena práctica y voy a trabajar sobre la versión dos, ¿no?, propiamente puedo hacer ese ese desarrollo como tal.
+Sandra Analia Wong Durand: Entonces, también dentro del proceso nosotros podemos trabajar o consignar el contexto de cambios dentro del proceso, ¿ya?
+Sandra Analia Wong Durand: Pero esos cambios siempre tienen que ser documentados.
+Sandra Analia Wong Durand: ¿Por qué tienen que ser documentados?
+Sandra Analia Wong Durand: Porque dentro del de la gestión como tal, eh el cambio generalmente o trae consigo un una ampliación de alcance, una ampliación de costo, eh una ampliación de tiempos, ¿no?
+Sandra Analia Wong Durand: Eh el contexto del manejo de la triple restricción que se maneja en PMOK.
+Sandra Analia Wong Durand: Entonces ciertamente eh eso de todas maneras tiene que documentarse, ¿vale?
+Sandra Analia Wong Durand: Hay que evaluar el estatus y hay que evaluar el contexto de manejo de auditorías.
+Sandra Analia Wong Durand: Porque obviamente cuando nosotros vamos desarrollando, imagínense pues que cada uno de ustedes tenga su empresa el día mañana más tarde, presten múltiples servicios, no hagan muchos sistemas, hagan 20, 30, 40, 50 sistemas.
+Sandra Analia Wong Durand: Entonces, imagínense, ¿no?
+Sandra Analia Wong Durand: Todo almacenado en un repositorio, ¿no?
+Sandra Analia Wong Durand: Eh, ¿qué pasa, no?
+Sandra Analia Wong Durand: Si por ejemplo eh la universidad los llama y les dice a ustedes eh eh Washington, quiero que en este caso me desarrolles un software, ¿no?
+Sandra Analia Wong Durand: La nueva aula virtual, ¿no?
+Sandra Analia Wong Durand: Versión x**.
+Sandra Analia Wong Durand: Entonces, ¿qué va a pasar?
+Sandra Analia Wong Durand: Vamos a desarrollar el aula virtual, pero como ustedes son buena gente, ustedes dicen, "Bueno, es mi universidad, mi alma matter, no le voy a dar un año, le voy a dar 2 años de garantía." Entonces,
+Sandra Analia Wong Durand: le dan 2 años de garantía a la universidad.
+Sandra Analia Wong Durand: Okay.
+Sandra Analia Wong Durand: Un día antes de terminar el último día de de la garantía, la universidad los llama y le dice, "Oye, el aula virtual no está funcionando. Ningún alumno puede entrar,
+Sandra Analia Wong Durand: ningún profesor puede entrar.
+Sandra Analia Wong Durand: No podemos hacer nada con la virtual, está fallando." Entonces,
+Sandra Analia Wong Durand: ¿qué sucede cuando sucede eh pasan este tipo de situaciones?
+Sandra Analia Wong Durand: Obviamente tú lo primero que tienes que hacer es ir y ver tu fuente, tu fuente basa que tú tienes en tu repositorio.
+Sandra Analia Wong Durand: Muchas de las cosas que las personas hacen en principio es decir, "Okay, ahorita inmediatamente voy, voy a ver cuál es el problema." Y se la pasan 1,
+Sandra Analia Wong Durand: dos, 3, cu 5 días este viendo.
+Sandra Analia Wong Durand: Y muchas veces el problema, obviamente si en dos años ha funcionado correctamente es raro, ¿no?, que el último día antes de terminar la garantía se valorre y a veces, ¿qué es lo que sucede?
+Sandra Analia Wong Durand: que hay pues cambios que de pronto en la configuración ha desarrollado el mismo usuario, ¿no?, o ha metido mano al código, ¿no?, cuando durante una garantía no pueden ni siquiera afectar el código.
+Sandra Analia Wong Durand: cuestión de la configuración, el hecho de haber guardado mis fuentes me garantiza a mí el poder evaluar que realmente la fuente que yo tengo o que yo envié en su momento hace dos años atrás, realmente es una fuente fidedigna,
+Sandra Analia Wong Durand: limpia y pura y que está correctamente implementada e instalada.
+Sandra Analia Wong Durand: ¿Okay?
+Sandra Analia Wong Durand: Pero, ¿qué pasa si tú vas a buscar tu fuente y no está la fuente?
+Sandra Analia Wong Durand: O sea, caballero, te va a tocar ir y este hacer la evaluación, ver si incluso puedes sacar una copia y si de pronto hay cualquier error, vas a tener que asumir los errores porque no tienes una copia base,
+Sandra Analia Wong Durand: ¿no?, dentro de tu repositorio.
+Sandra Analia Wong Durand: Entonces, el contexto de la gestión de la configuración es importantísimo porque nos permite a nosotros tener en este caso una base o un respaldo en relación a la información que vamos generando.
+Sandra Analia Wong Durand: Eso es importante, ¿vale?
+Sandra Analia Wong Durand: Yo imagino que muchos de ustedes tienen sus propios repositorios y tienen también su información, ¿no?
+Sandra Analia Wong Durand: 100, 200, 300 GB ahí guardado de información totalmente respaldada, ¿no?
+Sandra Analia Wong Durand: Entonces eso es justamente el contexto de manejo, simple y llanamente el organizar, el darle una nomenclatura y el poder ponerle un version, ¿vale?
+Sandra Analia Wong Durand: Entonces, esa es la versión eh más simple, ¿no?, de lo que es la la gestión de la configuración.
+00:20:00
+Sandra Analia Wong Durand: ¿Por qué es importante?
+Sandra Analia Wong Durand: ¿Por qué es importante?
+Sandra Analia Wong Durand: ¿Por qué creen que es importante la gestión de la configuración?
+Sandra Analia Wong Durand: A ver, revisen, por favor.
+Sandra Analia Wong Durand: Pueden googlear un minuto, preguntarle a Claudia, MinT, lo que ustedes quieran.
+Sandra Analia Wong Durand: Este, y a ver, coméntenme por qué es importante la gestión de la configuración.
+Sandra Analia Wong Durand: Me ponen en el chat, por favor.
+Sandra Analia Wong Durand: Hay un minuto para que puedan revisar.
+Sandra Analia Wong Durand: M.
+Sandra Analia Wong Durand: A ver, chicos, ¿qué dice el?
+Sandra Analia Wong Durand: A ver, por favor, me comentan.
+Sandra Analia Wong Durand: Solamente está Leonel en clase.
+Sandra Analia Wong Durand: A ver, Leonel nos dice, "Es importante porque permite controlar, supervisar y mantener un sistema red, aplicación o infraestructura de manera eficiente y segura." Muy bien.
+Sandra Analia Wong Durand: ¿Qué dice el resto?
+Sandra Analia Wong Durand: A ver, un minuto más.
+00:25:00
+Sandra Analia Wong Durand: A ver, ahí les comento ya dentro del proceso de manejo e gestiando la configuración eh pasa y les voy a contar aquí un caso eh que sucedió a nivel de banca de un contexto de una organización que en este caso tuvo
+Sandra Analia Wong Durand: eh a su cargo el el contexto de una tercerización en lo que es el contexto de pruebas, ¿no?
+Sandra Analia Wong Durand: Porque las pruebas como servicio también se pueden tercerizar.
+Sandra Analia Wong Durand: Entonces, esta empresa tenía o este banco tenía eh a su cargo eh una empresa tercera que en este caso le hacía el control de calidad y en su contrato esta empresa tenía que ser pues una empresa con las estrellas porque obviamente le estaba prestando en este caso servicios al
+Sandra Analia Wong Durand: banco.
+Sandra Analia Wong Durand: Entonces, parte de las estrellas era que contaba con CMMI, no me recuerdo bien si era nivel 3 o nivel CCO, pero en esos niveles tiene que manejarse de todas maneras el contexto del manejo de la gestión de la
+Sandra Analia Wong Durand: configuración es parte del proceso.
+Sandra Analia Wong Durand: ¿Okay?
+Sandra Analia Wong Durand: Entonces, obviamente al tú tener estrellas como organización, obviamente tu tarifa es mucho más alta, ¿no?
+Sandra Analia Wong Durand: Que una que de pronto no tiene las estrellas a nivel de certificaciones.
+Sandra Analia Wong Durand: Entonces, ¿qué sucede?
+Sandra Analia Wong Durand: Eh, este, bueno, en el caso del banco, pues pasan por como por cinco revisiones el hecho de que una fuente pueda pasar luego ambiente eh productivo, ¿no?
+Sandra Analia Wong Durand: Entonces, y obviamente uno de los últimos niveles es el la empresa de testing, que en este caso hacía la revisión.
+Sandra Analia Wong Durand: Entonces, eh pasa de que en una oportunidad nos dicen cambian una fuente, pasa pues por los diferentes niveles de aprobación, bueno, se ejecuta, destino prueba, esta empresa tercera lo prueba y pasa a ambiente productivo.
+Sandra Analia Wong Durand: ¿Qué sucede en este interno, llega a fin de mes y llegado a fin de mes eh obviamente el banco se gerente, la gerente de finanzas se preocupó porque dice, "Oye, deb ingresar, por darles un ejemplo, ah, este 500,000 el día de hoy y,
+Sandra Analia Wong Durand: o sea, medio millón, ah, medio millón, ¿no?
+Sandra Analia Wong Durand: El momento que lo detectaron ya el banco estaba perdiendo 800,000.
+Sandra Analia Wong Durand: Entonces, eh y bueno, los gerentes financieras es raro porque es atípico, ¿no?
+Sandra Analia Wong Durand: Que los clientes no paguen.
+Sandra Analia Wong Durand: Entonces va donde el gerente sistema dice, "Oye, han hecho algo porque los clientes no están pagando." Eh,
+Sandra Analia Wong Durand: están viendo muchos clientes, incluso a querer pagar y las cajas están reportando de que no tienen deuda.
+Sandra Analia Wong Durand: Entonces, eh, ¿qué pasa?
+Sandra Analia Wong Durand: Eh eh en esa parte de de la revisión se dan cuenta pues que una de las fuentes que habían tomado como base eh no tenía en este caso eh por decir habían tomado la fuente ver 5
+Sandra Analia Wong Durand: y esa fuente no tenía pues el contexto de manejo de pagos, ¿no?
+Sandra Analia Wong Durand: Ya la persona había hecho simple y llanamente una inserción de una línea de código, pasó por los cinco niveles de revisión solamente la línea de código, se va la a la empresa de testing, revisan solo la línea de código y lo instalan ambiente productivo.
+Sandra Analia Wong Durand: Nadie se fijó en la versión que había tomado como base programador para poder en este caso desarrollar su proyecto y obviamente había tomado una versión desactualizada, una versión desactualizada y eso así hizo que pues el banco en este caso eh no
+Sandra Analia Wong Durand: cobrara.
+Sandra Analia Wong Durand: En esa versión que le había tomado no estaba el contexto de manejo de pago, ¿no?
+Sandra Analia Wong Durand: Y por lo tanto, eh cuando va van a van los clientes a hacer los pagos, pues obviamente aparecía que no tenían deuda, ¿no?
+Sandra Analia Wong Durand: Ahí que obviamente para un banco decir, "Oye, ¿sabes que mi sistema está fallando?" un poco complejo,
+Sandra Analia Wong Durand: ¿no?
+Sandra Analia Wong Durand: Porque aquí viene pues el contexto de confianza, el contexto de marca, ¿no?
+Sandra Analia Wong Durand: Y sobre todo para organizaciones pues que son tan grandes, ¿no?
+Sandra Analia Wong Durand: ¿Qué sucede?
+Sandra Analia Wong Durand: Que en este caso pues eh el banco pues ya tenía a ese momento millón 1200 de pérdida y tenía que tomar una decisión.
+Sandra Analia Wong Durand: O sea, eh le decimos a los a los clientes que paguen el día de hoy, que ya pues ya pasaron dos días y tienen tres días habían pasado y obviamente van a tener intereses, no les cobramos, ¿qué hacemos?
+00:30:00
+Sandra Analia Wong Durand: Se enfrentaron obviamente esa decisión.
+Sandra Analia Wong Durand: Obviamente el banco en principio de inicio hizo rollback, ¿no?, a su cambio, pero tenían que evaluar qué hacer con los clientes que ya habían tenido vencimiento de pago y que obviamente habían tenido intención de pago y que no habían podido pagar por el error que se había cometido.
+Sandra Analia Wong Durand: En ese escenario, el banco decide, ¿okay?, perder ese 1200 por justamente el contexto de de marca y de confianza, ¿no?, propiamente de de poder enfrentar en este caso pues a todo el público masivo, decirle, "Oye, este, ¿sabes qué?
+Sandra Analia Wong Durand: Est por este problema que problemita que hemos tenido la gestión de la configuración este tu pago pues no se ha podido visualizar este mes, ¿no?
+Sandra Analia Wong Durand: Entonces ellos deciden en ese caso tardar el 1200. Entonces, esto, por ejemplo, es un tema que realmente y vemos un poquito el de importancia, ¿no?, que tiene el hecho de poder evaluar una fuente dentro de un contexto de manejo de programación,
+Sandra Analia Wong Durand: ¿no?
+Sandra Analia Wong Durand: No solamente eso, a nivel incluso documentación es algo que de todas maneras tiene que evaluar para que no ocurran imprevistos propiamente dentro del proceso.
+Sandra Analia Wong Durand: Entonces es un este es, por ejemplo, es un ejemplo totalmente trágico, ¿no?
+Sandra Analia Wong Durand: que que definitivamente pasó en su momento y que puede ocasionar en este caso grandes pérdidas económicas.
+Sandra Analia Wong Durand: Vale, queda claro eso me comentan, por favor, chicos.
+Sandra Analia Wong Durand: Están
+BERTA QUINTO TAIPE: Sí, ingeniera.
+Sandra Analia Wong Durand: Gracias.
+Sandra Analia Wong Durand: Gracias, Berta.
+Sandra Analia Wong Durand: Muy bien.
+Sandra Analia Wong Durand: A ver, Bart nos dice, "Es el puente entre un producto genérico y una solución que se adapta a las necesidades reales. Eh,
+Sandra Analia Wong Durand: básicamente tiene que ver con el contexto, como les dije, de nomenclatura, con el contexto de de del repositorio y con el contexto de versionamiento, ¿vale?
+Sandra Analia Wong Durand: Entonces, el proyecto obviamente tiene que tener eh una adaptación en relación a lo que se defina, ¿no?, dentro del proceso y como equipo, en este caso si es un equipo ágil, defina o si es una organización, generalmente las organizaciones ya tienen estándares definidos,
+Sandra Analia Wong Durand: ¿no?
+Sandra Analia Wong Durand: Cuando tú colocas tu fuente ya inmediatamente se va grabando la primera versión, eh incluso tienen estándares para colocar los nombres.
+Sandra Analia Wong Durand: Entonces eso ya de alguna manera ya existe dentro del proceso, ¿vale?
+Sandra Analia Wong Durand: Eh, luego viene el contexto de manejo, ¿no?
+Sandra Analia Wong Durand: Habíamos hablado contexto de auditoría, que es importante porque obviamente eh si es que no hay un un manejo a te autoría constante, muchas veces el manejo del aprendizaje se pierde, ¿no?
+Sandra Analia Wong Durand: Como es el caso que les he contado, en donde realmente pues el programador obviamente no conocía, desconocía del tema de la gestión de la configuración y obviamente pues tomo pues otra cualquier fuente pues no dentro del proceso, no necesariamente tomó la última versión.
+Sandra Analia Wong Durand: Entonces, dentro de los de las organizaciones hoy en día, pues hay mucho contexto de manejo de aprendizaje, ¿no?
+Sandra Analia Wong Durand: En relación a oye, ¿qué estándar debes seguir?
+Sandra Analia Wong Durand: ¿Qué fuente vas a tomar?
+Sandra Analia Wong Durand: ¿Cómo vas a hacer la réplica de pronto de las ramas?
+Sandra Analia Wong Durand: se maneja mucho hoy en día, ¿no?, para no poder, en este caso, es más, hay un manejo incluso de una administración, ¿no?, propiamente de de del manejo de la gestión de la configuración para poder ser, en este caso llevado a cabo dentro de las organizaciones como tal,
+Sandra Analia Wong Durand: ¿vale?
+Sandra Analia Wong Durand: Entonces, eh bueno, eso ya un poquito lo vimos.
+Sandra Analia Wong Durand: Eh, ¿cuáles son los principios?
+Sandra Analia Wong Durand: Bueno, vamos a ver aquí la definición, la identificación y definición de los ítems de configuración.
+Sandra Analia Wong Durand: Y cuando hablamos de items, hablamos de documentos, ¿no?
+Sandra Analia Wong Durand: Por ejemplo, en nuestro caso, nuestro productlock, nuestro refinamiento de historia, eh qué son los documentos que en este caso podríamos ir trabajando, nuestro documento de arquitectura, nuestro modelo de base de datos y la codificación en sí de de todo lo que vamos a
+Sandra Analia Wong Durand: desarrollar a nivel de software.
+Sandra Analia Wong Durand: Ya, esos son los items de configuración, ¿vale?
+Sandra Analia Wong Durand: Luego tenemos el manejo del control de versiones, ¿no?
+Sandra Analia Wong Durand: El manejo de control de cambios.
+Sandra Analia Wong Durand: Eh, si es que yo tomo una fuente y voy a hacer cambios, tengo que también ahí documentar, ¿no?
+Sandra Analia Wong Durand: El manejo de trazabilidad, en este caso de de la documentación.
+Sandra Analia Wong Durand: Y esto es importante porque dentro del manejo de trazabilidad eh lo ideal obviamente es que en el camino no se pierdan los requisitos, ¿no?
+Sandra Analia Wong Durand: Entonces, ¿qué es lo que sucede si yo tengo, por ejemplo, la historia de usuario uno eh a la número 100, de la 1 a la 100?
+Sandra Analia Wong Durand: La idea es que hayan criterios deción que tengan correspondencia a esas 100 historias de usuari.
+Sandra Analia Wong Durand: No puede pasar de que yo tenga pues correspondencia a 80 historias de usuarias nada más en lo que son criterios de aceptación.
+00:35:00
+Sandra Analia Wong Durand: Eso no puede pasar.
+Sandra Analia Wong Durand: Entonces, cuando nosotros hablamos del contexto de trazabilidad tiene que estar bien documentado que frente a la historia uno hay pues dos criterios de aceptación, frente a la historia dos hay tres criterios de aceptación.
+Sandra Analia Wong Durand: Entonces, frente a cada historia usuario hay criterios de aceptación que están que tienen correspondencia como tal, ¿vale?
+Sandra Analia Wong Durand: Y hay también una codificación que respalda esa historia de usuario para que luego se pueda ser probada por el criterio de aceptación.
+Sandra Analia Wong Durand: A eso le llamamos trazabilidad.
+Sandra Analia Wong Durand: Bueno, tenemos la build, tenemos el release, bueno, la línea base también en este caso que se va a ir alando en este caso cuando vayamos eh gestionando versiones y sobre todo congelando productos, ¿no?
+Sandra Analia Wong Durand: Yo le llamo el congelar producto, la línea que ya queda final, ya es como decir la la versión final del documento que vamos a enviar por nuestro producto académico, por ejemplo, ¿no?
+Sandra Analia Wong Durand: Esa es la línea base, ¿vale?
+Sandra Analia Wong Durand: eventos de la configuración, como les decía, están los íems de configuración y dentro de este proceso, bueno, están los archivos de codo, los test, documento de diseño, ¿no?
+Sandra Analia Wong Durand: Y análisis, manuales de usuario, configuraciones, entre otros, ¿no?
+Sandra Analia Wong Durand: Como tal, que en este caso deben estar bajo el control de la configuración y obviamente eh evaluar con con el tiempo también cuáles se van sumando, ¿no?
+Sandra Analia Wong Durand: Cuáles van sumando.
+Sandra Analia Wong Durand: A veces hacemos varias carpetas de repositorio más.
+Sandra Analia Wong Durand: La rama ya es una rama estándar, ¿no?
+Sandra Analia Wong Durand: Para todos los proyectos.
+Sandra Analia Wong Durand: Cada vez que nos dicen, "Oye, no proyecto." Ah,
+Sandra Analia Wong Durand: una réplica de la rama, una rama ejemplo, ¿no?
+Sandra Analia Wong Durand: Por por decir que ya las organizaciones como tal ya tienen estandarizada, dicen, "Bueno, hay que tomar esta rama ejemplo y todos los proyectos se dan y se ejecutan bajo esa rama ejemplo como tal. Eh,
+Sandra Analia Wong Durand: beneficio, bueno, en este caso va a permitir identificar las piezas que forman parte del producto que se está desarrollando, ¿no?
+Sandra Analia Wong Durand: Va a permitir controlar en este caso el manejo de los cambios, eh mantener también la trazabilidad de todos los componentes y saber qué se entrega en un release dado, ¿no?
+Sandra Analia Wong Durand: Eh, en este caso, cuándo fue entregado, qué artefactos en este caso también han sido modificados, ¿no?
+Sandra Analia Wong Durand: Muchas de las veces dentro del proceso de gestión de la configuración llega no solamente el contexto de manejo documentación y nomenclatura, sino incluso en la documentación, ¿no?
+Sandra Analia Wong Durand: Por ejemplo, cabecera detalle dentro del manejo la eh de la fundación, perdón, cabecera fin, inicio fin.
+Sandra Analia Wong Durand: Eh, dentro de una codificación que yo estoy desarrollando, pones pues tu nombre, ¿no?
+Sandra Analia Wong Durand: Inicia, qué nombre de proceso es voy a hacer, ¿en qué termina esta codificación?
+Sandra Analia Wong Durand: ¿Quién lo desarrolló?
+Sandra Analia Wong Durand: En algunos casos hasta ponen el número de teléfono del programador.
+Sandra Analia Wong Durand: Eh, 10 años después yo tengo el teléfono y puedo llamarlo.
+Sandra Analia Wong Durand: No puedo decirle, "Okay, mira, es que ahora yo soy la nueva desarrolladora, soy la nueva programadora. este y quiero que me expliques de pronto tal parte del
+Sandra Analia Wong Durand: código, ¿no?
+Sandra Analia Wong Durand: Entonces ese tipo de situaciones, por ejemplo, ayudan, ¿no?
+Sandra Analia Wong Durand: Sobre todo cuando mantenimiento, ¿no?
+Sandra Analia Wong Durand: Porque cuando tú haces mantenimiento te enfrentas pues a 20,000, 30,000, 50,000, 60,000 líneas de código y muchas veces ese proceso de mantenimiento es arduo porque obviamente no lo conocemos, no conocemos el proceso y échate a entender el código.
+Sandra Analia Wong Durand: Entonces, parte de las buenas prácticas en la gestión de la configuración te dice, "Oye, documenta el código, ¿no?" Y el proceso de documentación de código tiene que ver con el hecho de poder explicar en este caso
+Sandra Analia Wong Durand: e con breves palabras dos o tres líneas o una línea dependiendo el estándar, este, ¿qué cosa hace esa esación de código?
+Sandra Analia Wong Durand: ¿Quién lo desarrolló?
+Sandra Analia Wong Durand: Y como les digo, en algunos casos ponen hasta el número del programador, ¿no?
+Sandra Analia Wong Durand: Yo he visto casos en donde he visto número de teléfono del programador, correo electrónico, ¿no?
+Sandra Analia Wong Durand: Para que en este caso lo lo puedan llamar o contactar en caso pues el tiempo y ya este hay otras personas que tengan que tener entendimiento mucho más claro de de la complicación que se viene trabajando.
+Sandra Analia Wong Durand: Y es buenísimo porque definitivamente hay un respaldo, ¿no?, propiamente de alguien más a quien tú puedes contactar, ¿vale?
+Sandra Analia Wong Durand: Eh, por otro lado, bueno, eh, eso es el manejo de control de cambios, el manejo de la trazabilidad que un poco les comentaba, en donde también pues se se evalúa, oye, mira, haciendo el historio de usuario uno, se documenta en el código o corresponde est el historio usuario dos y en este caso eh se tienen
+Sandra Analia Wong Durand: incluso ya los criterios asociados que se van a aprobar, ¿no?
+Sandra Analia Wong Durand: Ya sean test unitarios, eh test funcionales que se vayan a hacer.
+Sandra Analia Wong Durand: se va trabajando ese proceso de manejo de gestión de la configuración.
+Sandra Analia Wong Durand: Eh, esto es un poquito el manejo de las funciones básicas que se van a trabajar, ¿no?
+00:40:00
+Sandra Analia Wong Durand: Eh, lo vimos manejo de identificación, manejo de evaluación de de cómo se encuentra el control y bueno, el manejo de auditoría, eh, del manejo de la gestión de la configuración, ¿no?
+Sandra Analia Wong Durand: Dentro de este proceso está la identificación y control.
+Sandra Analia Wong Durand: Son actividades críticas para un concepto clave enal rápida adaptación a los cambios, ¿no?
+Sandra Analia Wong Durand: La gestión de la configuración es importante en desarrollo esa agilidad porque necesita soportar cambios frecuentes.
+Sandra Analia Wong Durand: No olvidemos que el marco de agilidad como tal es un marco que tiene mucho que ver con el contexto de manejo de agilidad, de perdón, de cambios, ¿no?
+Sandra Analia Wong Durand: El marco en sí se dice que es un marco susceptible a cambios, ¿no?
+Sandra Analia Wong Durand: A cambios.
+Sandra Analia Wong Durand: ¿Por qué?
+Sandra Analia Wong Durand: Porque muchas veces los requisitos suelen ser ambiguos.
+Sandra Analia Wong Durand: Entonces, si los requisitos son ambiguos, nosotros en el camino vamos a a perfeccionar el requisito, vamos a desarrollar los criterios de aceptación asociados y obviamente eso puede generar cambios dentro del proceso, ¿no?
+Sandra Analia Wong Durand: Entonces eh eso es dentro del manejo del control de la configuración, ¿vale?
+Sandra Analia Wong Durand: habla un poquito de los manejos de cambios, de las líneas bases, de los espacios de trabajo, ¿no?
+Sandra Analia Wong Durand: Repositorios en este caso que se van a ir manejando en el desarrollo del proyecto.
+Sandra Analia Wong Durand: Por otro lado, también hablamos del del manejo múltiple, sobre todo de de contexto específico de este de uso, obviamente o de manejo de la codificación, ¿no?
+Sandra Analia Wong Durand: que ahora ya es factible que podamos hacer pues cambio sobre un mismo código como tal, ¿no?
+Sandra Analia Wong Durand: Entonces, eso también ayuda muchísimo dentro del proceso.
+Sandra Analia Wong Durand: Eh, identificar, controlar, auditar y reportar.
+Sandra Analia Wong Durand: Bueno, son principios independientes de la metodología, ¿no?
+Sandra Analia Wong Durand: La implementación de la gestión de la configuración se debe ajustar para asegurar que los principios ágiles permanezcan intactos, dice, ¿no?
+Sandra Analia Wong Durand: Sin dañar principios propios de la gestión de la configuración, ¿no?
+Sandra Analia Wong Durand: Entonces, mientras que los cuatro principios se respeten, la gestión de la configuración se puede aplicar en diferentes maneras y en distintas metodologías.
+Sandra Analia Wong Durand: ¿Por qué se dice esto?
+Sandra Analia Wong Durand: Porque obviamente los proyectos que nosotros vamos a manejar pueden ser diversos.
+Sandra Analia Wong Durand: manejamos proyectos de desarrollo.
+Sandra Analia Wong Durand: Oye, podemos hacer una migración, podemos manejar un proyecto de pronto de de analítica de datos.
+Sandra Analia Wong Durand: Entonces, nuestros proyectos pueden ser diversos.
+Sandra Analia Wong Durand: Vamos a aplicar un proyecto de IA.
+Sandra Analia Wong Durand: Entonces texto metodológico de la aplicación de proyecto es diferente en el contexto de manejo de de información.
+Sandra Analia Wong Durand: el desarrollo de un sistema tradicional, eh por darles un ejemplo, ¿no?
+Sandra Analia Wong Durand: Recursos humanos, ¿no?
+Sandra Analia Wong Durand: Obviamente eh voy a aplicar la metodología, mi historia de usuario y todo ello, pero si hablamos de migración, yo lo que voy a trabajar aquí es más un contexto de de evaluar la información inicial, preparar la data y puedo trabajar gestión la configuración,
+Sandra Analia Wong Durand: puedo gestionar la configuración también porque siempre hay un contexto inicial que dice la definición de item de la configuración.
+Sandra Analia Wong Durand: Entonces, tengo que saber específicamente qué artefactos voy a voy a voy a generar como parte de ese proceso.
+Sandra Analia Wong Durand: Y es buenísimo porque eso es algo que a veces están desarrollando proyectos y no se dan cuenta, ¿no?
+Sandra Analia Wong Durand: Tú tú llegas a una organización y dices, "Estoy haciendo un proyecto de migración." Okay.
+Sandra Analia Wong Durand: ¿Cuáles son los entregables?
+Sandra Analia Wong Durand: Ah, bueno, migrar, pues, ¿no?
+Sandra Analia Wong Durand: Migrar la información.
+Sandra Analia Wong Durand: Y no es necesariamente migrar la información.
+Sandra Analia Wong Durand: Oye, tienes que dejar un documento de análisis, un documento de diseño, vas a dejar un documento de arquitectura.
+Sandra Analia Wong Durand: ¿Qué documentación asociada hoy en día?
+Sandra Analia Wong Durand: Pues incluso nos piden documentación, ¿no?
+Sandra Analia Wong Durand: Eh, de datos, ¿no?, propiamente.
+Sandra Analia Wong Durand: Entonces, ¿qué información vas a dejar frente a cada proyecto que tú vas a desarrollar?
+Sandra Analia Wong Durand: Oye, voy a hacer IA.
+Sandra Analia Wong Durand: ¿Qué vas a dejar como proyecto en en el desarrollo de IA?
+Sandra Analia Wong Durand: Oye, voy a dejar en este caso eh la el refinamiento del dato, el manejo algorítmico, en este caso las métricas aplicadas, procesamiento de los datos.
+Sandra Analia Wong Durand: Ah, mira, pues estás dejando entregables propiamente y a eso nosotros le llamamos items de configuración, ¿vale?
+Sandra Analia Wong Durand: Ya sea, como le dije, a nivel codificación o a nivel documentación.
+Sandra Analia Wong Durand: Y eso definitivamente es una buena práctica.
+Sandra Analia Wong Durand: Por eso se dice que la gestión de la configuración es adaptable a cualquier metodología como tal los métodos de trabajo.
+Sandra Analia Wong Durand: ¿Vale?
+Sandra Analia Wong Durand: ¿Queda claro ese punto?
+Sandra Analia Wong Durand: ¿Me confirman, por favor?
+Sandra Analia Wong Durand: ¿Tienen dudas, consultas?
+Sandra Analia Wong Durand: Todo claro.
+Sandra Analia Wong Durand: Muy bien.
+Sandra Analia Wong Durand: Después van a hacer su gestión de la configuración de su proyecto.
+Sandra Analia Wong Durand: Ah, bien.
+Sandra Analia Wong Durand: Entonces, vamos a establecer el ambiente de gestión de la configuración, como les dije, ¿no?
+Sandra Analia Wong Durand: El manejo del control de versiones, la el manejo de la línea base, la automatización de los bill, ¿no?
+00:45:00
+Sandra Analia Wong Durand: ¿Cómo voy a hacer yo el despliegue.
+Sandra Analia Wong Durand: Por eso que les decía, ¿no?
+Sandra Analia Wong Durand: El testing unitario y la integración continua.
+Sandra Analia Wong Durand: ¿Por qué se habla eh por qué les decía yo que esto es la base?
+Sandra Analia Wong Durand: No les decía, esto es la base del div del cop de m lops.
+Sandra Analia Wong Durand: ¿Por qué?
+Sandra Analia Wong Durand: Porque justamente aquí manejamos todo.
+Sandra Analia Wong Durand: Manejamos repositorio, versiones, líneas base, los manejo de bills, manejo de despliegue, el testing unitario y la integración continua como tal de todos los proyectos.
+Sandra Analia Wong Durand: Entonces, esto es la base justamente para todos estos procesos de automatización con herramientas que hoy en día se maneja dentro de las organizaciones como tal, ¿vale?
+Sandra Analia Wong Durand: Disculpen que está que se me va la voz.
+Sandra Analia Wong Durand: Bueno, eh como manejo de prácticas, bueno, tenemos ello eh la línea base.
+Sandra Analia Wong Durand: Bueno, tenemos en este caso el manejo de líneas bases.
+Sandra Analia Wong Durand: Las líneas bases van a proveer en este caso una base estable para continuar la evolución de los items de configuración.
+Sandra Analia Wong Durand: Yo parto de algo, ¿no?
+Sandra Analia Wong Durand: Sobre todo cuando yo voy a tomar como referencia, oye, mira, ¿sabes qué?
+Sandra Analia Wong Durand: Tienes que hacer un mantenimiento al sistema existente de recursos humanos.
+Sandra Analia Wong Durand: agrega el otro módulo.
+Sandra Analia Wong Durand: Ah, okay, perfecto.
+Sandra Analia Wong Durand: Voy a tomar la línea base que existe y sobre ello voy a generar un nuevo proyecto, ¿no cierto?
+Sandra Analia Wong Durand: Entonces, tomo como referencia una base existente.
+Sandra Analia Wong Durand: Eh, la línea basis son un instrumento que van a permitir identificar los productos generados.
+Sandra Analia Wong Durand: Ya, la implementación de las líneas bases dependerá de las herramientas de versionado que se estén utilizando.
+Sandra Analia Wong Durand: Aquí estamos hablando justamente del contexto de herramientas.
+Sandra Analia Wong Durand: ¿Okay?
+Sandra Analia Wong Durand: el proceso de manejo de herramientas podríamos manejar diversos tipos de herramientas, por ejemplo, como repositorios.
+Sandra Analia Wong Durand: ¿Qué repositorios conocemos?
+Sandra Analia Wong Durand: Les dije hace un rato algunos.
+Sandra Analia Wong Durand: A ver, cuéntenme qué repositorio conocemos.
+Sandra Analia Wong Durand: A mí me lo ponen en el chat, por favor.
+Sandra Analia Wong Durand: Robert, Robert, ¿querías comentar algo?
+ROBERTH JHON SANDOVAL MARINES: Sí, profesora.
+ROBERTH JHON SANDOVAL MARINES: Bueno, hay diversos repositorios.
+ROBERTH JHON SANDOVAL MARINES: Deentre los más conocidos, yo podría listar GitHub, GitLab, PitBcket, ¿no?
+Sandra Analia Wong Durand: Muy bien, Robert.
+Sandra Analia Wong Durand: Correcto.
+Sandra Analia Wong Durand: Muy bien.
+Sandra Analia Wong Durand: A ver, muy bien.
+Sandra Analia Wong Durand: ¿Algún otro repositorio conozcan?
+Sandra Analia Wong Durand: Ahí sus compañeros mencionaron algunos BBet.
+Sandra Analia Wong Durand: Yo les mencioné Harvest.
+Sandra Analia Wong Durand: A ver, otro.
+Sandra Analia Wong Durand: Académico cielo.
+Sandra Analia Wong Durand: Ah, muy bien también.
+Sandra Analia Wong Durand: Bueno, son repositores académicos también.
+Sandra Analia Wong Durand: Muy bien, David.
+Sandra Analia Wong Durand: Claro también que existen, ¿no es cierto?
+Sandra Analia Wong Durand: Entonces, dentro del proceso de de manejo de de reposit de herramientas, hablamos justamente un contexto de manejo de repositorios.
+Sandra Analia Wong Durand: Luego hablamos también y lo vimos en la gráfica, ¿no?
+Sandra Analia Wong Durand: Aquí que eh aquí estamos hablando de la gestión de la línea base, pero hablábamos también de manejo incluso de testing unitarios, ¿no?
+Sandra Analia Wong Durand: Entonces también ahí podemos manejar otro tipo de herramientas dentro del contexto de manejo de teste unitario.
+Sandra Analia Wong Durand: Entonces existen también herramientas que yo voy a trabajar dentro de este proceso, ¿vale?
+Sandra Analia Wong Durand: Loss que incluye una línea base dependerán del tipo de línea base que se esté generando.
+Sandra Analia Wong Durand: Línea base de software, línea base de la iteración y la release, ¿no?
+Sandra Analia Wong Durand: Porque nosotros a veces decimos, "Okay, estoy trabajando el sprint uno, ¿okay? ¿Y cuál es lo que sigue?" El sprint dos,
+Sandra Analia Wong Durand: el siguiente sprint.
+Sandra Analia Wong Durand: Entonces, voy a tomar como base el sprint 1. Esa va a ser mi línea base.
+Sandra Analia Wong Durand: Oye, termina el sprint 2. ¿Cuál es tu línea base para tu sprint 3?
+Sandra Analia Wong Durand: El sprint 2, porque es interactivo incrementar como producto, ¿vale?
+Sandra Analia Wong Durand: Y bueno, tenemos la línea base también de la documentación, ¿no?, que es otro proceso también que se va a manejar dentro del contexto de desarrollo.
+Sandra Analia Wong Durand: Sí. Luego tenemos la automatización de las bills, eh también la automatización de los despliegues, el manejo de testing unitario, ¿no?
+00:50:00
+Sandra Analia Wong Durand: Que también se puede manejar.
+Sandra Analia Wong Durand: Dentro del manejo de lo que es la implementación se debe identificar quién del equipo será responsable de asegurar la correcta implementación de la gestión de la configuración.
+Sandra Analia Wong Durand: Muchas veces dentro de los procesos, en este caso, se maneja eh un gestor de la configuración, ¿no?
+Sandra Analia Wong Durand: Dentro de las eh herramientas que hoy en día se maneja como Debobs, como Dipscops, como MLOPS, eh se maneja un gestor o un gestor que en este caso es el responsable, ¿no?, de toda la gestión del devops,
+Sandra Analia Wong Durand: la gestión de en este caso de del MLOs, la gestión del de cops, dependiendo cómo cómo se encuentran, pero en el fondo pues es un gestor de configuración, ¿vale?
+Sandra Analia Wong Durand: Eh, dice, "Toda la estrategia de la gestión de la configuración se va a definir en un plan que es el plan de la gestión de la configuración. Tengamos en cuenta que esto es una buena práctica,
+Sandra Analia Wong Durand: ¿no?
+Sandra Analia Wong Durand: Por lo tanto, eh tiene que haber un plan de gestión de la configuración.
+Sandra Analia Wong Durand: Muchas veces nos abocamos a la ejecución de herramientas como es un Devo y cuando volteas y dice, "Oye, ¿y la documentación? ¿Y cuál es el procedimiento?
+Sandra Analia Wong Durand: ¿Voy a generar un nuevo proyecto?
+Sandra Analia Wong Durand: ¿Cómo tengo que hacer?
+Sandra Analia Wong Durand: ni siquiera saben cómo hacerlo porque simple y llanamente ejecutaron un piloto, hicieron pues uno un proyecto único en el manejo de la gestión de la configuración eh y bueno, se olvidaron de hacer la documentación.
+Sandra Analia Wong Durand: Entonces, cuando llega proyecto dos, proyecto tres, proyecto cuatro, no saben ni siquiera cómo hicieron el proyecto uno.
+Sandra Analia Wong Durand: Por lo tanto, la definición de un plan de la gestión de la configuración es importante, ¿vale?
+Sandra Analia Wong Durand: En cada iteración al comienzo se verifican que están cubiertas y soportadas todas las necesidades de la gestión de la configuración, es decir, todo el ciclo como tal, ¿no?
+Sandra Analia Wong Durand: Las prácticas se integran al ritmo del proyecto.
+Sandra Analia Wong Durand: ¿Okay?
+Sandra Analia Wong Durand: Conforme yo voy avanzando, voy incorporando nuevas prácticas.
+Sandra Analia Wong Durand: Primero, como le digo, identificaremos los items deig el repositorio, luego los items de configuración, luego las ramas, en este caso dentro de las carpetas para poder colocar los entregables, la nomenclatura.
+Sandra Analia Wong Durand: Entonces voy avanzando poco a poco, ¿vale?
+Sandra Analia Wong Durand: El plan de la gestión de la configuración es el documento que va a guiar en este caso la estrategia de la gestión de la configuración de todo proyecto, ¿okay?
+Sandra Analia Wong Durand: Y bueno, va a contener la definición de roles y responsabilidades.
+Sandra Analia Wong Durand: ¿Quién es responsable de identificar los items de configuración, repositorios, permisos, es decir, quién tiene acceso a la generación de nuevas ramas?
+Sandra Analia Wong Durand: ¿Quién tiene acceso a congelar entregables, quién tiene acceso a desbloquear entregables congelados?
+Sandra Analia Wong Durand: ¿Quién tiene acceso a proyecto 1 2 3?
+Sandra Analia Wong Durand: ¿Quién tiene acceso a a todas las ramas específicas?
+Sandra Analia Wong Durand: Hay en este caso un manejo de permisos también, ¿no?
+Sandra Analia Wong Durand: Herramientas.
+Sandra Analia Wong Durand: ¿Qué herramientas dentro del proceso eh voy a eh de pronto querer utilizar?
+Sandra Analia Wong Durand: Yo quiero utilizar de pronto para pruebas unitarias o tes unitarios un sonar cube, ¿okay?
+Sandra Analia Wong Durand: El acceso propiamente al manejo de las herramientas como es el sonar cube en la ejecución propiamente del manejo de proyecto, ¿vale?
+Sandra Analia Wong Durand: eh manejo de ambientes, ¿no?
+Sandra Analia Wong Durand: Temas de nombres o nomenclaturas, ¿no?
+Sandra Analia Wong Durand: Control de cambios y bueno, definición de línea bases, quien también incluso es responsable de hacer el backup, ¿no?
+Sandra Analia Wong Durand: Porque cuando nosotros hablamos de repositorio, algo que es importante que tengamos dentro del proceso del plan de gestión de la configuración es que quién va a ser el backup.
+Sandra Analia Wong Durand: Lamentablemente, ¿no?
+Sandra Analia Wong Durand: El backup e incluso el contexto de manejo de recuperación.
+Sandra Analia Wong Durand: Porque esto es importante, porque yo la verdad que he visto en grandes grandes empresas ya que incluso hacen despliegue de software a nivel nacional e internacional, eh que hablamos pues de millones de usuarios se olvidan de manejar su plan
+Sandra Analia Wong Durand: de backups y recuperación, incluso, ¿no?
+Sandra Analia Wong Durand: su plan de verificación continua de cómo están esos repositorios, que es lo más crítico, ¿no?
+Sandra Analia Wong Durand: Y he visto colapsar en este caso, servidores propiamente con sus repositorios y que en el interín porque le siguen dando le obviamente la gente sigue trabajando en el día a día y sigue cargando información.
+Sandra Analia Wong Durand: eh eh servidores totalmente colapsados, ¿no?
+Sandra Analia Wong Durand: Colapsados, que no pueden pero ni ni ni colocar un enter ni colocar una bocal una letra más porque ya está totalmente lleno el repositorio y nadie avisoró en este caso que ese ese servidor se estaba llenando.
+Sandra Analia Wong Durand: Nadie hizo lo peor, que si el servidor falla, porque en algunos casos he visto que el servidor colapsado, este, como no le no le dieron mantenimiento y la gente seguía pegándole pegándole al servidor, este eh el se rayó el servidor y perdió parte de la información.
+00:55:00
+Sandra Analia Wong Durand: Oye, queremos hacer la recuperación de los software que estamos trabajando.
+Sandra Analia Wong Durand: ¿Sabes qué?
+Sandra Analia Wong Durand: No hay recuperación porque no hay backups.
+Sandra Analia Wong Durand: O si hay backups nunca hicimos eh prácticas de recuperación del backup y también está fallando.
+Sandra Analia Wong Durand: Pérdida total de información de proyectos completos porque simple y llanamente no avisoramos ese manejo de práctica dentro del proceso.
+Sandra Analia Wong Durand: Entonces eh hay que tener en cuenta en este caso este estas prácticas dentro de el manejo del ciclo de vida de proyecto.
+Sandra Analia Wong Durand: ¿Okay?
+Sandra Analia Wong Durand: Como conclusión podemos decir que en este caso el de configuración va a permitir pues mantener la trazabilidad de todos los componentes, ¿no?
+Sandra Analia Wong Durand: a ver que se entregan en una release eh respecto obviamente con una trazabilidad buena desde el historio usuario.
+Sandra Analia Wong Durand: Eh tener en cuenta que hay que ajustar el manejo de la gestión de la configuración eh obviamente adaptado a un principio ágil y adaptado en este caso a un manejo de proyecto, ¿no?
+Sandra Analia Wong Durand: Y obviamente hay que aplicar a todos los tipos de proyecto que manejemos y bueno trabajar el manejo de la automatización, es decir, el manejo de herramientas, ¿no?
+Sandra Analia Wong Durand: Es más, cuando nosotros hablamos de agilidad estamos hablando del manejo de uso de herramientas, ¿no?
+Sandra Analia Wong Durand: Y ya mismo si hablamos de aplicar marco ágil, ya de por si se asume que la organización al aplicar o al decir que está manejando un marco ágil, está aplicando no solamente el marco de Scram, sino está manejando también el marco de un de un ciclo de gestión de la configuración con manejo deops como
+Sandra Analia Wong Durand: mínimo como mínimo para poder desarrollar sus proyectos.
+Sandra Analia Wong Durand: ¿Vale?
+Sandra Analia Wong Durand: Hasta aquí consultas, dudas, me comentan, por favor.
+Sandra Analia Wong Durand: M.
+Sandra Analia Wong Durand: Todo claro.
+Sandra Analia Wong Durand: Entonces, chicos.
+Sandra Analia Wong Durand: Muy bien.
+Sandra Analia Wong Durand: Entonces, siendo ya no hay media, este, vamos a darnos nuestro merecido break, unos 10 minutitos y de ahí retornamos.
+Sandra Analia Wong Durand: Okay, gracias.
+Sandra Analia Wong Durand: 10 minutos de break, chicos.
+Sandra Analia Wong Durand: Okay.
+01:05:00
+Sandra Analia Wong Durand: Bien, chicos, hablábamos entonces en el contexto de manejo de arquitectura, eh, cómo es que en este caso el manejo de la gestión de la configuración se va a visualizar en el manejo de herramientas, ¿no?
+Sandra Analia Wong Durand: Un poco les decía que tenía que ver un poco con el manejo de la integración continua, con todo aquello que en este caso nosotros vamos a visualizar dentro de los proyectos.
+Sandra Analia Wong Durand: En ese sentido vamos a hacer una evaluación del manejo específico de lo que es en este caso la planificación, ¿no?
+Sandra Analia Wong Durand: A nivel de la planificación eh por ejemplo acá pues no se habla del manejo del girira o el test link.
+Sandra Analia Wong Durand: En este caso es cómo nosotros eh eh vamos a gestionar en este caso los proyectos, ¿no?
+01:10:00
+Sandra Analia Wong Durand: Cuando hablamos de planificación hablamos de gestión de proyecto.
+Sandra Analia Wong Durand: Entonces eh hay que tener en cuenta qué herramientas asociadas en este proceso voy a tener o tomar en consideración para poder incluso guardar la documentación.
+Sandra Analia Wong Durand: Como les digo, ¿no?
+Sandra Analia Wong Durand: Un repositorio no solamente eh se denota como pues un grado de almacenamiento, sino también podría ser pues una aplicación, un sistema en donde yo pues pueda ir subiendo en este caso los documentos y obviamente tener un flujo de de del manejo de proyecto como tal,
+Sandra Analia Wong Durand: ¿no?
+Sandra Analia Wong Durand: Entonces, Gira, por ejemplo, es una de las herramientas que que es bastante sonada dentro del medio y que de alguna manera pues este ayuda dentro de este proceso, ¿no?
+Sandra Analia Wong Durand: Podemos trabajar también dentro de la de la codificación con diferentes tipos de, en este caso de herramientas.
+Sandra Analia Wong Durand: Y bueno, también ahí se mencionan algunas dentro de la construcción, eh también dentro del empecetamiento, ¿no?
+Sandra Analia Wong Durand: El manejo de de pronto de pruebas a nivel de Caja Blanca.
+Sandra Analia Wong Durand: ¿Puedo yo definir en este caso dentro del proceso eh trabajar de pronto las pruebas unitarias también con pruebas funcionales?
+Sandra Analia Wong Durand: eh en algunas organizaciones, ¿no?
+Sandra Analia Wong Durand: Incluso dentro del de las pruebas antes, incluso el manejo de Cuba, trabajan pues pruebas de analíticas, pruebas de regresión, pruebas de en este caso de de Caja Blanca, prueb o pruebas de humo, ¿no?
+Sandra Analia Wong Durand: Le llaman también las pruebas de humo que también las utilizan antes de incluso irse ambiente de QA.
+Sandra Analia Wong Durand: Por lo tanto, ahí cuidado con su cámara, por favor.
+Sandra Analia Wong Durand: Por lo tanto, eh en este caso podemos en este caso considerar dentro del contexto del desarrollo eh diferentes tipos, ¿no?, de herramientas.
+Sandra Analia Wong Durand: Aquí en el ejemplo se coloca solamente las de Caja Blanca, pero dependiendo del tipo de proyecto podrías considerar más de una, ¿vale?
+Sandra Analia Wong Durand: En el pl también en este caso se considera yengis, que es uno de los que más se utiliza en el manejo de la operación, saber si vamos a trabajar con on premise o si vamos a trabajar con nube.
+Sandra Analia Wong Durand: En este caso, el manejo de proyectos.
+Sandra Analia Wong Durand: ¿Ustedes con qué van a trabajar?
+Sandra Analia Wong Durand: Cuéntenme con qué van a trabajar sus proyectos.
+Sandra Analia Wong Durand: Chicos, tenemos claro cómo vamos a trabajar nuestros proyectos.
+Sandra Analia Wong Durand: Hm.
+Sandra Analia Wong Durand: Hombre, no nube.
+DAVID EDUARDO SUNI PEUTURI: Nube.
+Sandra Analia Wong Durand: Nube.
+Sandra Analia Wong Durand: De hecho, si vamos a utilizar servicios de de IA, vamos a tener que todas maneras hacer una interconexión con Nub, ¿vale?
+Sandra Analia Wong Durand: y el manejo del contexto de caja negra en este caso que bueno pueden ustedes también considerar ahí eh el manejo pues de del contexto de Selenion Giter, ¿no?
+Sandra Analia Wong Durand: Rational functional tester.
+Sandra Analia Wong Durand: Hay una barbaridad de herramientas que dentro del contexto de manejo funcional lo de Cuba también podríamos considerar.
+Sandra Analia Wong Durand: ¿Ya?
+Sandra Analia Wong Durand: Entonces, para efectos de nuestras actividades, debemos considerar en cada una de las etapas con qué herramientas yo voy a desarrollar.
+Sandra Analia Wong Durand: Ya de por sí imagino yo que ustedes en base a las aplicaciones que se van a desarrollar ya tienen una idea, ¿no?
+Sandra Analia Wong Durand: Una idea sea alto nivel de lo que van a trabajar y con qué herramientas en este caso van a ejecutar cada una de las etapas.
+Sandra Analia Wong Durand: Eh, ya en esta unidad vamos viendo el contexto de manejo de incluso, ¿no?, del manejo de de métricas, por lo tanto, este y de pruebas, por lo tanto, vamos a tener que tener una visión, ¿no?, específica del trabajo que vamos a ir desarrollando,
+Sandra Analia Wong Durand: ¿vale?
+Sandra Analia Wong Durand: dentro del contexto de manejo de infraestructura tecnológica, ya que tiene que ver obviamente con el contexto del manejo de la gestión de la configuración.
+Sandra Analia Wong Durand: ¿Sí?
+Sandra Analia Wong Durand: ¿Consultas, dudas?
+Sandra Analia Wong Durand: K todo
+Sandra Analia Wong Durand: claro.
+ALEJANDRO ANTONIO DE LA CRUZ CHARUN: Ingeniero, una de consulta.
+Sandra Analia Wong Durand: Sí, vamos a ver alguna de las métricas, ¿no?, que tienen que ver con el manejo de de los este de los desarrollos.
+Sandra Analia Wong Durand: Ya de por sí alguno de ustedes en algunas presentaciones que me han hecho de los productos académicos que han tenido las este dentro de sus objetivos eh en las autoridades personalizadas algunos grupos me han presentado, ¿no?, parte de sus trabajos.
+01:15:00
+Sandra Analia Wong Durand: Ahí dentro de los indicadores ustedes han colocado ya en los criterios de éxito algunas métricas, ¿no?
+Sandra Analia Wong Durand: Cuando nosotros hablamos de desarrollo como tal, eh nosotros tenemos que definir métricas dentro del desarrollo, más aún si voy a trabajar contexto de manejo de IA, eso es totalmente obligatorio.
+Sandra Analia Wong Durand: Ya.
+Sandra Analia Wong Durand: Eh, pero sin embargo, no solamente es la única revisión, ¿no?
+Sandra Analia Wong Durand: Dentro del proceso yo puedo establecer múltiples métricas, ¿no?
+Sandra Analia Wong Durand: por ejemplo, métricas asociadas a los controles de cambio, métricas asociadas a los niveles eh o a la capacidad de respuesta, en este caso, de la aplicación, métricas asociadas, en este caso, a al nivel de manejo de pruebas que se tiene,
+Sandra Analia Wong Durand: eh nivel de errores o fallos que yo voy a tener como aplicación también, ¿no?
+Sandra Analia Wong Durand: E en el contexto de QA, ¿no?
+Sandra Analia Wong Durand: Y cuando digo fallo, fallo permitido, ¿no?
+Sandra Analia Wong Durand: Por ejemplo, que yo diga, bueno, mi máximo, mi tasa de error en relación al tiempo de construcción va a ser el 15% y que podríarse, no es un escenario máximo 15%, pero ¿qué pasa en la realidad?
+Sandra Analia Wong Durand: Puede que tu tu tasa de error sea 30, 35, 40%.
+Sandra Analia Wong Durand: Entonces, las tasas de error en este caso que se van dando dentro de los proyectos es algo que que hay que ir evaluando, ¿no?, dentro del proceso.
+Sandra Analia Wong Durand: Hay que ir evaluándolo.
+Sandra Analia Wong Durand: ¿Por qué?
+Sandra Analia Wong Durand: Porque eh obviamente eso nos va a servir para poder seguir mejorando, ¿no?
+Sandra Analia Wong Durand: Las métricas o el manejo de umbrales en las métricas es necesario controlarlo, ¿no?
+Sandra Analia Wong Durand: Y es parte también de una buena práctica.
+Sandra Analia Wong Durand: tiene todo un capítulo orientado al manejo de las métricas, ¿no?
+Sandra Analia Wong Durand: Para todas sus áreas de proceso.
+Sandra Analia Wong Durand: Entonces son 24 áreas de proceso.
+Sandra Analia Wong Durand: En la NTP 1227 también nos sale el manejo de las métricas y los indicadores dentro del de del de las prácticas, ¿no?
+Sandra Analia Wong Durand: Eh, el PMBOK, ¿no?, que es tan conocido, nos habla el concepto propiamente aseguramiento de calidad, en donde también nos habla el concepto de métricas, ¿no?, indicadores.
+Sandra Analia Wong Durand: Eh, y eso por qué, porque tenemos que hacer un seguimiento de los proyectos y tenemos que tener metas específicas en los proyectos para nosotros poder mejorar un poco la idea, ¿no?
+Sandra Analia Wong Durand: Es eh oye, no, mira, ponemos una métrica porque me da la gana o porque ya pues tenemos que ponerlo porque nos dice el método SMM que lo hagamos, ¿no?
+Sandra Analia Wong Durand: La métrica se pone con el objetivo de poder mejorar.
+Sandra Analia Wong Durand: Si yo digo que voy a fallar en un 15% a nivel de CA, oye, ese 15%, ¿cuánto me representa en tiempo?
+Sandra Analia Wong Durand: Oye, mira, nos representa pues 10 días.
+Sandra Analia Wong Durand: Ah, okay.
+Sandra Analia Wong Durand: Entonces, si nos representa 10 días, entonces reservamos 10 días para resolver observaciones de Cuba.
+Sandra Analia Wong Durand: Okay.
+Sandra Analia Wong Durand: Pero, ¿qué pasa si en la realidad pues no te toma 15%, te toma 30%?
+Sandra Analia Wong Durand: ¿Sabes que para tu siguiente proyecto no vas a considerar 10 días?
+Sandra Analia Wong Durand: vas a tener que considerar 20 días y esas 20 días tienes que costearlo, ¿no?
+Sandra Analia Wong Durand: Entonces, muchas de las veces, incluso, ¿no?
+Sandra Analia Wong Durand: Obviamente amerita que si la métrica se desvía, porque yo establecí 15%, tengo que capacitar a la gente, evaluar, ¿no?, el por qué se dio ese 15% adicional y poder trabajar en este caso el contexto de mejora para que la gente eh al siguiente proyecto,
+Sandra Analia Wong Durand: si bien es cierto yo a nivel de planificación reservé 20 días para procesar pruebas, este la gente como tal tenga en cuenta de que bueno, ya está capacitada, ya está preparada y no cometan los mismos errores, ¿no?
+Sandra Analia Wong Durand: Eso es parte del proceso de mejora dentro del ciclo de vida.
+Sandra Analia Wong Durand: Y en el marco de agilidad se nota mucho más porque los tiempos en este caso son mucho más pequeñitos.
+Sandra Analia Wong Durand: No hablamos nosotros pues de 6 meses, 8 meses, un año de proyecto.
+Sandra Analia Wong Durand: Hablamos en este caso de dos a 6 semanas en donde yo tengo que desarrollar sprints.
+Sandra Analia Wong Durand: Entonces el manejo de métricas obviamente es mucho más agresivo, ¿no?
+Sandra Analia Wong Durand: Mucho más agresivo.
+Sandra Analia Wong Durand: No pueden haber errores, no se pueden permitir errores, ¿no?
+Sandra Analia Wong Durand: Eh, y bueno, hay que hacer un seguimiento mucho más exhaustivo.
+Sandra Analia Wong Durand: Por eso le llamamos aseguramiento de la calidad, ¿no?
+Sandra Analia Wong Durand: El equipo de aseguramiento de calidad tiene que hacer esa evaluación como tal.
+Sandra Analia Wong Durand: Igual yo para la próxima sesión les voy a traer eh eh una presentación con un ejemplo de métricas e indicadores para que ustedes lo tomen como referencia ya, y puedan eh considerar.
+Sandra Analia Wong Durand: Por ahí les voy a explicar eh un método específico orientado a poder evaluar un contexto de métricas y otro que está muy relacionado al manejo de de las métricas que se orientan al manejo de Starups, ¿no?
+Sandra Analia Wong Durand: En el contexto de los desarrollos que tienen que ver con el manejo de las startups, eh ahí hay otra connotación, ¿no?, que tiene que ver en este caso eh eh por manejo de sprints, ¿no?
+01:20:00
+Sandra Analia Wong Durand: ¿Qué pasa?
+Sandra Analia Wong Durand: En Silicon Valley, obviamente ustedes saben que hay muchos proyectos, muchísimos proyectos, ¿no?
+Sandra Analia Wong Durand: Entonces, ¿qué es lo que pasa?
+Sandra Analia Wong Durand: ¿No?
+Sandra Analia Wong Durand: Tú dices, "Oye, ¿sabes qué? Yo voy a hacer un proyecto eh de pronto de cinco sprint,
+Sandra Analia Wong Durand: ¿no?
+Sandra Analia Wong Durand: Spring uno, sprint dos, ¿no?
+Sandra Analia Wong Durand: El tres, perdón, el cuatro y el cinco.
+Sandra Analia Wong Durand: Cinco sprints y cada uno va va a valer 200k.
+Sandra Analia Wong Durand: Estamos hablando en este caso de 1 millón de inversión por sprint.
+Sandra Analia Wong Durand: Pero, ¿qué es lo que hace este método de evaluación de métrica de de del método de startup?
+Sandra Analia Wong Durand: Al momento de la culminación del sprint pone una métrica y dice, "Okay, yo no avanzo el sprint 2 ni el sprint 3 45, es decir, no invierto el millón completo porque antes lo hacían, invertían en el millón y,
+Sandra Analia Wong Durand: ¿qué pasaba?" Invertían el millón.
+Sandra Analia Wong Durand: El software sí iba ambiente productivo, se lanzaba al mundo entero y muchas veces el software un fracaso.
+Sandra Analia Wong Durand: Entonces, el método Starup lo que hace es, okay, lanza tu primer spring, midamos, okay, midamos este primer sprint y luego de medir este primer sprint, nosotros lo que vamos a hacer es ver si es que realmente eh ha tenido la acogida el software de esta
+Sandra Analia Wong Durand: primera versión, porque ustedes saben que es un software que está funcionando, ¿no?
+Sandra Analia Wong Durand: Imagínense, yo quiero lanzar un videojuego, hay $200,000 de inversión, eh, y obviamente me falta invertir 800,000 más, pero cuando yo lanzo la primer el primer sprint, yo digo, "Okay, yo quiero o yo espero como métrica tener pues en el primer
+Sandra Analia Wong Durand: mes, ¿okay?
+Sandra Analia Wong Durand: tener en el primer mes eh 500 usuarios que utilicen el juego, ¿no?
+Sandra Analia Wong Durand: Que utilicen, no solo que se registren, sino que utilicen, porque una cosa es tener usuarios que se registren y otra cosa es tener usuarios que utilicen el juego y otra cosa es tener usuarios que gasten, ¿no?, que realmente que hagan compras,
+Sandra Analia Wong Durand: por ejemplo, dentro del juego.
+Sandra Analia Wong Durand: Quiero tener 500 usuarios que utilicen el juego de pronto.
+Sandra Analia Wong Durand: ¿Qué pasa si pues tú realmente pasa el mes y no llegaste ni a 50 usuarios?
+Sandra Analia Wong Durand: algo está pasando.
+Sandra Analia Wong Durand: Entonces ahí, por ejemplo, se se puede se tiene que tomar una decisión, ¿no?
+Sandra Analia Wong Durand: La decisión puede ser, oye, cancelo el resto de sprints y no sigo invirtiendo o en este caso mejoro la versión inicial, ¿no?, del juego para poder seguir, es decir, vuelvo a revisar hacer estudio de mercado, qué sé yo,
+Sandra Analia Wong Durand: para poder volver a hacer el spingón.
+Sandra Analia Wong Durand: Entonces, pero obviamente ya no gasté 1,000ón, gasté solamente 200K.
+Sandra Analia Wong Durand: Y justamente en el método de Link startup eh eh para eso se utiliza este contexto de manejo de métricas, ¿no?
+Sandra Analia Wong Durand: Es otra visión en este caso de evaluación del manejo de las métricas.
+Sandra Analia Wong Durand: ¿Vale?
+Sandra Analia Wong Durand: Eso es.
+Sandra Analia Wong Durand: Muy bien, vamos a ver entonces un poquito eh el manejo de lo que es la el contexto de pruebas para ir viendo cómo cómo vamos avanzando ya y ya la otra clase vemos el contexto de
+Sandra Analia Wong Durand: métricas.
+Sandra Analia Wong Durand: Vamos a ver igual algunos conceptos antes de introducirnos al manejo de las pruebas.
+Sandra Analia Wong Durand: Bien, entonces cuando nosotros hablamos de pruebas como tal, vamos a hablar de dos conceptos, ¿okay?
+Sandra Analia Wong Durand: Eh, vamos a hablar del concepto de verificación y del concepto de validación, ¿okay?
+01:25:00
+Sandra Analia Wong Durand: Cuando nosotros estamos dentro del equipo de desarrollo, dentro del equipo de desarrollo, vamos a hablar de un concepto de verificación dentro del equipo de desarrollo.
+Sandra Analia Wong Durand: Lo que está fuera del equipo de desarrollo va a ser un concepto de validación.
+Sandra Analia Wong Durand: ¿Okay?
+Sandra Analia Wong Durand: Entonces, eh dentro del equipo de desarrollo puede ser unas pruebas unitarias, por ejemplo, ¿no?
+Sandra Analia Wong Durand: Una revisión de pares, puede ser una verificación.
+Sandra Analia Wong Durand: Cuando hablamos de equipos ágiles, incluso tenemos QA dentro del equipo que hacen esas pruebas, ¿no?
+Sandra Analia Wong Durand: Están haciendo una especie de revisión par, es un concepto de verificación.
+Sandra Analia Wong Durand: Cuando se va la prueba a, en este caso, al usuario final, hablamos de un concepto de validación, ¿okay?
+Sandra Analia Wong Durand: Está fuera de fuera del ambiente de desarrollo, ¿ya?
+Sandra Analia Wong Durand: Entonces, el contexto de verificación eh lo que se busca obviamente es que asegurar que el software se implementa de manera correcta eh frente a la a una función específica, ¿no?, que se va a ir trabajando.
+Sandra Analia Wong Durand: Voy verificando y por eso se habla de un manejo de revisión par, ¿no?
+Sandra Analia Wong Durand: Eh, en donde vamos a ir verificando paso a paso que la información o el software que se está desarrollando realmente pues esté dando los resultados que requerimos, ¿vale?
+Sandra Analia Wong Durand: Eh, dentro del manejo de validación hablamos en este caso eh de obviamente asegurar que el software que se consuó tiene una relación clara con los requisitos, es decir, hablamos ya más que nada de un concepto de flujo en relación a lo que el usuario como tal
+Sandra Analia Wong Durand: ha solicitado.
+Sandra Analia Wong Durand: ¿Okay?
+Sandra Analia Wong Durand: Por eso que se habla de los requisitos del cliente.
+Sandra Analia Wong Durand: Eh, si los requisitos, dice, no se validan los errores presentes en las definiciones de requisitos, podrían propagarse en las etapas sucesivas y, obviamente, llevando a mayor cantidad de modificaciones y sobre todo de retrabajo, ¿no?
+Sandra Analia Wong Durand: Entonces, por eso que dentro del proceso gestión de configuración, se acuerdan que yo les hablaba de un concepto de trazabilidad.
+Sandra Analia Wong Durand: Es importante llevar una trazabilidad, ¿no?
+Sandra Analia Wong Durand: Cuando ustedes vayan a desarrollar, ustedes van a eh utilizar una herramienta y dentro de la herramienta me van a decir, "Profesora, yo estoy desarrollando", y van a hacer la presentación de su software frente a la historia de usuario.
+Sandra Analia Wong Durand: Historia de usuario 1, 2, 3 y cu, por darles un ejemplo.
+Sandra Analia Wong Durand: Y aquí está.
+Sandra Analia Wong Durand: Voy a presentar mi software con la historia de usuario 1, 2, 3 y 4. Es así como van a hacer su presentación.
+Sandra Analia Wong Durand: Eso es trazabilidad.
+Sandra Analia Wong Durand: Estoy haciendo una evaluación de los requisitos de las historias de usuario frente a lo que hemos desarrollado dentro del software, ¿vale?
+Sandra Analia Wong Durand: Y cuando ustedes hagan su presentación final, van a hacer su presentación del software frente a los criterios de aceptación.
+Sandra Analia Wong Durand: Voy a probar en este caso el proyecto en relación a lo que se ha definido dentro de los criterios de aceptación, ¿vale?
+Sandra Analia Wong Durand: Que es un contexto muchísimo más específico que nosotros vamos a trabajar.
+Sandra Analia Wong Durand: ¿Queda claro ese punto?
+Sandra Analia Wong Durand: Sí. Muy bien.
+Sandra Analia Wong Durand: Gracias, Henry.
+Sandra Analia Wong Durand: Muy bien, David.
+Sandra Analia Wong Durand: Entonces, eh los requisitos, dicen deberán ser consistentes con los demás requisitos, es decir, que no deberá haberse dos requisitos que estén en conflicto, ¿no?
+Sandra Analia Wong Durand: Eso lo voy a chequear ahora, ya que ya han mandado sus trabajos, yo voy a evaluar.
+Sandra Analia Wong Durand: En este caso va a haber casos en donde les coloque RF 1, 5 10 tienen el mismo, en este caso, el mismo objetivo.
+Sandra Analia Wong Durand: Si yo les coloco que tiene el mismo objetivo, quiere decir que en este caso me están hablando de lo mismo, ¿okay?
+Sandra Analia Wong Durand: Por lo tanto, se convierte en un único requisito, ¿vale?
+Sandra Analia Wong Durand: Si es que les coloco, se lo digo porque este es una eh observación bastante frecuente, ¿no?, que que a veces tengo dentro de la presentación de trabajos.
+Sandra Analia Wong Durand: Si les digo que no aplica, bueno, ahí les pondré, pues, ¿no?
+Sandra Analia Wong Durand: Requisito tal no aplica, ¿no?
+Sandra Analia Wong Durand: También a veces coloco eso porque a veces está, por ejemplo, me ponen como desarrollador o como programador, la aplicación deberá desarrollarse en backend.
+Sandra Analia Wong Durand: No, pues no aplica es no es no aplica ese requisito.
+Sandra Analia Wong Durand: ¿Por qué?
+Sandra Analia Wong Durand: porque eh los requisitos son de cliente, son en relación a la aplicación funcional, no son requisitos del programador, ¿vale?
+Sandra Analia Wong Durand: Entonces habrá algunos casos también eh espero que no haya muchos eh en donde también a veces me escriben, ¿no?
+Sandra Analia Wong Durand: De esa forma.
+Sandra Analia Wong Durand: Entonces, hay que tener cuidado con eso, ¿vale?
+Sandra Analia Wong Durand: Eh, deben estar completos en todo sentido, ¿no?
+Sandra Analia Wong Durand: Es decir, tienen que ser específicos, ¿no?
+Sandra Analia Wong Durand: ¿Qué es lo que yo realmente quiero hacer con el desarrollo de software?
+Sandra Analia Wong Durand: Si se da el caso, también les voy a poner ser más específicos, ¿vale?
+Sandra Analia Wong Durand: Y ser alcanzables en términos prácticos, ¿okay?
+01:30:00
+Sandra Analia Wong Durand: Eh, es decir, que vamos a desarrollarlos, obviamente eh dentro del contexto de manejo validación, ¿no?
+Sandra Analia Wong Durand: Vamos a hacer evaluación propiamente del concepto de integridad, consistencia, bueno, validez, ambigüedad y verifique valid.
+Sandra Analia Wong Durand: ¿Por qué hablamos de ambigüedad?
+Sandra Analia Wong Durand: Porque dentro de los procesos de los requisitos, los usuarios, lenguaje usuario, es, "Ah, yo quiero que mi software sea bonito, ah, yo quiero que mi software pues sea este dinámico, ¿no? Eh,
+Sandra Analia Wong Durand: que sea pues este intuitivo.
+Sandra Analia Wong Durand: Eh, lenguaje usuario.
+Sandra Analia Wong Durand: El usuario te va a decir todo el tiempo, va a hablar en relación a su experiencia, lo que conoce, en relación a lo que para él pues es intuitivo, bonito, hermoso, dinámico, ¿no?
+Sandra Analia Wong Durand: Oye, pero qué cosa es bonito.
+Sandra Analia Wong Durand: Nosotros cuando nosotros vemos en este caso el manejo de de un requisito que me diga, "Es bonito, yo inmediatamente tengo que preguntarle al usuario, ¿qué cosa es bonito?" Ah,
+Sandra Analia Wong Durand: no, mira, para mí es bonito es que tenga pues letra Ariel 20. Ah, okay.
+Sandra Analia Wong Durand: Entonces, todo el software lo haremos con Ariel 20, porque para el usuario eso es bonito y es un requisito.
+Sandra Analia Wong Durand: Okay.
+Sandra Analia Wong Durand: Entonces, oye, pero para ti, ¿qué es dinámico?
+Sandra Analia Wong Durand: Ah, dinámico.
+Sandra Analia Wong Durand: Es que tenga todas las cajas de textos tengan tengan este mensajes de ayuda.
+Sandra Analia Wong Durand: Ah, okay.
+Sandra Analia Wong Durand: Entonces, a todas la caja de texto le pondremos mensaje de ayuda porque eso sí podemos probarlo, que todas las cajas de textos tengan mensaje de ayuda.
+Sandra Analia Wong Durand: Yo puedo probar eso, o sea, es específico.
+Sandra Analia Wong Durand: Lo que no puedo dejar es que se quede un término ambiguo, ¿no?
+Sandra Analia Wong Durand: sea dinámico, porque el dinámico para mí tendrá una interpretación y para el usuario podrá tener otro.
+Sandra Analia Wong Durand: De pronto para mí dinámico es que el software pues tenga tres tres páginas como máximo, pero para el usuario es que cada caja de texto tenga un mensaje de ayuda.
+Sandra Analia Wong Durand: Entonces son términos totalmente diferentes que hay que homologar con los usuarios.
+Sandra Analia Wong Durand: Entonces hay que controlar el concepto de ambigüedad.
+Sandra Analia Wong Durand: Ya, si por ahí me me han colocado bonito, dinámico, entretenido, intuitivo, ya sepan que esos requisitos no van a ir, ¿vale?
+Sandra Analia Wong Durand: No van a ir.
+Sandra Analia Wong Durand: Ya, por si acaso, como esto es un trabajo iterativo incremental, de todas maneras, para el próximo la próxima presentación pueden seguir modificando, no hay problema.
+Sandra Analia Wong Durand: Entonces tenemos, bueno, el concepto también de verificación en donde pues vamos a tener que revisar todo ello.
+Sandra Analia Wong Durand: ¿Okay?
+Sandra Analia Wong Durand: Hay que evaluar en este caso dentro del concepto de validación, como la validación ya sabemos que es una verificación de usuario, hay que evaluar en este caso la lista de problemas, ¿okay?
+Sandra Analia Wong Durand: Detectados durante el proceso de validación de requerimientos.
+Sandra Analia Wong Durand: Frente a una revalidación dentro del marco de agilidad, hablamos de un sprint review, nosotros vamos a tener un paz o una paz, ¿okay?
+Sandra Analia Wong Durand: Un paz o una paz, ¿okay?
+Sandra Analia Wong Durand: Entonces, pero dentro de a veces de los pas, porque el usuario dice, "Okay, sí, mira esta observación, pero puedo vivir con ella, puedo vivir con eso que tú me has mostrado." Por ejemplo,
+Sandra Analia Wong Durand: de pronto yo quiero que que el sistema pues tenga pantalla roja y tú le pones pues un eh un rojo pasión al al programa.
+Sandra Analia Wong Durand: Entonces, ¿qué pasa?
+Sandra Analia Wong Durand: El usuario te dice, "hm, no es un rojo que me gustara, no lo veo muy serio, pero ya puedo vivir con eso." Entonces,
+Sandra Analia Wong Durand: eh, de pronto para una siguiente versión lo puedes bajar un poquito, oscurecer un poquito la tonalidad, pero por ahora puedo vivir con podemos lanzar el software como está.
+Sandra Analia Wong Durand: Entonces, porque obviamente no para el usuario eso de pronto no representa mucho problema.
+Sandra Analia Wong Durand: Entonces, dentro del manejo de de evaluación, dentro de las validaciones, puede que existan ese tipo de problemas.
+Sandra Analia Wong Durand: lo catalogamos en este caso como lista de problemas y vamos a hacer una lista de acciones también porque frente a esos problemas nosotros tenemos que decir, "Okay, firmemos el PAS, pero en un requerimiento de urgencia, por ejemplo, voy a hacerte la actualización del color de la página,
+Sandra Analia Wong Durand: ¿no?
+Sandra Analia Wong Durand: Entonces, hay una acción que va a ir en relación propiamente al problema suscitado, ¿vale?
+Sandra Analia Wong Durand: Entonces, ese tipo de acciones se van a dar mucho en el contexto de validación porque obviamente las organizaciones tienen fechas límite, ¿no?
+Sandra Analia Wong Durand: Imagínate, ¿no?
+Sandra Analia Wong Durand: Eh, y ahí les doy un ejemplo de las famosas AFPs, ¿no?
+Sandra Analia Wong Durand: sale el presidente y dice, "Bueno, de acá a 15 días todas las FPS van a a empezar pues a pagar 5 ITs, cuatro IT, no sé cuánto liberaron este a todas las a todos los contribuyentes y ya de una vez a partir del 15 de junio ya todas las FPS tienen que estar listas.
+Sandra Analia Wong Durand: Entonces, como locos priorizan el sistema un día antes se dan cuenta que hay probablemente observaciones en el sistema, como es lo que realmente ve sucedió y sacan la página y probablemente tú el cambio te vas dando, oye, estás registrándote y te das cuenta pues que hay problemas,
+01:35:00
+Sandra Analia Wong Durand: ¿no?
+Sandra Analia Wong Durand: Y qué pasó, eh, ¿qué pasa si ese software no sale?
+Sandra Analia Wong Durand: Cuando el presidente dijo en fecha 15, todos en este caso, las AFPs tienen una multaza, ¿no?
+Sandra Analia Wong Durand: Tienen una multaza por no salir en fecha.
+Sandra Analia Wong Durand: Entonces, los usuarios puede que en ese momento te digan, "Okay, sácalo como estea el software." Y obviamente yo sé que hay problemas,
+Sandra Analia Wong Durand: sé que hay errores, pero hay que resolverlos inmediatamente al día siguiente.
+Sandra Analia Wong Durand: Entonces, al día siguiente hacen corte mediodía, 6 de la tarde, 12 de la noche para poder lanzar producción los errores que están siendo resueltos dentro del proceso.
+Sandra Analia Wong Durand: ¿Okay?
+Sandra Analia Wong Durand: Eso es algo bastante común.
+Sandra Analia Wong Durand: Eh eh en algunas organizaciones incluso solamente se dan como máximo dos iteraciones de revisiones de CUA, por ejemplo, ¿no?
+Sandra Analia Wong Durand: Eh nos dicen, "Bueno, vamos a planificar solo dos iteraciones en los QA. Si hay tercera iteración,
+Sandra Analia Wong Durand: el software sale y ambiente productivo y el programador tendrá la responsabilidad de hacer un requerimiento de urgencia para corregir el error, ¿okay?
+Sandra Analia Wong Durand: a costo propio.
+Sandra Analia Wong Durand: Entonces también eso es otro tipo de de gestión que en ese caso se van a dar dentro de las organizaciones.
+Sandra Analia Wong Durand: ¿Cómo habrán otras también que te digan, "Oye, no, no, yo no salgo a producción si todos los errores no están resueltos." También puede existir.
+Sandra Analia Wong Durand: Entonces, ahí vas a tener varios no pas, ¿no?
+Sandra Analia Wong Durand: Vas a tener varios no pas y esos no pasadas van a ser justamente porque obviamente el software no está 100% validado en su totalidad, ¿okay?
+Sandra Analia Wong Durand: También se dan esos escenarios.
+Sandra Analia Wong Durand: Te pueden haber de los dos.
+Sandra Analia Wong Durand: Okay.
+Sandra Analia Wong Durand: Bueno, hay algunas técnicas de trabajo, ¿no?
+Sandra Analia Wong Durand: En este caso, la generación de casos de prueba, que es obviamente los de los más comunes, donde incluso se genera data, se evalúa quiénes van a trabajarlo, ¿no?
+Sandra Analia Wong Durand: Los tipos de casos de prueba que se van a ejecutar como tal, ¿no?
+Sandra Analia Wong Durand: Dentro del proceso hay manejo también de de prototipos, ¿no?, dentro del proyecto.
+Sandra Analia Wong Durand: También va a depender mucho cómo sea la estrategia en este caso del manejo de las pruebas.
+Sandra Analia Wong Durand: Okay.
+Sandra Analia Wong Durand: Hay organizaciones que dicen, "Bueno, trabajemos todo el frontend y bueno, vayamos haciendo la evaluación del frontend, ¿no? Y luego recién integran el backend,
+Sandra Analia Wong Durand: otros trabajan el backend y luego integran el fron también hay de los dos, ¿ya?
+Sandra Analia Wong Durand: Entonces, dependiendo el tipo de proyecto y dependiendo el estándar de trabajo, podríamos trabajar en el contexto de manejo de revisión inicial de prototipos.
+Sandra Analia Wong Durand: ¿Okay?
+Sandra Analia Wong Durand: Eh, también hay el contexto de manejo de revisión de requisitos, ¿no?
+Sandra Analia Wong Durand: Análisis de consistencia automatizado también, eh, sobre todo cuando hay manejo de cálculos.
+Sandra Analia Wong Durand: Eh, el contexto de manejo de consistencia automatizado es importantísimo, ¿no?, que que se pueda dar porque obviamente estamos hablando de pronto con sistemas financieros.
+Sandra Analia Wong Durand: pues estamos hablando con con cálculos contables, ¿no?
+Sandra Analia Wong Durand: Entonces este los sistemas de presupuesto, por ejemplo, ¿no?
+Sandra Analia Wong Durand: Entonces hay que hacer una buena evaluación y ahí también el contexto de manejo de ensayos, ¿no?
+Sandra Analia Wong Durand: O las famosas POC también, ¿no?
+Sandra Analia Wong Durand: Eh, siempre dentro del proceso vamos a trabajar en este caso eh definiendo en este caso lo que se va a trabajar, ¿no?
+Sandra Analia Wong Durand: los valores, eh, viendo qué es lo que se va a hacer, cuál es el valor que va a tener la prueba, eh, y en este caso, ¿cuáles son los resultados?
+Sandra Analia Wong Durand: Y acá está el paso o el no paso, ¿no?
+Sandra Analia Wong Durand: Entonces, nosotros vamos a tener que evaluar, ¿no?
+Sandra Analia Wong Durand: Si es que hay asunciones, lo consideramos, ¿no?
+Sandra Analia Wong Durand: Si hay exclusiones también, ¿no?
+Sandra Analia Wong Durand: Hay que evaluar los pasos de la prueba y bueno, definir en este caso qué es lo que se está haciendo siempre.
+Sandra Analia Wong Durand: Eh eh obviamente nosotros tenemos que orientarnos a encontrar errores, ¿no?
+Sandra Analia Wong Durand: Dentro de la aplicación.
+Sandra Analia Wong Durand: Sabemos que dentro del contexto de manejo de pruebas, cuando ustedes hacen los los eh casos de prueba o los perdón, los historias de usuario y hacen los criterios de aplicación, yo les dije, no, mínimo hay dos escenarios, ¿no?
+Sandra Analia Wong Durand: El escenario positivo, ¿no?
+Sandra Analia Wong Durand: Por ejemplo, si yo quiero hacer mi prueba con Google, por ejemplo, ¿no?
+Sandra Analia Wong Durand: la búsqueda con Google.
+Sandra Analia Wong Durand: Hay un escenario positivo que yo encuentre la búsqueda que yo estoy buscando y un escenario negativo sería que no encuentre lo que busco, no que me diga, "Oye, no hay información relacionada a lo que estás buscando." Entonces puede darse un escenario positivo como
+Sandra Analia Wong Durand: puede darse un escenario negativo en el loging.
+Sandra Analia Wong Durand: Un escenario positivo que yo acceda, un escenario negativo que no pueda acceder porque me olvidé la contraseña, que no puedo acceder porque me olvidé el usuario.
+Sandra Analia Wong Durand: Entonces, hay escenario positivo y hay escenario negativo.
+Sandra Analia Wong Durand: Entonces, dentro de todos los proyectos, todas las historias usuaria, como mínimo hay dos criterios de aceptación.
+01:40:00
+Sandra Analia Wong Durand: Como mínimo, porque pueden haber más, ¿no?
+Sandra Analia Wong Durand: Más criterios de aceptación.
+Sandra Analia Wong Durand: En este caso, frente a un login, eh puede haber pues el contexto de manejo de cambiar contraseña, puede haber el contexto de en este caso de de este el cambiar contraseña, el registro de usuario, el registro con Google,
+Sandra Analia Wong Durand: registro con Facebook, en este caso también el manejo de eh me olvida el usuario, me olvidé la contraseña, ¿no?
+Sandra Analia Wong Durand: O sea, hay diversidad en este caso de casuística, ¿vale?
+Sandra Analia Wong Durand: que podríamos considerar y son múltiples criterios de aceptación solamente para el loging, imagínense, solamente para el loging.
+Sandra Analia Wong Durand: Entonces, eh hay que tener en cuenta en este caso lo que vamos a desarrollar, ¿vale?
+Sandra Analia Wong Durand: Eh, bueno, la técnica de prototipado eh en este caso es una aproximación con capacidad de interacción que permite tener un idea de lo que va a ser el sistema real.
+Sandra Analia Wong Durand: Este manejo de técnica protipado generalmente se maneja cuando hay eh el proceso de sign a hacer en este caso que el PO o los usuarios finales de alguna manera tengan esa experiencia, ¿no?, de evaluar y cómo va a ser tu sistema,
+Sandra Analia Wong Durand: ¿no?
+Sandra Analia Wong Durand: Sobre todo e en sistemas mobile, que es mucho más rápido.
+Sandra Analia Wong Durand: A veces en ese proceso de tinguin cómo hacer su sistema, lo hace suframe y luego está trabajando eh de pronto a mano alzada, ¿no?
+Sandra Analia Wong Durand: Bien, o dice, "Bueno, ¿cómo será este software?", No, porque seas hacer una serie de técnicas y el día 4 o cco visualizan pues que su software ya está maquetado, ¿no?
+Sandra Analia Wong Durand: Y es una maravilla, ¿no?
+Sandra Analia Wong Durand: Ver su cara de sorpresa de ver lo que ellos imaginaron en sus cabecitas realmente tangibilizado en una aplicación, ¿no?
+Sandra Analia Wong Durand: Ellos se emocionan.
+Sandra Analia Wong Durand: Entonces, es una muy buena técnica, ¿no?
+Sandra Analia Wong Durand: El hecho de poder trabajar el contexto de prototipo, porque también eso le quita la ansiedad al usuario final.
+Sandra Analia Wong Durand: Eso es importante poderlo poderlo ver.
+Sandra Analia Wong Durand: Eh, la revisión de requerimientos, bueno, hay que evaluar el contexto del backlock, ¿no?
+Sandra Analia Wong Durand: Hay que revisarlo adecuadamente, eh, obviamente con la finalidad de detectar errores o ambigüedades, porque esto puede generar cambios en el proyecto.
+Sandra Analia Wong Durand: Entonces, hay que tomar en cuenta eso dentro del proceso y trabajar en este caso el manejo de refinamiento, ¿no?
+Sandra Analia Wong Durand: Refinamiento de historia, refinamiento del backlock, ¿vale?
+Sandra Analia Wong Durand: El análisis de consistencia, bueno, eh básicamente detección automática de errores, ¿no?
+Sandra Analia Wong Durand: Eh evaluar en este caso escenarios no cubiertos, tipos de definiciones, ¿no?
+Sandra Analia Wong Durand: A nivel manejo de requisitos y bueno, en este caso poder eh ver consistencias dentro del sistema, ¿no?
+Sandra Analia Wong Durand: Como les decía, de alguna manera mejor evaluar los manejos de consistencia a nivel propiamente de los eh cálculos, ¿no?
+Sandra Analia Wong Durand: Como tal.
+Sandra Analia Wong Durand: Manejo de ensayo.
+Sandra Analia Wong Durand: Bueno, es un no tiene un procedimiento definido, roles específicos.
+Sandra Analia Wong Durand: Eh se realiza en este caso comprobar lo antes posible.
+Sandra Analia Wong Durand: La idea es factible, hay manejo de factibilidad.
+Sandra Analia Wong Durand: Les decía que aquí bueno se se concentra el concepto de los de las POC.
+Sandra Analia Wong Durand: o las factibilidad de que realmente algunas algunas automatizaciones realmente se dean de forma idónea.
+Sandra Analia Wong Durand: ¿Okay?
+Sandra Analia Wong Durand: El fin, obviamente, es obtener opiniones, sugerencias, evaluar, tomar decisiones incluso respecto a si lo vamos a aplicar o no.
+Sandra Analia Wong Durand: Y bueno, eh evaluar si es que realmente se va a a considerar determinada parte del proyecto o determinada automatización de una forma en específico, ¿no?
+Sandra Analia Wong Durand: Por ejemplo, si yo quisiera, de pronto tengo una arquitectura monolítica y quiero pasarme a microservicios, de pronto podría ser una POC de un, en este caso, eh de un pequeño microservicio, ¿no?
+Sandra Analia Wong Durand: Y evaluar si es que realmente eso da bien.
+Sandra Analia Wong Durand: De pronto puedo ir haciendo una evaluación de varios microservicios dentro del proyecto, ir cambiando la arquitectura.
+Sandra Analia Wong Durand: Eh, podría ser, por ejemplo, este, eso la redundancia, un ejemplo, ¿no?
+Sandra Analia Wong Durand: Eh, dentro del proceso.
+Sandra Analia Wong Durand: Entonces, ciertamente eh vamos a ver que dentro de los proyectos también se dan este tipo de escenarios como tal, ¿no?
+Sandra Analia Wong Durand: Para poder evaluar y ver si es que realmente es factible lo que nosotros estamos considerando como automatización.
+Sandra Analia Wong Durand: Sí, hasta aquí.
+Sandra Analia Wong Durand: Consultas, dudas, me comentan, por favor.
+Sandra Analia Wong Durand: M.
+01:45:00
+Sandra Analia Wong Durand: Todo claro, chicos.
+Sandra Analia Wong Durand: Qué bueno, qué bueno.
+Sandra Analia Wong Durand: Muy bien.
+Sandra Analia Wong Durand: Vamos a ver entonces el siguiente producto académico.
+Sandra Analia Wong Durand: Un momento, por favor.
+Sandra Analia Wong Durand: M.
+Sandra Analia Wong Durand: Muy bien, chicos.
+Sandra Analia Wong Durand: Entonces, vamos a ver entonces de qué trata nuestro PA2.
+Sandra Analia Wong Durand: Ya les decía que esto es un proyecto iterativo incremental, por lo tanto sobre el trabajo base van a agregar en este caso las diferentes IM adicionales.
+Sandra Analia Wong Durand: Ya eh imagino que acá ha habido una equivocación con el tema de arquitectura, así que ahí consideran arquitectura nada más o ponen los dos puntos, ponen la una arquitectura nada, la misma arquitectura.
+Sandra Analia Wong Durand: Ya.
+Sandra Analia Wong Durand: Eh, vamos a ver, tenemos la configuración del entorno de desarrollo.
+Sandra Analia Wong Durand: Ahí vamos a trabajar modelo lógico.
+Sandra Analia Wong Durand: Ustedes eh ahí van a trabajar en este caso la información de lo que es la base de datos, ¿okay?
+Sandra Analia Wong Durand: La base de datos preliminar que vamos a considerar dentro de lo que es el modelo lógico.
+Sandra Analia Wong Durand: Luego trabajamos la arquitectura a nivel conceptual, ¿okay?
+Sandra Analia Wong Durand: La arquitectura lógica también.
+Sandra Analia Wong Durand: Ya.
+Sandra Analia Wong Durand: Eh, y trabajamos el contexto de manejo de configuración del entorno, ¿no?
+Sandra Analia Wong Durand: La configuración del entorno tiene que ver con lo que hemos visto en la gestión de la configuración.
+Sandra Analia Wong Durand: ¿Se acuerdan que les mostré una PPT con varias herramientas?
+Sandra Analia Wong Durand: Eso lo van a trabajar dentro de lo que es la configuración del entorno.
+Sandra Analia Wong Durand: ¿Okay?
+Sandra Analia Wong Durand: Eh, luego tenemos en este caso el contexto de la arquitectura.
+Sandra Analia Wong Durand: Bueno, la arquitectura esto es lo mismo, debería ser solamente un punto, ¿ya?
+01:50:00
+Sandra Analia Wong Durand: Arquitectura lógica.
+Sandra Analia Wong Durand: Acá, ya, arquitectura lógica, que es una especie de arquitectura conceptual, ¿vale?
+Sandra Analia Wong Durand: Con gráficos ahí.
+Sandra Analia Wong Durand: Eh, bueno, luego viene el contexto de métricas.
+Sandra Analia Wong Durand: Eso lo vamos a dejar todavía para la próxima sesión que les voy a dar la les voy a traer la la información y trabajar en este caso los criterios de aceptación.
+Sandra Analia Wong Durand: Ya no olvidar que los criterios de aceptación se manejan por escenarios, ¿okay?
+Sandra Analia Wong Durand: Por escenarios.
+Sandra Analia Wong Durand: Por lo tanto, van a colocar el nombre de su épica, van a colocar, bueno, van a eh ponerle un número, una numeración, el título de la historia de usuario, el título van a colocarlo con la expresión como quiero para,
+Sandra Analia Wong Durand: ya, no se olviden, eh, y luego trabajar en este caso, bueno, los puntos de estimación y van a trabajar en este caso los escenarios.
+Sandra Analia Wong Durand: Vamos a ver un poquito de también los puntos de estimación para que puedan estimarlo.
+Sandra Analia Wong Durand: Ya con el manejo del poker planet.
+Sandra Analia Wong Durand: Eh, en los escenarios no olvidar considerar en este caso el dado, cuándo y entonces.
+Sandra Analia Wong Durand: Ya es lo que en este caso van a considerar en cada uno de los escenarios.
+Sandra Analia Wong Durand: Acá ponen un título del escenario.
+Sandra Analia Wong Durand: ¿Se acuerdan que les decía, no?
+Sandra Analia Wong Durand: El login pondrán pues no acceso al loging.
+Sandra Analia Wong Durand: El escenario dos colocarán acceso no exitoso al loging, ¿no?
+Sandra Analia Wong Durand: Que podría ser o acceso de pronto eh no se accedió por falta de contraseña, no se accedió porque tuvo error en la contraseña.
+Sandra Analia Wong Durand: Hay varios escenarios en este caso que se podrían manejar dentro del contexto de criterios de aceptación, ¿sí?
+Sandra Analia Wong Durand: que ustedes pueden ir trabajando.
+Sandra Analia Wong Durand: Mínimo dos escenarios, ¿ya?
+Sandra Analia Wong Durand: Mínimo dos escenarios por cada historia de usuario, ya lo mínimo que les voy a pedir para poder trabajar.
+Sandra Analia Wong Durand: En realidad hay muchos más escenarios que se pueden trabajar por una historia de usuario, así que ustedes eso ya lo dejo a consideración, ¿ya?
+Sandra Analia Wong Durand: Pero como mínimo dos, ¿ya?
+Sandra Analia Wong Durand: Y luego, bueno, hablamos de los tipos de prueba, ¿okay?
+Sandra Analia Wong Durand: eh trabajar en este caso, qué tipos de prueba voy a hacer yo para el proyecto.
+Sandra Analia Wong Durand: Ahora, no es que simple y llanamente ustedes me van a poner pruebas funcionales, pruebas de caja blanca, pruebas de caja negra, pruebas de estrés, prueba de reión y luego me van a poner la prueba de caja blanca es una prueba,
+Sandra Analia Wong Durand: yo no quiero el concepto, ¿okay?
+Sandra Analia Wong Durand: Yo lo que quiero es el justificación de por qué para tu proyecto aplica ese tipo de prueba.
+Sandra Analia Wong Durand: ¿Okay?
+Sandra Analia Wong Durand: Sabemos que dentro del proceso propiamente de desarrollo como mínimo tienen que haber pruebas unitarias y pruebas de integración.
+Sandra Analia Wong Durand: Como mínimo, ¿okay?
+Sandra Analia Wong Durand: pruebas unitarias y pruas de integración dentro del contexto del marco del desarrollo.
+Sandra Analia Wong Durand: ¿Okay?
+Sandra Analia Wong Durand: Cuando cuando el proyecto como tal se va a ambiente, en este caso productivo, perdón, ambiente de calidad, recién el software puede tener otro tipo de pruebas, ¿no?
+Sandra Analia Wong Durand: Pero no quiero la teoría, ¿okay?
+Sandra Analia Wong Durand: No quiero que me digan, "Bruebas unitarias, ¿qué son las pruas unitarias?" Eso no me interesa revisar.
+Sandra Analia Wong Durand: A mí me interesa que tú me justifiques por qué una prueba unitaria es necesaria para tu tipo de proyecto.
+Sandra Analia Wong Durand: ¿Por qué una prueba de regresión es necesaria para tu tipo de proyecto?
+Sandra Analia Wong Durand: Okay, las pruebas de regresión son necesarias para mi tipo de proyecto porque estoy trabajando un proyecto iterativo incremental, por lo tanto, hay un grado de riesgo de modificación, de codificación inicial en el momento de que yo hago cambios porque es iterativo incremental.
+Sandra Analia Wong Durand: Yo justifico de esa forma el por qué yo necesito unas pruebas de regresión.
+Sandra Analia Wong Durand: En los marcos de agilidad, generalmente, a partir del segundo o tercer spring se trabajan pruebas de regresión justamente para evaluar que todo el flujo esté correcto.
+Sandra Analia Wong Durand: Hay otros que son más agresivos porque obviamente las pruebas de reacción son mucho más costosas.
+Sandra Analia Wong Durand: dicen, "No hagamos pruebas de reacción, hagamos pruebas en ese caso eh de humo, ¿okay? Son mucho más rápidas,
+Sandra Analia Wong Durand: ¿no?
+Sandra Analia Wong Durand: Para ejecutar.
+Sandra Analia Wong Durand: Otros dirán, "No, no hagamos pruebas ni de regresión ni pruebas de humo." También puede pasar,
+Sandra Analia Wong Durand: ¿no?
+Sandra Analia Wong Durand: Eh, que no no se ejecute ninguna de las pruebas.
+Sandra Analia Wong Durand: también pueden decir, entonces va a depender del tipo de proyecto como en este caso se va a enfocar, pero la justificación se tiene que dar en relación al proyecto, ¿okay?
+Sandra Analia Wong Durand: Eso es necesario.
+Sandra Analia Wong Durand: Otros dirán, "Hagamos automatización, que las pruas sean automatizadas también. ¿Por qué voy a pedir yo una prueba automatizada?" Hay que justificar.
+Sandra Analia Wong Durand: ¿Ya queda claro ese punto, chicos?
+Sandra Analia Wong Durand: Como mínimo cinco tipos de prueba, ¿ya?
+Sandra Analia Wong Durand: como mínimo cinco tipos de prueba.
+Sandra Analia Wong Durand: Eso, por favor, considérenlo.
+Sandra Analia Wong Durand: Cinco tipos de prueba.
+01:55:00
+Sandra Analia Wong Durand: Eh, no sé si en la primera clase les mencioné que dentro del proceso hay requisitos no funcionales, ¿no?, que ustedes como mínimo tienen que considerar, ¿no?, que son requisitos no funcionales orientados al manejo de la concurrencia, porque tenemos que saber cuántas personas van a acceder,
+Sandra Analia Wong Durand: a la disponibilidad, ¿no?, del software que software esté disponible y en este caso también el contexto de seguridad.
+Sandra Analia Wong Durand: En relación a eso también podrían considerar algún tipo de pruebas, ¿no?, que también se van a hacer dentro del proyecto.
+Sandra Analia Wong Durand: Miren, ahí ya tienen tres como miren, más la dos de sal.
+Sandra Analia Wong Durand: Entonces también pueden tomarlo eso en consideración ya como mínimo cinco tipos de consultas, dudas me comentan, por favor.
+Sandra Analia Wong Durand: Claro.
+Sandra Analia Wong Durand: Entonces, muy bien.
+Sandra Analia Wong Durand: Entonces, con cara a la siguiente sesión, ahí tienen un poquito para que vayan avanzando ya con los sobre todo los criterios de aceptación, que es lo que les va a tomar más tiempo.
+Sandra Analia Wong Durand: Y bueno, el modelo lógico que es la base de datos.
+Sandra Analia Wong Durand: Ya, eso sí no no lo voy a explicar porque ya ustedes ya deben ser traumes en ello.
+Sandra Analia Wong Durand: Arquitectura lógica también ya han visto arquitectura, así que también ya lo conocen.
+Sandra Analia Wong Durand: Y la configuración del entorno que probablemente sí sea nuevo que les he explicado el día de hoy, ¿vale?
+Sandra Analia Wong Durand: Eh, que es el cuadro con las herramientas.
+Sandra Analia Wong Durand: Ya, eso sí tienen que de todas maneras considerarlo.
+Sandra Analia Wong Durand: Sí, eh, que ya lo van a tener.
+Sandra Analia Wong Durand: Dejamos entonces para la próxima clase el concepto de las métricas y un poco el concepto de pruebas.
+Sandra Analia Wong Durand: Vamos avanzando con el concepto de pruebas, lo que nos queda de tiempo ya.
+Sandra Analia Wong Durand: Bien, dentro del concepto de manejo de pruebas vamos a ver en este caso el ciclo de vía las pruebas, porque nosotros hablamos de un concepto de análisis, un manejo de diseño, un concepto de ejecución de las pruebas como tal,
+Sandra Analia Wong Durand: ¿no?
+Sandra Analia Wong Durand: En el análisis eh va a darse un poco la recolección de información, qué tipo de proyecto vamos a hacer, el análisis de la información y bueno, la planeación de las pruebas como tal.
+Sandra Analia Wong Durand: Dentro del concepto de diseño es la validación de qué técnicas yo voy a aplicar, que es lo que un poquito ustedes me van a decir, eh, qué cómo se van a diseñar las pruebas y, bueno, cómo se van a hacer los instrumentos.
+Sandra Analia Wong Durand: Cuando hablamos de instrumentos, hablamos pues de, oye, voy a tener que generar data, voy a tener que tener este en este caso, por ejemplo, quiero hacer un una prueba con POS, ¿no?
+Sandra Analia Wong Durand: Un proyecto que tiene que ver compras.
+Sandra Analia Wong Durand: Entonces, tengo que tener un POS, tengo que tener una tarjeta, tengo que tener pues la la máquina registradora, entonces hay elementos, ¿no?, que yo voy a requerir dentro del contextual.
+Sandra Analia Wong Durand: Entonces, todo eso obviamente se va a ir eh por un lado lo planificas y por otro lado eh indicas qué cosa es necesario, ¿no?, para eso tener y en qué momento, ¿no?
+Sandra Analia Wong Durand: Y bueno, finalmente viene el contexto de la ejecución de las pruebas, ¿vale?
+Sandra Analia Wong Durand: Pueden darse los conceptos de reproceso, como les decía, eh hay organizaciones que dependiendo el contexto de de estrategia puede manejar eh un una iteración, dos iteraciones, tres iteraciones, ¿no?
+Sandra Analia Wong Durand: Hay otras que te dicen, "No, yo no voy a lanzar a mente productivo hasta que el software esté 100% limpio." Ah,
+Sandra Analia Wong Durand: okay.
+Sandra Analia Wong Durand: Son estilos en este caso de trabajo.
+Sandra Analia Wong Durand: ¿Vale?
+Sandra Analia Wong Durand: Entonces, dentro del contexto del análisis, vamos a trabajar el concepto de requerimientos funcionales, ¿no?
+Sandra Analia Wong Durand: Información técnica, procesos de desarrollo, cronograma de actividades.
+Sandra Analia Wong Durand: Vamos a trabajar la ficha técnica del producto, que es lo que se va a hacer, el plan de trabajo, el cronograma, en este caso de las pruebas, decir en qué tiempo lo voy a hacer, quién lo va a ejecutar,
+Sandra Analia Wong Durand: ¿no?
+Sandra Analia Wong Durand: Mira, eh, estas pruebas la vamos a hacer o la tenemos estimadas a ejecutar de pronto en el stream uno en la tercera semana.
+Sandra Analia Wong Durand: Ah, okay.
+Sandra Analia Wong Durand: Ya, ya tenemos una fecha, estamos 4 de junio, lo estamos proyectando para quincena o el 20 de junio.
+02:00:00
+Sandra Analia Wong Durand: Ya sabemos que para esa fecha tenemos que tener los los el personal en este caso de CUA, ¿no?
+Sandra Analia Wong Durand: Como tal, ya sea un marco tradicional o si es un marco de agilidad, este, ya sabemos lo que tienen que trabajar, ¿no?
+Sandra Analia Wong Durand: En el marco de agilidad es mucho más complejo porque si tenemos roles especializados, oye, ¿qué hace las dos primeras semanas?
+Sandra Analia Wong Durand: No, de pronto puede ir ya trabajando los casos de prueba, los criterios, revisándolos, ¿no?, para poder desarrollar en este caso la prueba.
+Sandra Analia Wong Durand: Entonces, siempre hay trabajo que hacer, pero todo hay que planificarlo, ¿vale?
+Sandra Analia Wong Durand: Hay que evaluar la descomposición funcional del producto, que muchas veces nos da nos lo da el equipo de desarrollo, ¿no?
+Sandra Analia Wong Durand: Porque obviamente ellos hacen sus diagramas de componentes y obviamente algunas preguntas.
+Sandra Analia Wong Durand: Okay.
+Sandra Analia Wong Durand: Eh, obviamente hay que validar y hay que ver el informe de proceso dentro del contexto de diseño.
+Sandra Analia Wong Durand: Eh, hay que evaluar en este caso las pruebas o técnicas que se van a aplicar, eh, definir un poco la estrategia, ¿no?, que vamos a tener y bueno, la construcción de instrumentos es que tengo que generar data, eh,
+Sandra Analia Wong Durand: o tengo que tener algún instrumento adicional dentro del proceso de prueba, ¿vale?
+Sandra Analia Wong Durand: eh tener en cuenta que eh la estrategia como tal, y creo que hay por ahí hay una lámina de eso eh constituye pues un hecho de, por ejemplo, eh estamos de pronto muy apretados de tiempo, ¿no?
+Sandra Analia Wong Durand: Que generalmente pasa en las áreas de TI.
+Sandra Analia Wong Durand: Entonces mira, yo no voy a terminar que todo el no voy a esperar que el desarrollo termine todo su proyecto.
+Sandra Analia Wong Durand: Por ejemplo, vamos a faciar.
+Sandra Analia Wong Durand: hacen el fronen, ¿no?
+Sandra Analia Wong Durand: Los prototipos, el maquetado y yo pruebo el maquetado como área de CUA mientras que ellos van haciendo el backend.
+Sandra Analia Wong Durand: Okay.
+Sandra Analia Wong Durand: Eh, dividimos el desarrollo en cinco etapas, incluso dentro de los sprint y voy probando etapa por etapa o espero que el desarrollo esté en un 80% y yo empiezo a probar la parte que ya se considera que está al 100% dentro de todo de todo el
+Sandra Analia Wong Durand: código.
+Sandra Analia Wong Durand: Entonces, hay estrategias que yo puedo considerar si es que yo quiero adelantar en este caso trabajo, ¿no?
+Sandra Analia Wong Durand: O quiero en este caso mitigar riesgos en no llegar a la fecha, ¿no?
+Sandra Analia Wong Durand: Que también se da.
+Sandra Analia Wong Durand: ¿Ya?
+Sandra Analia Wong Durand: Entonces, eso se hace dentro del contexto de planificación y dentro del contexto, en este caso, de de del diseño de pruebas.
+Sandra Analia Wong Durand: Sí. En la ejecución, bueno, hay que evaluar en este caso eh obviamente tener claro todos los requerimientos, las pruebas, registrar los hallazgos, ¿no?, aquello que yo encuentro como observaciones, eh trabajar el contexto de reprocesos, tenerlo claro, cuánto tiempo me está tomando cada reproceso,
+Sandra Analia Wong Durand: bajo qué condiciones voy a trabajar un reproceso, eh, para poderlo eh evaluar, ¿no?
+Sandra Analia Wong Durand: Como les digo, la mayoría de organizaciones manejan un contexto de dos iteraciones, ya incluso cuando ya se está llena una tercera iteración, eh muchas veces toman la decisión de escalamiento, ¿no?
+Sandra Analia Wong Durand: Porque obviamente eso puede generar un contexto de desviación dentro del proceso de desarrollo.
+Sandra Analia Wong Durand: Y bueno, vamos a trabajar también el contexto de manejo de análisis de resultado de las pruebas, porque es importante el análisis de resultados.
+Sandra Analia Wong Durand: Recuerden que les dije, o sea, si yo estoy fallando, no tengo que evalar por qué estoy fallando, por qué el proyecto está fallando.
+Sandra Analia Wong Durand: Oye, mira, del del 100% el 80% son observaciones de base de datos.
+Sandra Analia Wong Durand: Okay.
+Sandra Analia Wong Durand: Entonces, capacitemos en base de datos para que no tengan esos problemas.
+Sandra Analia Wong Durand: Eh, bueno, hay que hacer capacitaciones como parte la mejor.
+Sandra Analia Wong Durand: El siguiente proyecto ya no tengamos problemas de base de datos.
+Sandra Analia Wong Durand: A mí sorpresivamente me pasó, me tocó en alguna ocasión hacer trabajar con un software bastante bastante grande.
+Sandra Analia Wong Durand: Eh, y no les miento, me llegaron 300 observaciones de frontend.
+Sandra Analia Wong Durand: Cuando voy a ver las observaciones eran observaciones, yo tenía un equipo de frontend, había formado un equipo nuevo de frontend de 15 personas, eh, y me llegan 300 observaciones de frontet.
+Sandra Analia Wong Durand: 300 observaciones de frontet.
+Sandra Analia Wong Durand: ¿Cuáles eran las observaciones que por ejemplo el documento decía que tenían que poner, por darles un ejemplo, ejecución de requerimiento de prueba y ponían ejecución de requerimientos, no estaba completo o tenían que poner ejecución de requerimiento de pruebas y ponían
+Sandra Analia Wong Durand: este eh otro título que no tenía nada que ver con eso, ¿no?
+Sandra Analia Wong Durand: o no colocaban los acentos o no colocaban o la pantalla pues a nivel gráfica no estaba igual que que en ese caso el prototipo y yo me quería morir porque es una actividad mucho más sencilla, ¿no?
+Sandra Analia Wong Durand: que que obviamente amerita una revisión por parte en este caso del programador para tener una interfaz similar obviamente a lo que está en el prototipo y era un proyecto tradicional, era un proyecto donde tenían que sesgarse a los prototipos como tal y no lo
+02:05:00
+Sandra Analia Wong Durand: hicieron, ¿no?
+Sandra Analia Wong Durand: O los prototipos decían una cosa y las interfaces decían otra.
+Sandra Analia Wong Durand: Era un caos realmente, ¿no?
+Sandra Analia Wong Durand: A todos los puse de cabeza porque, o sea, no, yo no puedo permitirme nunca jamás tener observaciones a nivel de frontos, menos porque el texto no es el mismo.
+Sandra Analia Wong Durand: Eso no hay forma.
+Sandra Analia Wong Durand: No hay forma.
+Sandra Analia Wong Durand: Entonces, eh hay cositas pues que tú dime, "Oye, no, mira que el microservicio no jaló la información en forma adecuada." Bueno,
+Sandra Analia Wong Durand: eso te puedo aceptar como observación, pero observaciones tan básicas es algo que no nos podemos permitir, ¿no?
+Sandra Analia Wong Durand: Entonces, parte del concepto, obviamente de de mejora dentro de los proyectos tiene que ver justamente con eso, el hecho de poder eh canalizar qué observaciones existen y cómo en este caso podemos mejorar esa ese ciclo en este caso de de de observaciones
+Sandra Analia Wong Durand: dentro de los proyectos.
+Sandra Analia Wong Durand: Necesitamos realmente necesitamos eh hacer una evaluación propiamente para poder mejorar, ¿no?
+Sandra Analia Wong Durand: Imagínense si yo en ese momento no les decía al al equipo de Frunen, miren sus observaciones y miren de qué son, porque incluso las clasifiqué.
+Sandra Analia Wong Durand: Dije, "Okay, dime de acentos, ¿cuántas observaciones tenemos?" teníamos como 60 observaciones por tildes.
+Sandra Analia Wong Durand: 60 observaciones, o sea, retrabajo por tildes, imagínense.
+Sandra Analia Wong Durand: Entonces, eh eso no es posible.
+Sandra Analia Wong Durand: un profesional no puede permitirse eso, ¿no?
+Sandra Analia Wong Durand: Entonces, eh hay cierto pues hicimos los ajustes necesarios, les explicamos, ¿no?
+Sandra Analia Wong Durand: Les dijimos la importancia sobre todo que es el respetar en ese caso los prototipos, porque a veces tú dices, "Oye, de pronto se equivocaron también el prototipo, ¿no?" Pero eso no era,
+Sandra Analia Wong Durand: sino que se habían equivocado en la interfaz.
+Sandra Analia Wong Durand: Entonces, eso también hay que evaluarlo y conversarlo, ¿no?, con el equipo, indicarles qué está pasando y, obviamente, cuál es la orientación, obviamente que ellos de comunicar, porque es importante comunicar, es importante comunicar porque tenemos que mejorar, tenemos que reconocer que nos hemos equivocado y que a la próxima no deberíamos cometer los mismos
+Sandra Analia Wong Durand: errores, ¿vale?
+Sandra Analia Wong Durand: Es un poco el contexto que se va a dar dentro del proceso de análisis de resultado de pruebas, ¿vale?
+Sandra Analia Wong Durand: Eh, como manejo de estrategias, bueno, vamos a ver en este caso eh las fuentes de entrada y salida de los proyectos.
+Sandra Analia Wong Durand: Hay que guiar en este caso las pruebas de software, eh ver los comandos y data que va se va a aplicar, ¿no?
+Sandra Analia Wong Durand: Y bueno, evaluar la cobertura completa de los proyectos como tal, ¿no?
+Sandra Analia Wong Durand: Vamos a ver aquí el modelo de fallas.
+Sandra Analia Wong Durand: hablamos del factor humano, que es uno de los factores, en este caso, que más se va a dar dentro del proceso, en donde, bueno, eh, la persona va a ejecutar comandos a través de las interfaces y, obviamente va a evaluar directamente el comportamiento de la aplicación,
+Sandra Analia Wong Durand: puede tomar diferentes roles, ¿no?
+Sandra Analia Wong Durand: Y aquí es importante poder evaluar el contexto de permisos, incluso accesos a las aplicación, tener muy diferenciados los tipos de usuario, ¿no?, que nosotros vamos a tener ahora que vea sus historias de usuario.
+Sandra Analia Wong Durand: Voy a ver qué tipos de usuario tienen ya.
+Sandra Analia Wong Durand: Eh, si hay uno, hay dos, hay tres tipos de usuario, ¿no?
+Sandra Analia Wong Durand: Y que en este caso los tipos de usuario o tienen que estar totalmente homologados, ¿no?
+Sandra Analia Wong Durand: Yo no puedo decir, por ejemplo, si quiero decir docente, no puedo decir en otra historia de usuario el profesor o el maestro.
+Sandra Analia Wong Durand: En todas mis historias de usuario tiene que tengo que hablar del docente.
+Sandra Analia Wong Durand: Okay.
+Sandra Analia Wong Durand: Es un único tipo de usuario y obviamente va a ser uno que va a direccionar toda la historia de usuario.
+Sandra Analia Wong Durand: Es un segmento historia de usuario, ¿vale?
+Sandra Analia Wong Durand: Eh, y obviamente por segmento historia de usuario yo voy a tener diferentes accesos, ¿no?
+Sandra Analia Wong Durand: Porque si nosotros hablamos, por ejemplo, de un desarrollo de aula virtual, el docente tendrá ciertos accesos y el estudiante tendrá otro tipo de accesos.
+Sandra Analia Wong Durand: Okay.
+Sandra Analia Wong Durand: Entonces, hay que tener diferenciado eso para efecto de los desarrollos, ¿ya?
+Sandra Analia Wong Durand: Y eso es algo que también voy a revisar cuando empiecen a hacer su presentación de software.
+Sandra Analia Wong Durand: Ya, eso ténganlo en cuenta, por favor.
+Sandra Analia Wong Durand: Eh, bueno, vamos a ver cómo se van a dar las aplicaciones, ¿no?
+Sandra Analia Wong Durand: Son aplicaciones de escritorio, ¿no?
+Sandra Analia Wong Durand: De consola, de web o mobile, ¿no?
+Sandra Analia Wong Durand: Eh, luego tenemos pues las fuentes de data, ¿no?
+Sandra Analia Wong Durand: En este caso eh hay que evaluar pues la la información de la que se tiene, ¿no?
+Sandra Analia Wong Durand: Eh, hay que influenciar, dice, indirectamente el comportamiento de la aplicación, obviamente en el manejo de la información, eh el manejo de datos corruptos, ¿no?
+Sandra Analia Wong Durand: Siempre en el ingreso y registro de datos, algo que es bastante común es trabajar con la data corrupta, ¿no?
+Sandra Analia Wong Durand: Obviamente para orientar a que el software tenga errores, ¿no?
+Sandra Analia Wong Durand: Por ejemplo, eh en el contexto de del manejo de los correos electrónicos, ¿no?
+02:10:00
+Sandra Analia Wong Durand: Eh, por ejemplo, que siempre esté a no si no está la ponemos otro símbolo a ver si es que pasa, ¿no?
+Sandra Analia Wong Durand: No pasa el proyecto.
+Sandra Analia Wong Durand: ciertamente o caracteres especiales de pronto en el número de teléfono, ¿no?
+Sandra Analia Wong Durand: Para ver si es que graba o no graba.
+Sandra Analia Wong Durand: ¿Por qué?
+Sandra Analia Wong Durand: Porque eso genera en este caso errores, ¿no?
+Sandra Analia Wong Durand: Obviamente nos va generando data basura dentro de la base de datos y eso es algo que no debe pasar, ¿okay?
+Sandra Analia Wong Durand: Algo que no tiene que pasar.
+Sandra Analia Wong Durand: Si no puedo controlarlo por la base de datos, por el tiempo de campo, tengo que controlarlo por la caja de texto.
+Sandra Analia Wong Durand: Ya.
+Sandra Analia Wong Durand: Entonces, eh hay que controlar el registro de datos, hay que colocarle las validaciones necesarias ya dentro de los proyectos.
+Sandra Analia Wong Durand: Eh, yo sé que ahora dentro del contexto de manejo ya puedo generar interfaces, por favor, se dan el trabajo hacerlo en español, ya hacer en español las interfaces, eh, para poder hacer la evaluación.
+Sandra Analia Wong Durand: tenemos que tener claro qué validaciones estoy considerando.
+Sandra Analia Wong Durand: Eh, todo registro de datos tiene que estar bien implementado dentro del contexto de manejo de base de datos, ¿ya?
+Sandra Analia Wong Durand: Eh, si bien es cierto, ahora tenemos una presentación inicial, probablemente esa base de datos con cara a la presentación final varíe también, ¿no?, por el manejo del desarrollo del software como tal, ¿no?
+Sandra Analia Wong Durand: Puede darse, se da generalmente porque el documento de base de datos es un documento vivo, ¿ya?
+Sandra Analia Wong Durand: Entonces, hay que tener en cuenta en este caso el modelo de fallas en cuanto al contexto de manejo de información o manejo de archivos, ya que van a trabajar con manejo de IA también.
+Sandra Analia Wong Durand: Ahí tienen el contexto de manejo de archivos para el tema del trabajo que van a desarrollar.
+Sandra Analia Wong Durand: Sí, hasta aquí.
+Sandra Analia Wong Durand: Consultas, dudas, chicos.
+Sandra Analia Wong Durand: Me comentan, por favor.
+Sandra Analia Wong Durand: Todo claro.
+Sandra Analia Wong Durand: Bien, nos quedamos hasta aquí.
+Sandra Analia Wong Durand: el día de hoy.
+Sandra Analia Wong Durand: Muchísimas gracias por su participación.
+Sandra Analia Wong Durand: Muy buenas noches con todos.
+Sandra Analia Wong Durand: Cuídense.
+La reunión finalizó después de 02:12:09 👋
+Esta transcripción editable se generó automáticamente y puede contener errores. Los usuarios también pueden cambiar el texto después de que se cree.
