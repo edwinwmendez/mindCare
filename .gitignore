@@ -10,3 +10,6 @@
 # Env — nunca commitear valores reales
 .env.local
 *.env.local
+
+# Documentacion academica — solo local
+docs/
