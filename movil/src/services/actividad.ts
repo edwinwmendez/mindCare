@@ -15,6 +15,7 @@ export type ItemActividad = {
   icono: string;
   color: string;
   sesionId?: string;
+  evaluacionId?: string;
   categoria?: string;
 };
 
@@ -67,6 +68,7 @@ export async function obtenerActividad(userId: string, limite = 20): Promise<Ite
       fecha: new Date(e.fecha).getTime(),
       icono: '✓',
       color: brandColors.catAnsiedad,
+      evaluacionId: e.id_evaluacion,
     }),
   );
 

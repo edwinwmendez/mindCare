@@ -1,8 +1,10 @@
+import { Ionicons } from '@expo/vector-icons';
 import { router, useLocalSearchParams } from 'expo-router';
 import { useCallback, useEffect, useRef, useState } from 'react';
 import {
   FlatList,
   KeyboardAvoidingView,
+  Modal,
   Platform,
   Pressable,
   StyleSheet,
@@ -13,6 +15,7 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { MindCareLogo } from '@/components/mindcare-logo';
 import { ThemedText } from '@/components/themed-text';
+import { Button } from '@/components/ui/button';
 import { StatusChip } from '@/components/ui/status-chip';
 import { Radius, Spacing } from '@/constants/theme';
 import { useTheme } from '@/hooks/use-theme';
@@ -53,9 +56,12 @@ function esperar(ms: number) {
   return new Promise<void>((resolve) => setTimeout(resolve, ms));
 }
 
+// Pausa "escribiendo" breve para no sentirse un robot, pero acotada para respetar la
+// latencia objetivo (<3s): el delay artificial es como mucho ~1.2s, sumado al tiempo
+// real del LLM.
 function calcularDelayEscritura(texto: string) {
-  const aleatorio = Math.random() * 700;
-  return Math.min(700 + Math.min(texto.length * 16, 2600) + aleatorio, 3800);
+  const aleatorio = Math.random() * 300;
+  return Math.min(400 + Math.min(texto.length * 8, 700) + aleatorio, 1200);
 }
 
 export default function ConversacionScreen() {
@@ -65,7 +71,8 @@ export default function ConversacionScreen() {
   const cat = (categoria ?? 'general') as Categoria;
 
   const listaRef = useRef<FlatList<Burbuja>>(null);
-  const inicioRef = useRef(Date.now());
+  const inicioRef = useRef(0); // se fija en el mount; evita Date.now() en el render
+  const reabiertaRef = useRef(false); // true si la conversación se reabrió del historial
   const nudgesRef = useRef(0);
   const enviandoRef = useRef(false);
   const montadoRef = useRef(true);
@@ -77,27 +84,36 @@ export default function ConversacionScreen() {
   const [texto, setTexto] = useState('');
   const [enviando, setEnviando] = useState(false);
 
+  // Calificación post-conversación (HU09).
+  const [calificando, setCalificando] = useState(false);
+  const [estrellas, setEstrellas] = useState(0);
+  const [comentario, setComentario] = useState('');
+
   const limpiarTimer = useCallback(() => {
     if (timerRef.current) clearTimeout(timerRef.current);
     timerRef.current = null;
   }, []);
 
-  // Programa un mensaje proactivo si la persona se queda en silencio. SOLO se llama
-  // en chat activo (fresco o tras enviar), nunca al solo visualizar una conversación
-  // reabierta desde el historial. Los nudges son efímeros: no se persisten.
+  // Programa mensajes proactivos si la persona se queda en silencio. Solo en chat
+  // activo (fresco o tras enviar). `agendar` se reprograma a sí misma (recursión local)
+  // para no auto-referenciar el useCallback (amigable con el React Compiler).
   const programarNudge = useCallback(() => {
     limpiarTimer();
-    timerRef.current = setTimeout(() => {
-      if (enviandoRef.current || nudgesRef.current >= NUDGES.length) return;
-      const contenido = NUDGES[nudgesRef.current];
-      nudgesRef.current += 1;
-      setMensajes((prev) => [...prev, { id: nuevoId('n'), sender: 'bot', text: contenido, time: horaActual() }]);
-      programarNudge();
-    }, 26000 + Math.random() * 12000);
+    const agendar = () => {
+      timerRef.current = setTimeout(() => {
+        if (enviandoRef.current || nudgesRef.current >= NUDGES.length) return;
+        const contenido = NUDGES[nudgesRef.current];
+        nudgesRef.current += 1;
+        setMensajes((prev) => [...prev, { id: nuevoId('n'), sender: 'bot', text: contenido, time: horaActual() }]);
+        agendar();
+      }, 26000 + Math.random() * 12000);
+    };
+    agendar();
   }, [limpiarTimer]);
 
   useEffect(() => {
     montadoRef.current = true;
+    inicioRef.current = Date.now();
     return () => {
       montadoRef.current = false;
       limpiarTimer();
@@ -105,8 +121,7 @@ export default function ConversacionScreen() {
   }, [limpiarTimer]);
 
   // Carga inicial: si la sesión ya tiene mensajes (reabierta desde el historial) los
-  // mostramos y NO disparamos nudge (solo se está viendo). Si es un chat fresco,
-  // recién ahí programamos el nudge proactivo.
+  // mostramos, marcamos reabierta y NO disparamos nudge. Si es fresca, programamos nudge.
   useEffect(() => {
     if (!sesion) return;
     let activo = true;
@@ -118,6 +133,7 @@ export default function ConversacionScreen() {
         .order('fecha', { ascending: true });
       if (!activo) return;
       if (data && data.length > 0) {
+        reabiertaRef.current = true;
         setMensajes(
           data.map((m) => ({
             id: m.id_mensaje,
@@ -174,14 +190,35 @@ export default function ConversacionScreen() {
     programarNudge();
   }, [texto, sesion, cat, mensajes, limpiarTimer, programarNudge]);
 
+  // Al terminar: una sesión fresca pide calificación (HU09); una reabierta solo vuelve
+  // (no recalcula ni sobrescribe la duración original).
   const terminar = useCallback(() => {
     limpiarTimer();
-    if (sesion) {
-      const duracion = Math.max(1, Math.round((Date.now() - inicioRef.current) / 1000));
-      disparar(supabase.from('sesiones').update({ duracion }).eq('id_sesion', sesion));
+    if (reabiertaRef.current || !sesion) {
+      router.back();
+      return;
     }
-    router.back();
+    setCalificando(true);
   }, [sesion, limpiarTimer]);
+
+  const guardarCalificacion = useCallback(
+    (puntos: number | null) => {
+      if (sesion) {
+        const duracion = inicioRef.current
+          ? Math.max(1, Math.round((Date.now() - inicioRef.current) / 1000))
+          : null;
+        const cambios: { duracion: number | null; calificacion?: number; comentario?: string } = {
+          duracion,
+        };
+        if (puntos) cambios.calificacion = puntos;
+        const c = comentario.trim();
+        if (c) cambios.comentario = c;
+        disparar(supabase.from('sesiones').update(cambios).eq('id_sesion', sesion));
+      }
+      router.back();
+    },
+    [sesion, comentario],
+  );
 
   return (
     <View style={[styles.flex, { backgroundColor: theme.background, paddingTop: insets.top }]}>
@@ -288,6 +325,52 @@ export default function ConversacionScreen() {
           </ThemedText>
         </View>
       </KeyboardAvoidingView>
+
+      <Modal
+        transparent
+        visible={calificando}
+        animationType="fade"
+        onRequestClose={() => guardarCalificacion(null)}>
+        <View style={styles.overlay}>
+          <View style={[styles.ratingCard, { backgroundColor: theme.card }]}>
+            <ThemedText type="sectionTitle">¿Cómo te fue en esta conversación?</ThemedText>
+            <ThemedText type="small" themeColor="textSecondary">
+              Tu opinión nos ayuda a mejorar el acompañamiento.
+            </ThemedText>
+            <View style={styles.estrellas}>
+              {[1, 2, 3, 4, 5].map((n) => (
+                <Pressable
+                  key={n}
+                  onPress={() => setEstrellas(n)}
+                  hitSlop={6}
+                  accessibilityRole="button"
+                  accessibilityLabel={`Calificar con ${n}`}>
+                  <Ionicons
+                    name={n <= estrellas ? 'star' : 'star-outline'}
+                    size={34}
+                    color={theme.warning}
+                  />
+                </Pressable>
+              ))}
+            </View>
+            <TextInput
+              style={[
+                styles.comentario,
+                { color: theme.text, borderColor: theme.border, backgroundColor: theme.background },
+              ]}
+              placeholder="Deja un comentario (opcional)"
+              placeholderTextColor={theme.textSecondary}
+              value={comentario}
+              onChangeText={setComentario}
+              multiline
+            />
+            <Button label="Guardar" disabled={estrellas === 0} onPress={() => guardarCalificacion(estrellas)} />
+            <Pressable onPress={() => guardarCalificacion(null)} accessibilityRole="button" style={styles.omitir}>
+              <ThemedText type="linkPrimary">Omitir</ThemedText>
+            </Pressable>
+          </View>
+        </View>
+      </Modal>
     </View>
   );
 }
@@ -391,5 +474,32 @@ const styles = StyleSheet.create({
   },
   disclaimer: {
     textAlign: 'center',
+  },
+  overlay: {
+    flex: 1,
+    backgroundColor: 'rgba(0,0,0,0.45)',
+    justifyContent: 'center',
+    padding: Spacing.four,
+  },
+  ratingCard: {
+    borderRadius: Radius.lg,
+    padding: Spacing.five,
+    gap: Spacing.three,
+  },
+  estrellas: {
+    flexDirection: 'row',
+    justifyContent: 'center',
+    gap: Spacing.two,
+  },
+  comentario: {
+    minHeight: 72,
+    borderWidth: 1,
+    borderRadius: Radius.md,
+    padding: Spacing.three,
+    fontSize: 15,
+    textAlignVertical: 'top',
+  },
+  omitir: {
+    alignSelf: 'center',
   },
 });

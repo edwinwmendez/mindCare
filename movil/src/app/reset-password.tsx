@@ -54,21 +54,24 @@ async function abrirSesionDeRecuperacion(url: string): Promise<boolean> {
 
 export default function ResetPasswordScreen() {
   const url = Linking.useURL();
-  const { session, updatePassword, signOut } = useAuth();
-  const [sesionLista, setSesionLista] = useState<boolean>(!!session);
+  // `recovery` es true solo tras el evento PASSWORD_RECOVERY (llegada por el enlace).
+  // NO usamos `session` a secas: un usuario logueado normal no debe poder entrar aquí.
+  const { recovery, updatePassword, signOut } = useAuth();
+  const [parseOk, setParseOk] = useState(false);
   const [errorGeneral, setErrorGeneral] = useState<string | null>(null);
   const [exito, setExito] = useState(false);
+
+  // El form se habilita SOLO si venimos del flujo de recuperación: por el deep link
+  // (tokens de recuperación) o por el evento PASSWORD_RECOVERY. Valor DERIVADO para no
+  // llamar setState dentro de un effect.
+  const sesionLista = recovery || parseOk;
 
   useEffect(() => {
     if (!url) return;
     abrirSesionDeRecuperacion(url).then((ok) => {
-      if (ok) setSesionLista(true);
+      if (ok) setParseOk(true);
     });
   }, [url]);
-
-  useEffect(() => {
-    if (session) setSesionLista(true);
-  }, [session]);
 
   const {
     control,

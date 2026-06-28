@@ -281,9 +281,18 @@ export default function DetectionScreen() {
           <ThemedText type="small" themeColor="textSecondary">
             Tus respuestas sugieren que hablar con un profesional puede ayudarte. No estás solo/a.
           </ThemedText>
-          <ThemedText type="smallBold">Línea 113 Salud (opción 5) · 24/7 · Perú</ThemedText>
+          <ThemedText type="smallBold">Recursos de ayuda en Perú</ThemedText>
+          <ThemedText type="small" themeColor="textSecondary">
+            • Línea 113 Salud, opción 5 — orientación en salud mental, 24/7 y gratuita.
+          </ThemedText>
+          <ThemedText type="small" themeColor="textSecondary">
+            • Línea 100 (MIMP) — apoyo ante violencia familiar o sexual.
+          </ThemedText>
+          <ThemedText type="small" themeColor="textSecondary">
+            • Emergencias: 106 (SAMU) o 105 (Policía).
+          </ThemedText>
           <ThemedText type="caption" themeColor="textSecondary">
-            Si estás en peligro inmediato, llama a emergencias.
+            Si estás en peligro inmediato, busca ayuda ahora mismo.
           </ThemedText>
         </Card>
       ) : null}

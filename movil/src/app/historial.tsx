@@ -11,12 +11,34 @@ import { useAuth } from '@/hooks/use-auth';
 import { useTheme } from '@/hooks/use-theme';
 import { obtenerActividad, type ItemActividad } from '@/services/actividad';
 
+const RANGOS = [
+  { key: 'todo', label: 'Todo' },
+  { key: 'hoy', label: 'Hoy' },
+  { key: '7d', label: '7 días' },
+  { key: '30d', label: '30 días' },
+] as const;
+
+type Rango = (typeof RANGOS)[number]['key'];
+
+function inicioRango(rango: Rango): number {
+  const ahora = Date.now();
+  if (rango === 'hoy') {
+    const d = new Date();
+    d.setHours(0, 0, 0, 0);
+    return d.getTime();
+  }
+  if (rango === '7d') return ahora - 7 * 24 * 60 * 60 * 1000;
+  if (rango === '30d') return ahora - 30 * 24 * 60 * 60 * 1000;
+  return 0;
+}
+
 export default function HistorialScreen() {
   const theme = useTheme();
   const { user } = useAuth();
   const [items, setItems] = useState<ItemActividad[]>([]);
   const [cargando, setCargando] = useState(true);
   const [busqueda, setBusqueda] = useState('');
+  const [rango, setRango] = useState<Rango>('todo');
 
   useEffect(() => {
     if (!user) return;
@@ -34,11 +56,13 @@ export default function HistorialScreen() {
 
   const filtrados = useMemo(() => {
     const q = busqueda.trim().toLowerCase();
-    if (!q) return items;
-    return items.filter(
-      (i) => i.titulo.toLowerCase().includes(q) || i.subtitulo.toLowerCase().includes(q),
-    );
-  }, [items, busqueda]);
+    const desde = inicioRango(rango);
+    return items.filter((i) => {
+      if (i.fecha < desde) return false;
+      if (!q) return true;
+      return i.titulo.toLowerCase().includes(q) || i.subtitulo.toLowerCase().includes(q);
+    });
+  }, [items, busqueda, rango]);
 
   return (
     <ScreenContainer contentStyle={styles.content}>
@@ -72,6 +96,30 @@ export default function HistorialScreen() {
         />
       </View>
 
+      <View style={styles.chips}>
+        {RANGOS.map((r) => {
+          const activo = rango === r.key;
+          return (
+            <Pressable
+              key={r.key}
+              onPress={() => setRango(r.key)}
+              accessibilityRole="button"
+              accessibilityState={{ selected: activo }}
+              style={[
+                styles.chip,
+                {
+                  borderColor: activo ? theme.primary : theme.border,
+                  backgroundColor: activo ? theme.backgroundSelected : theme.card,
+                },
+              ]}>
+              <ThemedText type="caption" themeColor={activo ? 'primary' : 'textSecondary'}>
+                {r.label}
+              </ThemedText>
+            </Pressable>
+          );
+        })}
+      </View>
+
       {cargando ? (
         <ActivityIndicator color={theme.primary} style={styles.loader} />
       ) : filtrados.length === 0 ? (
@@ -84,6 +132,7 @@ export default function HistorialScreen() {
         </Card>
       ) : (
         filtrados.map((i) => {
+          const esAbrible = Boolean(i.sesionId || i.evaluacionId);
           const tarjeta = (
             <Card style={styles.item}>
               <View style={[styles.itemIcon, { backgroundColor: i.color }]}>
@@ -98,20 +147,32 @@ export default function HistorialScreen() {
               <ThemedText type="caption" themeColor="textSecondary">
                 {new Date(i.fecha).toLocaleDateString('es-PE')}
               </ThemedText>
+              {esAbrible ? (
+                <ThemedText type="smallBold" themeColor="primary">
+                  ›
+                </ThemedText>
+              ) : null}
             </Card>
           );
 
-          if (i.sesionId) {
+          if (esAbrible) {
             return (
               <Pressable
                 key={i.id}
                 accessibilityRole="button"
                 accessibilityLabel={`Abrir ${i.titulo}`}
                 onPress={() =>
-                  router.push({
-                    pathname: '/conversacion',
-                    params: { sesion: i.sesionId, categoria: i.categoria ?? 'general' },
-                  } as unknown as Href)
+                  router.push(
+                    i.sesionId
+                      ? ({
+                          pathname: '/conversacion',
+                          params: { sesion: i.sesionId, categoria: i.categoria ?? 'general' },
+                        } as unknown as Href)
+                      : ({
+                          pathname: '/evaluacion',
+                          params: { evaluacionId: i.evaluacionId },
+                        } as unknown as Href),
+                  )
                 }>
                 {tarjeta}
               </Pressable>
@@ -160,6 +221,17 @@ const styles = StyleSheet.create({
     flex: 1,
     fontSize: 16,
     paddingVertical: Spacing.two,
+  },
+  chips: {
+    flexDirection: 'row',
+    flexWrap: 'wrap',
+    gap: Spacing.two,
+  },
+  chip: {
+    borderWidth: 1,
+    borderRadius: Radius.pill,
+    paddingHorizontal: Spacing.three,
+    paddingVertical: Spacing.one,
   },
   loader: {
     marginTop: Spacing.six,

@@ -22,7 +22,8 @@
         "backgroundImage": "./assets/images/android-icon-background.png",
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
       },
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.edwinwmendez.mindcare"
     },
     "web": {
       "output": "static",
@@ -51,6 +52,15 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
+    },
+    "extra": {
+      "router": {},
+      "expo-status-bar": {
+        "style": "dark"
+      },
+      "eas": {
+        "projectId": "a38503f3-9a60-40fc-b1b1-799e3f65aa9f"
+      }
     }
   }
 }

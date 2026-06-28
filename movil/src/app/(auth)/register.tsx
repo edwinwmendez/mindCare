@@ -1,7 +1,7 @@
 import { zodResolver } from '@hookform/resolvers/zod';
 import { router } from 'expo-router';
 import { useState } from 'react';
-import { Controller, useForm } from 'react-hook-form';
+import { Controller, useForm, useWatch } from 'react-hook-form';
 import { KeyboardAvoidingView, Platform, Pressable, StyleSheet, View } from 'react-native';
 import { z } from 'zod';
 
@@ -81,15 +81,14 @@ export default function RegisterScreen() {
   const {
     control,
     handleSubmit,
-    watch,
     formState: { errors, isSubmitting },
   } = useForm<RegisterForm>({
     resolver: zodResolver(registerSchema),
     defaultValues: { nombre: '', correo: '', password: '', confirmar: '' },
   });
 
-  const password = watch('password');
-  const confirmar = watch('confirmar');
+  const password = useWatch({ control, name: 'password' });
+  const confirmar = useWatch({ control, name: 'confirmar' });
 
   const onSubmit = async (data: RegisterForm) => {
     setErrorGeneral(null);

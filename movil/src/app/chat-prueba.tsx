@@ -56,7 +56,7 @@ function crearId(prefix: string) {
 export default function ChatPruebaScreen() {
   const theme = useTheme();
   const listRef = useRef<FlatList<MensajePrueba>>(null);
-  const sessionIdRef = useRef(`prueba-${Date.now()}`);
+  const [sessionId] = useState(() => `prueba-${Date.now()}`);
   const [categoria, setCategoria] = useState<Categoria>('ansiedad');
   const [mensaje, setMensaje] = useState('');
   const [mensajes, setMensajes] = useState<MensajePrueba[]>([mensajeInicial]);
@@ -64,7 +64,7 @@ export default function ChatPruebaScreen() {
   const [ultimoError, setUltimoError] = useState<string | null>(null);
 
   const categorias = useMemo(
-    () => Object.entries(CATEGORIAS) as Array<[Categoria, (typeof CATEGORIAS)[Categoria]]>,
+    () => Object.entries(CATEGORIAS) as [Categoria, (typeof CATEGORIAS)[Categoria]][],
     [],
   );
 
@@ -97,7 +97,7 @@ export default function ChatPruebaScreen() {
     setEnviando(true);
 
     try {
-      const respuesta = await enviarMensaje(sessionIdRef.current, categoria, texto, historial);
+      const respuesta = await enviarMensaje(sessionId, categoria, texto, historial);
       const mensajeAsistente: MensajePrueba = {
         id: crearId('asistente'),
         role: 'assistant',
@@ -118,7 +118,7 @@ export default function ChatPruebaScreen() {
     } finally {
       setEnviando(false);
     }
-  }, [categoria, enviando, mensaje, mensajes]);
+  }, [categoria, enviando, mensaje, mensajes, sessionId]);
 
   const renderMensaje = useCallback(
     ({ item }: { item: MensajePrueba }) => {

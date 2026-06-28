@@ -23,6 +23,7 @@ function RootNavigator() {
         <Stack.Screen name="conversacion" />
         <Stack.Screen name="ejercicios" />
         <Stack.Screen name="ejercicio" />
+        <Stack.Screen name="evaluacion" />
         <Stack.Screen name="historial" />
         <Stack.Screen name="progreso" />
         <Stack.Screen name="chat-prueba" />
