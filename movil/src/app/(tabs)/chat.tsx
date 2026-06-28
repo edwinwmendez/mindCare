@@ -1,7 +1,9 @@
-import { StyleSheet, View } from 'react-native';
+import { router } from 'expo-router';
+import { Pressable, StyleSheet, View } from 'react-native';
 
 import { MindCareLogo } from '@/components/mindcare-logo';
 import { ThemedText } from '@/components/themed-text';
+import { Button } from '@/components/ui/button';
 import { Card } from '@/components/ui/card';
 import { ScreenContainer } from '@/components/ui/screen-container';
 import { StatusChip } from '@/components/ui/status-chip';
@@ -24,7 +26,7 @@ const messages: Message[] = [
   {
     id: '2',
     sender: 'bot',
-    text: 'Hola, gracias por confiar en mí. Lamento que te sientas así. Estoy acá para escucharte y acompañarte.',
+    text: 'Hola, gracias por confiar en mí. Lamento que te sientas así. Estoy aquí para escucharte y acompañarte.',
     time: '10:31',
   },
   {
@@ -44,6 +46,20 @@ const messages: Message[] = [
 export default function ChatScreen() {
   return (
     <ScreenContainer contentStyle={styles.screenContent}>
+      <Card variant="soft" style={styles.testCard}>
+        <View style={styles.testCardText}>
+          <ThemedText type="sectionTitle">Laboratorio de IA</ThemedText>
+          <ThemedText type="small" themeColor="textSecondary">
+            Prueba el proxy real de MindCare con Groq/Gemini antes de integrarlo al flujo final.
+          </ThemedText>
+        </View>
+        <Button
+          label="Abrir chat de prueba"
+          accessibilityLabel="Abrir pantalla de prueba del chat con IA"
+          onPress={() => router.push('/chat-prueba')}
+        />
+      </Card>
+
       <Card style={styles.chatPanel}>
         <View style={styles.chatHeader}>
           <View style={styles.backCircle}>
@@ -56,9 +72,15 @@ export default function ChatScreen() {
             <ThemedText type="smallBold">MindCare Asistente</ThemedText>
             <StatusChip label="En línea" tone="success" />
           </View>
-          <ThemedText type="sectionTitle" themeColor="textSecondary">
-            ⋮
-          </ThemedText>
+          <Pressable
+            accessibilityRole="button"
+            accessibilityLabel="Abrir chat de prueba con IA"
+            onPress={() => router.push('/chat-prueba')}
+            style={({ pressed }) => [styles.headerTestButton, pressed && styles.pressed]}>
+            <ThemedText type="caption" style={styles.headerTestButtonText}>
+              Probar IA
+            </ThemedText>
+          </Pressable>
         </View>
 
         <View style={styles.todayPill}>
@@ -129,6 +151,12 @@ const styles = StyleSheet.create({
   screenContent: {
     paddingTop: Spacing.two,
   },
+  testCard: {
+    gap: Spacing.four,
+  },
+  testCardText: {
+    gap: Spacing.one,
+  },
   chatPanel: {
     padding: 0,
     overflow: 'hidden',
@@ -157,6 +185,21 @@ const styles = StyleSheet.create({
   headerMeta: {
     flex: 1,
     gap: Spacing.one,
+  },
+  headerTestButton: {
+    minHeight: 36,
+    borderRadius: Radius.pill,
+    backgroundColor: brandColors.catGeneral,
+    alignItems: 'center',
+    justifyContent: 'center',
+    paddingHorizontal: Spacing.three,
+  },
+  headerTestButtonText: {
+    color: brandColors.primary,
+    fontWeight: '700',
+  },
+  pressed: {
+    opacity: 0.72,
   },
   todayPill: {
     alignSelf: 'center',

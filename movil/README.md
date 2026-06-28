@@ -19,7 +19,7 @@ npm run android  # abre Android Emulator si está disponible
 npm run web      # abre versión web
 ```
 
-También podés usar Expo Go escaneando el QR que muestra `npm start`.
+También puedes usar Expo Go escaneando el QR que muestra `npm start`.
 
 ## Estructura importante
 

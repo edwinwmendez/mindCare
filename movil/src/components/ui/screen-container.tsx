@@ -19,13 +19,13 @@ export function ScreenContainer({ children, contentStyle }: ScreenContainerProps
       contentInsetAdjustmentBehavior="automatic"
       contentContainerStyle={[
         styles.content,
+        contentStyle,
         {
-          paddingTop: Math.max(insets.top, Spacing.four),
+          paddingTop: insets.top + Spacing.four,
           paddingBottom: insets.bottom + BottomTabInset + Spacing.six,
           paddingLeft: Math.max(insets.left, Spacing.four),
           paddingRight: Math.max(insets.right, Spacing.four),
         },
-        contentStyle,
       ]}>
       {children}
     </ScrollView>

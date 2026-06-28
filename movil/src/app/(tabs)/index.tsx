@@ -1,5 +1,4 @@
 import { router } from 'expo-router';
-import { useEffect, useState } from 'react';
 import { StyleSheet, View } from 'react-native';
 
 import { MindCareLogo } from '@/components/mindcare-logo';
@@ -10,13 +9,12 @@ import { QuickActionCard } from '@/components/ui/quick-action-card';
 import { ScreenContainer } from '@/components/ui/screen-container';
 import { StatusChip } from '@/components/ui/status-chip';
 import { brandColors, Radius, Spacing } from '@/constants/theme';
-import { supabase } from '@/services/supabase';
 
 const quickActions = [
   {
     icon: '☁',
     title: 'Chat de apoyo',
-    subtitle: 'Conversá con MindCare Asistente.',
+    subtitle: 'Conversa con MindCare Asistente.',
     href: '/chat' as const,
     accentColor: brandColors.catGeneral,
   },
@@ -37,40 +35,19 @@ const quickActions = [
 ];
 
 export default function HomeScreen() {
-  const [dbStatus, setDbStatus] = useState<'verificando' | 'conectado' | 'error'>('verificando');
-
-  // TEST TEMPORAL — borrar cuando auth esté implementado (Sprint 1)
-  useEffect(() => {
-    supabase
-      .from('usuarios')
-      .select('count', { count: 'exact', head: true })
-      .then(({ error }) => {
-        if (error) {
-          console.error('[MindCare] Supabase ERROR:', error.message);
-          setDbStatus('error');
-        } else {
-          console.log('[MindCare] Supabase OK — conexión verificada');
-          setDbStatus('conectado');
-        }
-      });
-  }, []);
-
   return (
     <ScreenContainer contentStyle={styles.screenContent}>
       <View style={styles.heroShell}>
         <View style={styles.heroHeader}>
           <MindCareLogo compact light />
-          <StatusChip
-            label={dbStatus === 'conectado' ? 'BD conectada' : dbStatus === 'error' ? 'BD error' : 'Verificando…'}
-            tone={dbStatus === 'conectado' ? 'success' : dbStatus === 'error' ? 'error' : 'neutral'}
-          />
+          <StatusChip label="En línea" tone="success" />
         </View>
         <View style={styles.heroContent}>
           <ThemedText type="title" style={styles.heroTitle}>
             Hola, Edwin
           </ThemedText>
           <ThemedText style={styles.heroSubtitle}>
-            ¿Cómo te sentís hoy? Tu bienestar importa y podés empezar por un paso pequeño.
+            ¿Cómo te sientes hoy? Tu bienestar importa y puedes empezar por un paso pequeño.
           </ThemedText>
           <View style={styles.moodRow}>
             {['Muy bajo', 'Bajo', 'Normal', 'Bien', 'Excelente'].map((mood, index) => (
@@ -96,7 +73,7 @@ export default function HomeScreen() {
           <View style={styles.cardHeaderText}>
             <ThemedText type="sectionTitle">Recomendación de hoy</ThemedText>
             <ThemedText type="small" themeColor="textSecondary">
-              Tomate 3 minutos para registrar cómo estás antes de continuar.
+              Tómate 3 minutos para registrar cómo estás antes de continuar.
             </ThemedText>
           </View>
         </View>

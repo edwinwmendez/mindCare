@@ -10,6 +10,8 @@
 # Env — nunca commitear valores reales
 .env.local
 *.env.local
+.env.supabase
+*.env.supabase
 
 # Documentacion academica — solo local
 docs/

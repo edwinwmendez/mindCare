@@ -12,6 +12,8 @@ type MensajeHistorial = {
   content: string;
 };
 
+type ProviderLLM = 'groq' | 'gemini';
+
 type RequestBody = {
   sessionId: string;
   category: string;
@@ -20,37 +22,156 @@ type RequestBody = {
 };
 
 type ResponseBody = {
-  provider: 'groq' | 'gemini' | 'fallback';
+  provider: ProviderLLM | 'fallback';
+  model?: string;
   reply: string;
   latencyMs: number;
   safetyFlag: boolean;
 };
 
-// ─── Prompts por categoría ─────────────────────────────────────────────────
-
-const SYSTEM_PROMPTS: Record<string, string> = {
-  estres:
-    'Eres MindCare, un asistente de apoyo emocional especializado en estrés. Usa técnicas de la Terapia Cognitivo-Conductual (TCC). Escucha con empatía, normaliza la experiencia y sugiere estrategias prácticas de manejo del estrés. NO emitas diagnósticos ni prescribas medicamentos. Si detectas señales de crisis, deriva a recursos profesionales.',
-  ansiedad:
-    'Eres MindCare, un asistente de apoyo emocional especializado en ansiedad. Usa técnicas TCC y de respiración. Escucha con empatía y ayuda al usuario a identificar y manejar pensamientos ansiosos. NO emitas diagnósticos. Si detectas crisis, deriva.',
-  tristeza:
-    'Eres MindCare, un asistente de apoyo emocional especializado en tristeza y estados de ánimo. Usa técnicas TCC con enfoque en activación conductual y reestructuración cognitiva. Escucha sin juzgar. NO emitas diagnósticos. Si detectas riesgo, deriva.',
-  relaciones:
-    'Eres MindCare, un asistente de apoyo emocional especializado en dificultades relacionales. Ayuda al usuario a explorar sus vínculos y comunicación desde una perspectiva empática y no directiva. NO emitas diagnósticos.',
-  autoestima:
-    'Eres MindCare, un asistente de apoyo emocional especializado en autoestima y confianza. Usa técnicas TCC para identificar distorsiones cognitivas sobre uno mismo. Acompaña con empatía. NO emitas diagnósticos.',
-  general:
-    'Eres MindCare, un asistente de apoyo emocional. Escucha con empatía, ofrece acompañamiento y orientación basada en Terapia Cognitivo-Conductual (TCC). NO emitas diagnósticos ni prescribas medicamentos. Ante señales de crisis, deriva a recursos profesionales.',
+type ResultadoLLM = {
+  provider: ProviderLLM;
+  model: string;
+  reply: string;
 };
 
+const DEFAULT_GROQ_MODELS = [
+  'llama-3.3-70b-versatile',
+  'openai/gpt-oss-20b',
+  'llama-3.1-8b-instant',
+];
+const DEFAULT_GEMINI_MODELS = ['gemini-3.1-flash-lite'];
+const DEFAULT_LLM_TIMEOUT_MS = 8000;
+const MAX_OUTPUT_TOKENS = 150;
+const LLM_TEMPERATURE = 0.45;
+
+// ─── Prompts por categoría ─────────────────────────────────────────────────
+
+const RESPONSE_CONTRACT = [
+  'Tu nombre es MindCare. Eres un asistente de apoyo emocional. No eres terapeuta, no diagnosticas y no indicas medicación.',
+  'Responde SIEMPRE en español claro, cálido, breve y útil para una persona ansiosa.',
+  'Límite estricto: máximo 90 palabras, salvo mensaje de crisis.',
+  'Usa 2 a 4 frases cortas. No uses markdown, negritas, títulos, numeraciones ni listas largas.',
+  'Estructura por defecto: valida en una frase, ofrece UNA microacción concreta y cierra con UNA pregunta simple.',
+  'Si haces una pregunta, debe ser una sola. No cierres con preguntas dobles.',
+  'Si preguntan quién eres, responde en máximo 2 frases.',
+  'Si preguntan cómo puedes ayudar, ofrece máximo 3 opciones breves y pide elegir una.',
+  'No sermonees, no expliques teoría clínica extensa y no repitas disclaimers en cada respuesta.',
+].join('\n');
+
+const CATEGORY_GUIDES: Record<string, string> = {
+  estres:
+    'Especialidad: estrés. Prioriza bajar activación, ordenar prioridades y elegir una acción pequeña de los próximos 10 minutos.',
+  ansiedad:
+    'Especialidad: ansiedad. Prioriza respiración breve, grounding 5-4-3-2-1 y revisar un pensamiento ansioso con suavidad.',
+  tristeza:
+    'Especialidad: tristeza. Prioriza validación, activación conductual pequeña y conexión con alguien seguro.',
+  relaciones:
+    'Especialidad: relaciones. Prioriza comunicación clara, límites sanos y nombrar una necesidad concreta.',
+  autoestima:
+    'Especialidad: autoestima. Prioriza detectar autocrítica, reformular con amabilidad y elegir una evidencia realista.',
+  general:
+    'Especialidad: apoyo emocional general. Prioriza escucha, contención y un siguiente paso pequeño.',
+};
+
+function crearSystemPrompt(category: string): string {
+  const guide = CATEGORY_GUIDES[category] ?? CATEGORY_GUIDES['general'];
+
+  return `${RESPONSE_CONTRACT}\n\n${guide}`;
+}
+
 const CRISIS_KEYWORDS = [
-  'suicidio', 'suicidarme', 'matarme', 'hacerme daño', 'no quiero vivir',
-  'quitarme la vida', 'ya no puedo más', 'mejor muerto', 'mejor muerta',
+  'suicidio', 'suicidar', 'suicidarme', 'matarme', 'morirme', 'hacerme daño',
+  'hacer dano', 'no quiero vivir', 'no quiero seguir', 'quitarme la vida',
+  'ya no puedo más', 'ya no puedo mas', 'mejor muerto', 'mejor muerta',
+  'no vale la pena vivir', 'desaparecer para siempre',
 ];
 
 function detectaCrisis(texto: string): boolean {
-  const lower = texto.toLowerCase();
+  const lower = texto
+    .toLowerCase()
+    .normalize('NFD')
+    .replace(/\p{Diacritic}/gu, '');
+
   return CRISIS_KEYWORDS.some((kw) => lower.includes(kw));
+}
+
+function leerEnv(nombre: string, fallback: string): string {
+  const value = Deno.env.get(nombre)?.trim();
+  return value && value.length > 0 ? value : fallback;
+}
+
+function leerListaEnv(nombre: string, fallback: string[]): string[] {
+  const value = Deno.env.get(nombre)?.trim();
+  if (!value) return fallback;
+
+  const items = value
+    .split(',')
+    .map((item) => item.trim())
+    .filter(Boolean);
+
+  return items.length > 0 ? items : fallback;
+}
+
+function leerEnvRequerida(nombre: string): string {
+  const value = Deno.env.get(nombre)?.trim();
+  if (!value) throw new Error(`${nombre} no configurada.`);
+  return value;
+}
+
+function leerTimeoutMs(): number {
+  const raw = Deno.env.get('LLM_TIMEOUT_MS')?.trim();
+  const value = raw ? Number(raw) : DEFAULT_LLM_TIMEOUT_MS;
+  return Number.isFinite(value) && value > 0 ? value : DEFAULT_LLM_TIMEOUT_MS;
+}
+
+function leerProveedor(nombre: string, fallback: ProviderLLM): ProviderLLM {
+  const value = leerEnv(nombre, fallback).toLowerCase();
+  if (value === 'groq' || value === 'gemini') return value;
+
+  console.warn(`${nombre} inválido (${value}). Se usará ${fallback}.`);
+  return fallback;
+}
+
+function obtenerOrdenProveedores(): ProviderLLM[] {
+  const primary = leerProveedor('LLM_PRIMARY_PROVIDER', 'groq');
+  const fallback = leerProveedor('LLM_FALLBACK_PROVIDER', 'gemini');
+
+  return primary === fallback ? [primary] : [primary, fallback];
+}
+
+function normalizarGeminiModel(model: string): string {
+  return model.replace(/^models\//, '');
+}
+
+function normalizarRespuestaLLM(reply: string): string {
+  const limpia = reply
+    .replace(/\*\*/g, '')
+    .replace(/#{1,6}\s*/g, '')
+    .replace(/\n{3,}/g, '\n\n')
+    .trim();
+
+  const primeraPregunta = limpia.indexOf('?');
+  if (primeraPregunta === -1) return limpia;
+
+  const segundaPregunta = limpia.indexOf('?', primeraPregunta + 1);
+  return segundaPregunta === -1 ? limpia : limpia.slice(0, primeraPregunta + 1).trim();
+}
+
+function obtenerModelosGroq(): string[] {
+  const modelos = leerListaEnv('GROQ_MODELS', []);
+  if (modelos.length > 0) return modelos;
+
+  const modeloLegacy = Deno.env.get('GROQ_MODEL')?.trim();
+  return modeloLegacy ? [modeloLegacy] : DEFAULT_GROQ_MODELS;
+}
+
+function obtenerModelosGemini(): string[] {
+  const modelos = leerListaEnv('GEMINI_MODELS', []);
+  if (modelos.length > 0) return modelos.map(normalizarGeminiModel);
+
+  const modeloLegacy = Deno.env.get('GEMINI_MODEL')?.trim();
+  return modeloLegacy ? [normalizarGeminiModel(modeloLegacy)] : DEFAULT_GEMINI_MODELS;
 }
 
 // ─── Llamadas al LLM ───────────────────────────────────────────────────────
@@ -59,38 +180,46 @@ async function llamarGroq(
   systemPrompt: string,
   historial: MensajeHistorial[],
   mensaje: string,
-): Promise<string> {
-  const apiKey = Deno.env.get('GROQ_API_KEY');
-  if (!apiKey) throw new Error('GROQ_API_KEY no configurada.');
+  model: string,
+): Promise<ResultadoLLM> {
+  const apiKey = leerEnvRequerida('GROQ_API_KEY');
 
   const response = await fetch('https://api.groq.com/openai/v1/chat/completions', {
     method: 'POST',
     headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${apiKey}` },
-    signal: AbortSignal.timeout(3000),
+    signal: AbortSignal.timeout(leerTimeoutMs()),
     body: JSON.stringify({
-      model: 'llama-3.3-70b-versatile',
+      model,
       messages: [
         { role: 'system', content: systemPrompt },
         ...historial,
         { role: 'user', content: mensaje },
       ],
-      max_tokens: 512,
-      temperature: 0.7,
+      max_tokens: MAX_OUTPUT_TOKENS,
+      temperature: LLM_TEMPERATURE,
     }),
   });
 
-  if (!response.ok) throw new Error(`Groq error: ${response.status}`);
+  if (!response.ok) {
+    const detail = await response.text().catch(() => '');
+    throw new Error(`Groq error: ${response.status} ${detail.slice(0, 300)}`);
+  }
+
   const data = await response.json();
-  return data.choices[0].message.content as string;
+  const reply = normalizarRespuestaLLM(data.choices?.[0]?.message?.content ?? '');
+
+  if (!reply) throw new Error(`Groq no devolvió texto con el modelo ${model}.`);
+
+  return { provider: 'groq', model, reply };
 }
 
 async function llamarGemini(
   systemPrompt: string,
   historial: MensajeHistorial[],
   mensaje: string,
-): Promise<string> {
-  const apiKey = Deno.env.get('GEMINI_API_KEY');
-  if (!apiKey) throw new Error('GEMINI_API_KEY no configurada.');
+  model: string,
+): Promise<ResultadoLLM> {
+  const apiKey = leerEnvRequerida('GEMINI_API_KEY');
 
   const contents = [
     ...historial.map((m) => ({
@@ -101,28 +230,78 @@ async function llamarGemini(
   ];
 
   const response = await fetch(
-    `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=${apiKey}`,
+    `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent?key=${encodeURIComponent(apiKey)}`,
     {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
-      signal: AbortSignal.timeout(5000),
+      signal: AbortSignal.timeout(leerTimeoutMs()),
       body: JSON.stringify({
         systemInstruction: { parts: [{ text: systemPrompt }] },
         contents,
-        generationConfig: { maxOutputTokens: 512, temperature: 0.7 },
+        generationConfig: { maxOutputTokens: MAX_OUTPUT_TOKENS, temperature: LLM_TEMPERATURE },
       }),
     },
   );
 
-  if (!response.ok) throw new Error(`Gemini error: ${response.status}`);
+  if (!response.ok) {
+    const detail = await response.text().catch(() => '');
+    throw new Error(`Gemini error: ${response.status} ${detail.slice(0, 300)}`);
+  }
+
   const data = await response.json();
-  return data.candidates[0].content.parts[0].text as string;
+  const candidate = data.candidates?.[0];
+  const rawReply = candidate?.content?.parts
+    ?.map((part: { text?: string }) => part.text ?? '')
+    .join('') ?? '';
+
+  const reply = normalizarRespuestaLLM(rawReply);
+
+  if (!reply) {
+    const finishReason = candidate?.finishReason ?? 'desconocido';
+    throw new Error(`Gemini no devolvió texto con el modelo ${model}. finishReason=${finishReason}`);
+  }
+
+  return { provider: 'gemini', model, reply };
+}
+
+function llamarProveedor(
+  proveedor: ProviderLLM,
+  systemPrompt: string,
+  historial: MensajeHistorial[],
+  mensaje: string,
+): Promise<ResultadoLLM> {
+  const modelos = proveedor === 'groq' ? obtenerModelosGroq() : obtenerModelosGemini();
+
+  return intentarModelos(proveedor, modelos, systemPrompt, historial, mensaje);
+}
+
+async function intentarModelos(
+  proveedor: ProviderLLM,
+  modelos: string[],
+  systemPrompt: string,
+  historial: MensajeHistorial[],
+  mensaje: string,
+): Promise<ResultadoLLM> {
+  let ultimoError = 'sin detalle';
+
+  for (const model of modelos) {
+    try {
+      return proveedor === 'groq'
+        ? await llamarGroq(systemPrompt, historial, mensaje, model)
+        : await llamarGemini(systemPrompt, historial, mensaje, model);
+    } catch (err) {
+      ultimoError = String(err);
+      console.warn(`${proveedor}/${model} falló, intentando siguiente modelo:`, err);
+    }
+  }
+
+  throw new Error(`${proveedor} falló en todos sus modelos. Último error: ${ultimoError}`);
 }
 
 // ─── Handler principal ─────────────────────────────────────────────────────
 
 const MENSAJE_CRISIS =
-  'Escucho que estás pasando por algo muy difícil. MindCare no reemplaza ayuda profesional, pero no tenés que manejarlo solo/a. Te pido que te contactes con alguien de confianza o con una línea de crisis ahora. En Perú podés llamar a la línea de salud mental del MINSA: 113. Si estás en peligro inmediato, llamá a emergencias.';
+  'Escucho que estás pasando por algo muy difícil. No tienes que manejarlo solo/a: contacta ahora a alguien de confianza o a ayuda profesional. En Perú puedes llamar a Línea 113 Salud, opción 5, disponible 24/7. Si estás en peligro inmediato, llama a emergencias.';
 
 serve(async (req: Request) => {
   const corsHeaders = {
@@ -140,7 +319,7 @@ serve(async (req: Request) => {
     const body: RequestBody = await req.json();
     const { category, message, lastMessages = [] } = body;
 
-    const systemPrompt = SYSTEM_PROMPTS[category] ?? SYSTEM_PROMPTS['general'];
+    const systemPrompt = crearSystemPrompt(category);
     const esCrisis = detectaCrisis(message);
 
     // Si se detecta lenguaje de crisis, responder con protocolo y no continuar.
@@ -156,22 +335,27 @@ serve(async (req: Request) => {
       });
     }
 
-    // Intentar Groq primero.
-    let reply: string;
-    let provider: 'groq' | 'gemini';
+    let resultado: ResultadoLLM | null = null;
+    let ultimoError = 'sin detalle';
 
-    try {
-      reply = await llamarGroq(systemPrompt, lastMessages, message);
-      provider = 'groq';
-    } catch (groqErr) {
-      console.warn('Groq falló, intentando Gemini:', groqErr);
-      reply = await llamarGemini(systemPrompt, lastMessages, message);
-      provider = 'gemini';
+    for (const proveedor of obtenerOrdenProveedores()) {
+      try {
+        resultado = await llamarProveedor(proveedor, systemPrompt, lastMessages, message);
+        break;
+      } catch (err) {
+        ultimoError = String(err);
+        console.warn(`${proveedor} falló, intentando siguiente proveedor:`, err);
+      }
+    }
+
+    if (!resultado) {
+      throw new Error(`Todos los proveedores LLM fallaron. Último error: ${ultimoError}`);
     }
 
     const res: ResponseBody = {
-      provider,
-      reply,
+      provider: resultado.provider,
+      model: resultado.model,
+      reply: resultado.reply,
       latencyMs: Date.now() - start,
       safetyFlag: false,
     };
@@ -184,7 +368,7 @@ serve(async (req: Request) => {
     return new Response(
       JSON.stringify({
         provider: 'fallback',
-        reply: 'Estoy teniendo dificultades técnicas. Por favor, intentá de nuevo en un momento.',
+        reply: 'Estoy teniendo dificultades técnicas. Por favor, intenta de nuevo en un momento.',
         latencyMs: Date.now() - start,
         safetyFlag: false,
         error: String(err),
