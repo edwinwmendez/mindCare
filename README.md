@@ -1,8 +1,7 @@
 # MindCare
 
 MindCare es una app móvil de apoyo emocional. La hice como proyecto para el curso de
-Taller de Proyectos II, y la idea salió de algo bastante común: en la universidad uno
-pasa por rachas de estrés, ansiedad o desánimo, y no siempre hay con quién hablar en el
+Taller de Proyectos II, esperando que sea de ayuda para muchas personas. En la universidad uno pasa por rachas de estrés, ansiedad o desánimo, y no siempre hay con quién hablar en el
 momento justo.
 
 No busca reemplazar a un psicólogo —dentro de la app lo dejo claro—, pero sí dar un
@@ -42,7 +41,7 @@ Con eso puedes abrirlo en Android o iOS (`npm run android` / `npm run ios`) o es
 QR con Expo Go.
 
 Un detalle importante: el **login con Google** y las **notificaciones** solo funcionan en
-un *development build* (`npx expo run:android` o `run:ios`), no en Expo Go, porque
+un _development build_ (`npx expo run:android` o `run:ios`), no en Expo Go, porque
 dependen de módulos nativos.
 
 ### Variables de entorno
