@@ -65,7 +65,7 @@ export default function ForgotPasswordScreen() {
             render={({ field: { value, onChange, onBlur } }) => (
               <TextField
                 label="Correo electrónico"
-                icon="✉"
+                icon="mail-outline"
                 value={value}
                 onChangeText={onChange}
                 onBlur={onBlur}

@@ -1,15 +1,18 @@
-import { useState } from 'react';
+import { Ionicons } from '@expo/vector-icons';
+import { useState, type ComponentProps } from 'react';
 import { Pressable, StyleSheet, TextInput, View, type TextInputProps } from 'react-native';
 
 import { ThemedText } from '@/components/themed-text';
 import { Radius, Spacing } from '@/constants/theme';
 import { useTheme } from '@/hooks/use-theme';
 
+type NombreIcono = ComponentProps<typeof Ionicons>['name'];
+
 type TextFieldProps = {
   label: string;
   value: string;
   onChangeText: (text: string) => void;
-  icon?: string;
+  icon?: NombreIcono;
   error?: string;
   secureTextEntry?: boolean;
   onBlur?: () => void;
@@ -39,11 +42,7 @@ export function TextField({
     <View style={styles.wrapper}>
       <ThemedText type="caption">{label}</ThemedText>
       <View style={[styles.field, { borderColor: colorBorde, backgroundColor: theme.card }]}>
-        {icon ? (
-          <ThemedText type="small" themeColor="textSecondary" style={styles.icon}>
-            {icon}
-          </ThemedText>
-        ) : null}
+        {icon ? <Ionicons name={icon} size={20} color={theme.textSecondary} /> : null}
         <TextInput
           style={[styles.input, { color: theme.text }]}
           value={value}
@@ -65,9 +64,11 @@ export function TextField({
             accessibilityRole="button"
             accessibilityLabel={oculto ? 'Mostrar contraseña' : 'Ocultar contraseña'}
             style={styles.toggle}>
-            <ThemedText type="smallBold" themeColor="primary">
-              {oculto ? 'Mostrar' : 'Ocultar'}
-            </ThemedText>
+            <Ionicons
+              name={oculto ? 'eye-outline' : 'eye-off-outline'}
+              size={22}
+              color={theme.textSecondary}
+            />
           </Pressable>
         ) : null}
       </View>
@@ -93,17 +94,12 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     gap: Spacing.two,
   },
-  icon: {
-    width: 20,
-    textAlign: 'center',
-  },
   input: {
     flex: 1,
     fontSize: 16,
     paddingVertical: Spacing.two,
   },
   toggle: {
-    minWidth: 56,
-    alignItems: 'flex-end',
+    paddingLeft: Spacing.one,
   },
 });

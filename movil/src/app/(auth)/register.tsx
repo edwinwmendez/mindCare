@@ -62,7 +62,12 @@ function IndicadorFortaleza({ password }: { password: string }) {
         ))}
       </View>
       <ThemedText type="caption" style={{ color }}>
-        Seguridad: {etiqueta}
+        Fortaleza de la contraseña: {etiqueta}
+      </ThemedText>
+      <ThemedText
+        type="caption"
+        themeColor={password.length >= 8 ? 'success' : 'textSecondary'}>
+        {password.length >= 8 ? '✓' : '○'} Mínimo 8 caracteres
       </ThemedText>
     </View>
   );
@@ -84,6 +89,7 @@ export default function RegisterScreen() {
   });
 
   const password = watch('password');
+  const confirmar = watch('confirmar');
 
   const onSubmit = async (data: RegisterForm) => {
     setErrorGeneral(null);
@@ -104,11 +110,11 @@ export default function RegisterScreen() {
       <ScreenContainer contentStyle={styles.content}>
         <AuthHeader
           titulo="Crear cuenta"
-          subtitulo="Crea tu cuenta para empezar a cuidar tu bienestar."
+          subtitulo="Únete a MindCare y da el primer paso hacia tu bienestar."
         />
 
         <View style={styles.form}>
-          {exito ? <Aviso tone="success">Revisa tu correo para confirmar tu cuenta.</Aviso> : null}
+          {exito ? <Aviso tone="success">Cuenta creada. Revisa tu correo para confirmar.</Aviso> : null}
 
           <Controller
             control={control}
@@ -116,7 +122,7 @@ export default function RegisterScreen() {
             render={({ field: { value, onChange, onBlur } }) => (
               <TextField
                 label="Nombre completo"
-                icon="👤"
+                icon="person-outline"
                 value={value}
                 onChangeText={onChange}
                 onBlur={onBlur}
@@ -137,7 +143,7 @@ export default function RegisterScreen() {
             render={({ field: { value, onChange, onBlur } }) => (
               <TextField
                 label="Correo electrónico"
-                icon="✉"
+                icon="mail-outline"
                 value={value}
                 onChangeText={onChange}
                 onBlur={onBlur}
@@ -159,7 +165,7 @@ export default function RegisterScreen() {
             render={({ field: { value, onChange, onBlur } }) => (
               <TextField
                 label="Contraseña"
-                icon="🔒"
+                icon="lock-closed-outline"
                 value={value}
                 onChangeText={onChange}
                 onBlur={onBlur}
@@ -183,7 +189,7 @@ export default function RegisterScreen() {
             render={({ field: { value, onChange, onBlur } }) => (
               <TextField
                 label="Confirmar contraseña"
-                icon="🔒"
+                icon="lock-closed-outline"
                 value={value}
                 onChangeText={onChange}
                 onBlur={onBlur}
@@ -198,6 +204,12 @@ export default function RegisterScreen() {
               />
             )}
           />
+
+          {confirmar.length > 0 && password === confirmar ? (
+            <ThemedText type="caption" themeColor="success">
+              ✓ Las contraseñas coinciden
+            </ThemedText>
+          ) : null}
 
           {errorGeneral ? <Aviso tone="error">{errorGeneral}</Aviso> : null}
 

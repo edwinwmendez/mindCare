@@ -6,6 +6,7 @@ import { KeyboardAvoidingView, Platform, Pressable, StyleSheet, View } from 'rea
 import { z } from 'zod';
 
 import { AuthHeader } from '@/components/auth-header';
+import { GoogleLogo } from '@/components/google-logo';
 import { ThemedText } from '@/components/themed-text';
 import { Aviso } from '@/components/ui/aviso';
 import { Button } from '@/components/ui/button';
@@ -24,8 +25,9 @@ type LoginForm = z.infer<typeof loginSchema>;
 
 export default function LoginScreen() {
   const theme = useTheme();
-  const { signIn } = useAuth();
+  const { signIn, signInWithGoogle } = useAuth();
   const [errorGeneral, setErrorGeneral] = useState<string | null>(null);
+  const [googleLoading, setGoogleLoading] = useState(false);
 
   const {
     control,
@@ -43,23 +45,33 @@ export default function LoginScreen() {
     if (error) setErrorGeneral(error);
   };
 
+  const onGoogle = async () => {
+    setErrorGeneral(null);
+    setGoogleLoading(true);
+    const { error } = await signInWithGoogle();
+    setGoogleLoading(false);
+    if (error) setErrorGeneral(error);
+  };
+
   return (
     <KeyboardAvoidingView style={styles.flex} behavior={Platform.OS === 'ios' ? 'padding' : undefined}>
       <ScreenContainer contentStyle={styles.content}>
         <AuthHeader
           titulo="Iniciar sesión"
-          subtitulo="Bienvenido de nuevo. Cuida tu bienestar, un paso a la vez."
+          subtitulo="Nos alegra verte de nuevo."
           tagline
         />
 
         <View style={styles.form}>
+          {errorGeneral ? <Aviso tone="error">{errorGeneral}</Aviso> : null}
+
           <Controller
             control={control}
             name="correo"
             render={({ field: { value, onChange, onBlur } }) => (
               <TextField
                 label="Correo electrónico"
-                icon="✉"
+                icon="mail-outline"
                 value={value}
                 onChangeText={onChange}
                 onBlur={onBlur}
@@ -81,7 +93,7 @@ export default function LoginScreen() {
             render={({ field: { value, onChange, onBlur } }) => (
               <TextField
                 label="Contraseña"
-                icon="🔒"
+                icon="lock-closed-outline"
                 value={value}
                 onChangeText={onChange}
                 onBlur={onBlur}
@@ -104,8 +116,6 @@ export default function LoginScreen() {
             <ThemedText type="linkPrimary">¿Olvidaste tu contraseña?</ThemedText>
           </Pressable>
 
-          {errorGeneral ? <Aviso tone="error">{errorGeneral}</Aviso> : null}
-
           <Button label="Ingresar" loading={isSubmitting} onPress={handleSubmit(onSubmit)} />
 
           <View style={styles.separator}>
@@ -116,8 +126,13 @@ export default function LoginScreen() {
             <View style={[styles.line, { backgroundColor: theme.border }]} />
           </View>
 
-          {/* TODO: implementar OAuth de Google (HU02). Por ahora solo es UI. */}
-          <Button variant="secondary" label="Continuar con Google" />
+          <Button
+            variant="secondary"
+            label="Continuar con Google"
+            loading={googleLoading}
+            onPress={onGoogle}
+            icon={<GoogleLogo size={18} />}
+          />
 
           <View style={styles.footer}>
             <ThemedText type="small" themeColor="textSecondary">

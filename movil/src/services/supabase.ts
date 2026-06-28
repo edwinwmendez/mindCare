@@ -27,22 +27,23 @@ export const supabase = createClient(supabaseUrl, supabaseAnonKey, {
 
 // ─── Tipos del modelo de datos (8 entidades del PA3) ───────────────────────
 
+// NOTA: estos tipos reflejan el esquema REAL de la BD (verificado en Supabase).
+// `usuarios.id` y `perfiles.id` son el mismo UUID que `auth.users.id` (auth.uid()).
 export type Usuario = {
-  id_usuario: string;
+  id: string;
   correo: string;
   fecha_registro: string;
-  auth_uid: string;
 };
 
 export type Perfil = {
-  id_perfil: string;
-  id_usuario: string;
-  nombre: string;
+  id: string;
+  nombre: string | null;
   edad: number | null;
   objetivos: string | null;
   url_avatar: string | null;
   preferencias: Record<string, unknown> | null;
   estado_hoy: string | null;
+  actualizado_en: string | null;
 };
 
 export type Sesion = {

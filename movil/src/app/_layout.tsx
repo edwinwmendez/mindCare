@@ -20,11 +20,18 @@ function RootNavigator() {
     <Stack screenOptions={{ headerShown: false }}>
       <Stack.Protected guard={!!session}>
         <Stack.Screen name="(tabs)" />
+        <Stack.Screen name="conversacion" />
+        <Stack.Screen name="ejercicios" />
+        <Stack.Screen name="ejercicio" />
+        <Stack.Screen name="historial" />
+        <Stack.Screen name="progreso" />
         <Stack.Screen name="chat-prueba" />
       </Stack.Protected>
       <Stack.Protected guard={!session}>
         <Stack.Screen name="(auth)" />
       </Stack.Protected>
+      {/* Accesible en cualquier estado: se abre desde el enlace de recuperación. */}
+      <Stack.Screen name="reset-password" />
     </Stack>
   );
 }

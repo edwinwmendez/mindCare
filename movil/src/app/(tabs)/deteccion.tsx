@@ -1,155 +1,321 @@
-import { StyleSheet, View } from 'react-native';
+import { router } from 'expo-router';
+import { useState } from 'react';
+import { ActivityIndicator, Pressable, StyleSheet, View } from 'react-native';
 
 import { ThemedText } from '@/components/themed-text';
+import { Aviso } from '@/components/ui/aviso';
 import { Button } from '@/components/ui/button';
 import { Card } from '@/components/ui/card';
 import { ScreenContainer } from '@/components/ui/screen-container';
 import { brandColors, Radius, Spacing } from '@/constants/theme';
+import { useAuth } from '@/hooks/use-auth';
+import { useTheme } from '@/hooks/use-theme';
+import { supabase } from '@/services/supabase';
+import { calcularGAD7, PREGUNTAS_GAD7 } from '@/utils/gad7';
+import { calcularPHQ9, NivelRiesgo, OPCIONES_LIKERT, PREGUNTAS_PHQ9 } from '@/utils/phq9';
 
-const likertOptions = [
-  { label: 'Nunca', color: brandColors.catGeneral },
-  { label: 'Algunos días', color: '#FFF2C4' },
-  { label: 'Más de la mitad de los días', color: '#FFE2CB' },
-  { label: 'Casi todos los días', color: '#FFDAD8' },
-];
+type Tipo = 'PHQ-9' | 'GAD-7';
+type Fase = 'seleccion' | 'cuestionario' | 'resultado';
+type Resultado = { puntuacion: number; nivel: NivelRiesgo; requiereDerivar: boolean };
+
+const TESTS: Record<
+  Tipo,
+  { titulo: string; descripcion: string; preguntas: readonly string[]; calcular: (r: number[]) => Resultado }
+> = {
+  'PHQ-9': {
+    titulo: 'Evaluación de depresión',
+    descripcion: 'PHQ-9 · 9 preguntas sobre tu ánimo en las últimas 2 semanas.',
+    preguntas: PREGUNTAS_PHQ9,
+    calcular: (r) => {
+      const res = calcularPHQ9(r);
+      return { puntuacion: res.puntuacion, nivel: res.nivel, requiereDerivar: res.requiereDerivar };
+    },
+  },
+  'GAD-7': {
+    titulo: 'Evaluación de ansiedad',
+    descripcion: 'GAD-7 · 7 preguntas sobre tu ansiedad en las últimas 2 semanas.',
+    preguntas: PREGUNTAS_GAD7,
+    calcular: calcularGAD7,
+  },
+};
+
+const COLOR_NIVEL: Record<NivelRiesgo, string> = {
+  Mínimo: brandColors.riskMinimo,
+  Leve: brandColors.riskLeve,
+  Moderado: brandColors.riskModerado,
+  Alto: brandColors.riskSevero,
+  Severo: brandColors.riskSevero,
+};
+
+function mensajeNivel(nivel: NivelRiesgo): string {
+  switch (nivel) {
+    case 'Mínimo':
+      return 'Tus respuestas sugieren un malestar mínimo. ¡Sigue cuidándote!';
+    case 'Leve':
+      return 'Hay señales leves. Pequeños hábitos de bienestar pueden ayudarte mucho.';
+    case 'Moderado':
+      return 'Hay un malestar moderado. Apóyate en MindCare y en las personas de tu entorno.';
+    case 'Alto':
+      return 'El malestar es alto. Te sugerimos buscar acompañamiento profesional.';
+    case 'Severo':
+      return 'El malestar es severo. Es importante que busques ayuda profesional pronto.';
+  }
+}
 
 export default function DetectionScreen() {
-  return (
-    <ScreenContainer contentStyle={styles.screenContent}>
-      <View style={styles.headerBar}>
-        <View style={styles.circleButton}>
-          <ThemedText type="sectionTitle" style={styles.headerIcon}>
-            ‹
+  const theme = useTheme();
+  const { user } = useAuth();
+  const [fase, setFase] = useState<Fase>('seleccion');
+  const [tipo, setTipo] = useState<Tipo>('PHQ-9');
+  const [respuestas, setRespuestas] = useState<number[]>([]);
+  const [indice, setIndice] = useState(0);
+  const [resultado, setResultado] = useState<Resultado | null>(null);
+  const [guardando, setGuardando] = useState(false);
+  const [errorGuardar, setErrorGuardar] = useState<string | null>(null);
+
+  const test = TESTS[tipo];
+
+  const iniciar = (t: Tipo) => {
+    setTipo(t);
+    setRespuestas(new Array(TESTS[t].preguntas.length).fill(-1));
+    setIndice(0);
+    setResultado(null);
+    setErrorGuardar(null);
+    setFase('cuestionario');
+  };
+
+  const responder = (valor: number) => {
+    setRespuestas((prev) => prev.map((v, i) => (i === indice ? valor : v)));
+  };
+
+  const guardarEvaluacion = async (res: Resultado) => {
+    if (!user) return;
+    setGuardando(true);
+    setErrorGuardar(null);
+    const { data, error } = await supabase
+      .from('evaluaciones')
+      .insert({
+        id_usuario: user.id,
+        tipo,
+        puntuacion: res.puntuacion,
+        nivel_riesgo: res.nivel,
+        requiere_derivacion: res.requiereDerivar,
+      })
+      .select('id_evaluacion')
+      .single();
+
+    if (error || !data) {
+      setErrorGuardar('No pudimos guardar tu evaluación, pero aquí está tu resultado.');
+    } else if (res.requiereDerivar) {
+      await supabase.from('derivaciones').insert({
+        id_usuario: user.id,
+        id_evaluacion: data.id_evaluacion,
+        recurso: 'Línea 113 Salud (opción 5) · 24/7 · Perú',
+        motivo: `Resultado ${tipo}: ${res.nivel} (${res.puntuacion} pts)`,
+        estado: 'pendiente',
+      });
+    }
+    setGuardando(false);
+  };
+
+  const avanzar = () => {
+    if (indice < test.preguntas.length - 1) {
+      setIndice(indice + 1);
+      return;
+    }
+    const res = test.calcular(respuestas);
+    setResultado(res);
+    setFase('resultado');
+    void guardarEvaluacion(res);
+  };
+
+  if (fase === 'seleccion') {
+    return (
+      <ScreenContainer contentStyle={styles.content}>
+        <View style={styles.darkHeader}>
+          <ThemedText type="subtitle" style={styles.headerTitle}>
+            Detección
+          </ThemedText>
+          <ThemedText type="small" style={styles.headerSubtitle}>
+            Cuestionarios breves y confidenciales para conocer cómo estás.
           </ThemedText>
         </View>
-        <ThemedText type="sectionTitle" style={styles.headerTitle}>
-          Cuestionario de bienestar
-        </ThemedText>
-        <View style={styles.circleButton}>
-          <ThemedText type="smallBold" style={styles.headerIconSmall}>
-            ♧
-          </ThemedText>
-        </View>
-      </View>
 
-      <View style={styles.progressSection}>
-        <View style={styles.progressHeader}>
-          <ThemedText type="smallBold">Pregunta 3 de 9</ThemedText>
-          <View style={styles.percentPill}>
-            <ThemedText type="smallBold" style={styles.percentText}>
-              33%
-            </ThemedText>
-          </View>
-        </View>
-        <View style={styles.progressTrack}>
-          <View style={styles.progressFill} />
-        </View>
-      </View>
-
-      <Card variant="soft" style={styles.infoCard}>
-        <View style={styles.infoIcon}>
-          <ThemedText type="subtitle" style={styles.infoIconText}>
-            ♡
-          </ThemedText>
-        </View>
-        <View style={styles.infoTextWrapper}>
-          <ThemedText type="smallBold">Tu bienestar importa</ThemedText>
-          <ThemedText type="caption" themeColor="textSecondary">
-            Este cuestionario es confidencial y nos ayuda a conocerte mejor para brindarte apoyo.
-          </ThemedText>
-        </View>
-      </Card>
-
-      <Card style={styles.questionCard}>
-        <View style={styles.questionHeader}>
-          <View style={styles.questionNumber}>
-            <ThemedText type="smallBold" style={styles.questionNumberText}>
-              3
-            </ThemedText>
-          </View>
-          <ThemedText type="sectionTitle" style={styles.questionText}>
-            Durante las últimas 2 semanas, ¿con qué frecuencia te has sentido nervioso, ansioso o
-            al límite?
-          </ThemedText>
-        </View>
-
-        <View style={styles.optionsList}>
-          {likertOptions.map((option) => (
-            <View key={option.label} style={styles.optionRow}>
-              <View style={[styles.optionIcon, { backgroundColor: option.color }]}> 
-                <ThemedText type="smallBold" style={styles.optionIconText}>
-                  □
-                </ThemedText>
-              </View>
-              <ThemedText type="smallBold" style={styles.optionLabel}>
-                {option.label}
-              </ThemedText>
-              <View style={styles.radioOuter} />
-            </View>
-          ))}
-        </View>
-
-        <View style={styles.warningBox}>
-          <View style={styles.warningIcon}>
-            <ThemedText type="smallBold" style={styles.warningIconText}>
-              !
-            </ThemedText>
-          </View>
-          <View style={styles.warningTextWrapper}>
-            <ThemedText type="caption" style={styles.warningTitle}>
-              Selecciona una opción para continuar
-            </ThemedText>
+        <ThemedText type="sectionTitle">Elige una evaluación</ThemedText>
+        {(Object.keys(TESTS) as Tipo[]).map((t) => (
+          <Pressable
+            key={t}
+            onPress={() => iniciar(t)}
+            accessibilityRole="button"
+            accessibilityLabel={TESTS[t].titulo}
+            style={[styles.testCard, { borderColor: theme.border, backgroundColor: theme.card }]}>
+            <ThemedText type="smallBold">{TESTS[t].titulo}</ThemedText>
             <ThemedText type="caption" themeColor="textSecondary">
-              No puedes avanzar sin responder esta pregunta.
+              {TESTS[t].descripcion}
+            </ThemedText>
+          </Pressable>
+        ))}
+
+        <Aviso tone="info">
+          Esto no es un diagnóstico. Es una herramienta de orientación; si necesitas ayuda urgente,
+          contacta a un profesional.
+        </Aviso>
+      </ScreenContainer>
+    );
+  }
+
+  if (fase === 'cuestionario') {
+    const total = test.preguntas.length;
+    const actual = respuestas[indice];
+    const respondida = actual >= 0;
+    const porcentaje = Math.round(((indice + 1) / total) * 100);
+
+    return (
+      <ScreenContainer contentStyle={styles.content}>
+        <Pressable
+          onPress={() => setFase('seleccion')}
+          hitSlop={8}
+          accessibilityRole="button"
+          accessibilityLabel="Cancelar evaluación"
+          style={styles.cancelar}>
+          <ThemedText type="linkPrimary">✕ Cancelar evaluación</ThemedText>
+        </Pressable>
+
+        <View style={styles.progressHeader}>
+          <ThemedText type="smallBold">
+            Pregunta {indice + 1} de {total}
+          </ThemedText>
+          <View style={styles.percentPill}>
+            <ThemedText type="smallBold" style={{ color: theme.primary }}>
+              {porcentaje}%
             </ThemedText>
           </View>
         </View>
-      </Card>
+        <View style={[styles.progressTrack, { backgroundColor: theme.backgroundElement }]}>
+          <View style={[styles.progressFill, { width: `${porcentaje}%`, backgroundColor: theme.primary }]} />
+        </View>
 
-      <View style={styles.navigationRow}>
-        <Button label="← Anterior" variant="secondary" style={styles.navButton} />
-        <Button label="Siguiente →" style={styles.navButton} />
-      </View>
+        <Card style={styles.questionCard}>
+          <ThemedText type="sectionTitle">{test.preguntas[indice]}</ThemedText>
+          <View style={styles.optionsList}>
+            {OPCIONES_LIKERT.map((op) => {
+              const sel = actual === op.valor;
+              return (
+                <Pressable
+                  key={op.valor}
+                  onPress={() => responder(op.valor)}
+                  accessibilityRole="radio"
+                  accessibilityState={{ selected: sel }}
+                  style={[styles.optionRow, { borderColor: sel ? theme.primary : theme.border }]}>
+                  <ThemedText type="smallBold" style={styles.optionLabel}>
+                    {op.etiqueta}
+                  </ThemedText>
+                  <View style={[styles.radio, { borderColor: sel ? theme.primary : theme.border }]}>
+                    {sel ? <View style={[styles.radioDot, { backgroundColor: theme.primary }]} /> : null}
+                  </View>
+                </Pressable>
+              );
+            })}
+          </View>
+        </Card>
 
-      <View style={styles.privacyPill}>
-        <ThemedText type="caption" themeColor="textSecondary">
-          🔒 Tu información está protegida y es 100% confidencial.
+        <View style={styles.navRow}>
+          <Button
+            variant="secondary"
+            label="← Anterior"
+            style={styles.navBtn}
+            disabled={indice === 0}
+            onPress={() => setIndice(indice - 1)}
+          />
+          <Button
+            label={indice === total - 1 ? 'Ver resultado' : 'Siguiente →'}
+            style={styles.navBtn}
+            disabled={!respondida}
+            onPress={avanzar}
+          />
+        </View>
+      </ScreenContainer>
+    );
+  }
+
+  const color = resultado ? COLOR_NIVEL[resultado.nivel] : theme.primary;
+
+  return (
+    <ScreenContainer contentStyle={styles.content}>
+      <View style={styles.darkHeader}>
+        <ThemedText type="subtitle" style={styles.headerTitle}>
+          Tu resultado
+        </ThemedText>
+        <ThemedText type="small" style={styles.headerSubtitle}>
+          {tipo === 'PHQ-9' ? 'Evaluación de depresión' : 'Evaluación de ansiedad'}
         </ThemedText>
       </View>
+
+      {guardando ? <ActivityIndicator color={theme.primary} /> : null}
+      {errorGuardar ? <Aviso tone="error">{errorGuardar}</Aviso> : null}
+
+      <Card style={styles.resultCard}>
+        <View style={[styles.scoreCircle, { borderColor: color }]}>
+          <ThemedText type="title" style={{ color }}>
+            {resultado?.puntuacion}
+          </ThemedText>
+          <ThemedText type="caption" themeColor="textSecondary">
+            puntos
+          </ThemedText>
+        </View>
+        <View style={[styles.nivelPill, { backgroundColor: `${color}22` }]}>
+          <ThemedText type="smallBold" style={{ color }}>
+            Nivel: {resultado?.nivel}
+          </ThemedText>
+        </View>
+        <ThemedText type="small" themeColor="textSecondary" style={styles.resultMessage}>
+          {resultado ? mensajeNivel(resultado.nivel) : ''}
+        </ThemedText>
+      </Card>
+
+      {resultado?.requiereDerivar ? (
+        <Card variant="soft" style={styles.derivCard}>
+          <ThemedText type="sectionTitle" style={{ color: theme.error }}>
+            Te recomendamos apoyo profesional
+          </ThemedText>
+          <ThemedText type="small" themeColor="textSecondary">
+            Tus respuestas sugieren que hablar con un profesional puede ayudarte. No estás solo/a.
+          </ThemedText>
+          <ThemedText type="smallBold">Línea 113 Salud (opción 5) · 24/7 · Perú</ThemedText>
+          <ThemedText type="caption" themeColor="textSecondary">
+            Si estás en peligro inmediato, llama a emergencias.
+          </ThemedText>
+        </Card>
+      ) : null}
+
+      <Button variant="secondary" label="Hacer otra evaluación" onPress={() => setFase('seleccion')} />
+      <Button label="Volver al inicio" onPress={() => router.push('/')} />
     </ScreenContainer>
   );
 }
 
 const styles = StyleSheet.create({
-  screenContent: {
+  content: {
     gap: Spacing.four,
   },
-  headerBar: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    justifyContent: 'space-between',
-  },
-  circleButton: {
-    width: 42,
-    height: 42,
-    borderRadius: Radius.pill,
-    backgroundColor: '#EAF4F6',
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-  headerIcon: {
-    color: brandColors.primary,
-    fontSize: 28,
-  },
-  headerIconSmall: {
-    color: brandColors.primary,
+  darkHeader: {
+    backgroundColor: brandColors.brandDark,
+    borderRadius: Radius.xl,
+    paddingHorizontal: Spacing.four,
+    paddingVertical: Spacing.six,
+    gap: Spacing.two,
   },
   headerTitle: {
-    textAlign: 'center',
-    flex: 1,
+    color: '#FFFFFF',
   },
-  progressSection: {
-    gap: Spacing.two,
+  headerSubtitle: {
+    color: 'rgba(255,255,255,0.74)',
+  },
+  testCard: {
+    borderWidth: 1,
+    borderRadius: Radius.lg,
+    padding: Spacing.four,
+    gap: Spacing.one,
   },
   progressHeader: {
     flexDirection: 'row',
@@ -162,138 +328,77 @@ const styles = StyleSheet.create({
     paddingHorizontal: Spacing.three,
     paddingVertical: Spacing.one,
   },
-  percentText: {
-    color: brandColors.primary,
-  },
   progressTrack: {
     height: 8,
     borderRadius: Radius.pill,
-    backgroundColor: '#E8EEF0',
     overflow: 'hidden',
   },
   progressFill: {
-    width: '33%',
     height: '100%',
-    backgroundColor: brandColors.primary,
     borderRadius: Radius.pill,
-  },
-  infoCard: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    gap: Spacing.three,
-  },
-  infoIcon: {
-    width: 62,
-    height: 62,
-    borderRadius: Radius.pill,
-    backgroundColor: '#DDF6F1',
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-  infoIconText: {
-    color: brandColors.primary,
-  },
-  infoTextWrapper: {
-    flex: 1,
-    gap: Spacing.one,
   },
   questionCard: {
     gap: Spacing.four,
-  },
-  questionHeader: {
-    flexDirection: 'row',
-    gap: Spacing.three,
-  },
-  questionNumber: {
-    width: 34,
-    height: 34,
-    borderRadius: Radius.pill,
-    backgroundColor: brandColors.primary,
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-  questionNumberText: {
-    color: '#FFFFFF',
-  },
-  questionText: {
-    flex: 1,
   },
   optionsList: {
     gap: Spacing.two,
   },
   optionRow: {
-    minHeight: 62,
+    minHeight: 58,
     borderWidth: 1,
-    borderColor: '#E7EEF0',
     borderRadius: Radius.md,
     flexDirection: 'row',
     alignItems: 'center',
-    paddingHorizontal: Spacing.three,
-    gap: Spacing.three,
-    backgroundColor: '#FFFFFF',
-  },
-  optionIcon: {
-    width: 40,
-    height: 40,
-    borderRadius: Radius.pill,
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-  optionIconText: {
-    color: brandColors.primary,
+    justifyContent: 'space-between',
+    paddingHorizontal: Spacing.four,
   },
   optionLabel: {
     flex: 1,
   },
-  radioOuter: {
+  radio: {
     width: 22,
     height: 22,
     borderRadius: Radius.pill,
     borderWidth: 2,
-    borderColor: brandColors.primary,
-  },
-  warningBox: {
-    minHeight: 58,
-    borderRadius: Radius.md,
-    backgroundColor: '#FFF0F0',
-    borderWidth: 1,
-    borderColor: '#F3C4C1',
-    padding: Spacing.three,
-    flexDirection: 'row',
-    gap: Spacing.two,
-    alignItems: 'center',
-  },
-  warningIcon: {
-    width: 32,
-    height: 32,
-    borderRadius: Radius.pill,
-    borderWidth: 1,
-    borderColor: brandColors.error,
     alignItems: 'center',
     justifyContent: 'center',
   },
-  warningIconText: {
-    color: brandColors.error,
+  radioDot: {
+    width: 10,
+    height: 10,
+    borderRadius: Radius.pill,
   },
-  warningTextWrapper: {
-    flex: 1,
-  },
-  warningTitle: {
-    color: brandColors.error,
-    fontWeight: '700',
-  },
-  navigationRow: {
+  navRow: {
     flexDirection: 'row',
     gap: Spacing.three,
   },
-  navButton: {
+  navBtn: {
     flex: 1,
   },
-  privacyPill: {
+  resultCard: {
     alignItems: 'center',
-    backgroundColor: '#EAF4F6',
+    gap: Spacing.three,
+  },
+  scoreCircle: {
+    width: 120,
+    height: 120,
     borderRadius: Radius.pill,
-    paddingVertical: Spacing.three,
-    paddingHorizontal: Spacing.three,
+    borderWidth: 6,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  nivelPill: {
+    borderRadius: Radius.pill,
+    paddingHorizontal: Spacing.four,
+    paddingVertical: Spacing.two,
+  },
+  resultMessage: {
+    textAlign: 'center',
+  },
+  derivCard: {
+    gap: Spacing.two,
+  },
+  cancelar: {
+    alignSelf: 'flex-start',
   },
 });

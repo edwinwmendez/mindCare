@@ -1,4 +1,5 @@
-import { ActivityIndicator, Pressable, StyleSheet, type ViewStyle } from 'react-native';
+import { type ReactNode } from 'react';
+import { ActivityIndicator, Pressable, StyleSheet, View, type ViewStyle } from 'react-native';
 
 import { ThemedText } from '@/components/themed-text';
 import { Radius, Spacing } from '@/constants/theme';
@@ -12,6 +13,7 @@ type ButtonProps = {
   loading?: boolean;
   style?: ViewStyle;
   accessibilityLabel?: string;
+  icon?: ReactNode;
 };
 
 export function Button({
@@ -22,6 +24,7 @@ export function Button({
   loading = false,
   style,
   accessibilityLabel,
+  icon,
 }: ButtonProps) {
   const theme = useTheme();
   const isDisabled = disabled || loading;
@@ -48,12 +51,15 @@ export function Button({
       {loading ? (
         <ActivityIndicator color={variant === 'primary' ? '#FFFFFF' : theme.primary} />
       ) : (
-        <ThemedText
-          type="smallBold"
-          style={[styles.label, variant === 'primary' && styles.primaryLabel]}
-          themeColor={variant === 'primary' ? undefined : 'primary'}>
-          {label}
-        </ThemedText>
+        <View style={styles.contenido}>
+          {icon}
+          <ThemedText
+            type="smallBold"
+            style={[styles.label, variant === 'primary' && styles.primaryLabel]}
+            themeColor={variant === 'primary' ? undefined : 'primary'}>
+            {label}
+          </ThemedText>
+        </View>
       )}
     </Pressable>
   );
@@ -66,6 +72,11 @@ const styles = StyleSheet.create({
     paddingHorizontal: Spacing.four,
     alignItems: 'center',
     justifyContent: 'center',
+  },
+  contenido: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: Spacing.two,
   },
   label: {
     textAlign: 'center',

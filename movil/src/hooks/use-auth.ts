@@ -1,4 +1,6 @@
 import type { Session, User } from '@supabase/supabase-js';
+import * as Linking from 'expo-linking';
+import * as WebBrowser from 'expo-web-browser';
 import { useCallback, useEffect, useState } from 'react';
 
 import { supabase } from '@/services/supabase';
@@ -27,6 +29,9 @@ function traducirErrorAuth(mensaje: string): string {
   if (normalizado.includes('user already registered') || normalizado.includes('already been registered')) {
     return 'Este correo ya está registrado. Intenta iniciar sesión.';
   }
+  if (normalizado.includes('different from the old')) {
+    return 'La nueva contraseña debe ser distinta a la anterior.';
+  }
   if (normalizado.includes('password should be at least')) {
     return 'La contraseña es demasiado corta.';
   }
@@ -43,6 +48,33 @@ function traducirErrorAuth(mensaje: string): string {
 }
 
 /**
+ * Extrae la sesión del enlace de retorno del navegador (OAuth). Soporta tanto
+ * el flujo PKCE (?code=...) como el implícito (#access_token=...).
+ */
+async function establecerSesionDesdeUrl(returnedUrl: string): Promise<AuthResult> {
+  const code = new URL(returnedUrl).searchParams.get('code');
+  if (code) {
+    const { error } = await supabase.auth.exchangeCodeForSession(code);
+    return { error: error ? traducirErrorAuth(error.message) : null };
+  }
+
+  const fragmento = returnedUrl.includes('#') ? returnedUrl.split('#')[1] : '';
+  const params = new URLSearchParams(fragmento);
+  const accessToken = params.get('access_token');
+  const refreshToken = params.get('refresh_token') ?? '';
+
+  if (accessToken) {
+    const { error } = await supabase.auth.setSession({
+      access_token: accessToken,
+      refresh_token: refreshToken,
+    });
+    return { error: error ? traducirErrorAuth(error.message) : null };
+  }
+
+  return { error: 'No se pudo completar el acceso con Google.' };
+}
+
+/**
  * Hook de autenticación de MindCare. Centraliza la sesión de Supabase Auth
  * y expone las acciones de auth. Reacciona a cambios de sesión vía
  * onAuthStateChange para mantener `session` siempre actualizada.
@@ -50,6 +82,9 @@ function traducirErrorAuth(mensaje: string): string {
 export function useAuth() {
   const [session, setSession] = useState<Session | null>(null);
   const [loading, setLoading] = useState(true);
+  // `recovery` es true mientras el usuario llega por el enlace de recuperación
+  // de contraseña (evento PASSWORD_RECOVERY) y aún no fijó la nueva.
+  const [recovery, setRecovery] = useState(false);
 
   useEffect(() => {
     let activo = true;
@@ -62,9 +97,11 @@ export function useAuth() {
 
     const {
       data: { subscription },
-    } = supabase.auth.onAuthStateChange((_evento, nuevaSesion) => {
+    } = supabase.auth.onAuthStateChange((evento, nuevaSesion) => {
       setSession(nuevaSesion);
       setLoading(false);
+      if (evento === 'PASSWORD_RECOVERY') setRecovery(true);
+      if (evento === 'SIGNED_OUT') setRecovery(false);
     });
 
     return () => {
@@ -82,16 +119,43 @@ export function useAuth() {
     const { error } = await supabase.auth.signUp({
       email,
       password,
-      // El nombre viaja como metadata para que el trigger de la BD lo use al
-      // crear la fila en PERFILES. Si el trigger no lo lee, queda disponible
-      // en raw_user_meta_data para vincularlo luego.
+      // El nombre viaja como metadata para que el trigger handle_new_perfil
+      // lo use al crear la fila en PERFILES (raw_user_meta_data->>'nombre').
       options: { data: { nombre } },
     });
     return { error: error ? traducirErrorAuth(error.message) : null };
   }, []);
 
+  const signInWithGoogle = useCallback(async (): Promise<AuthResult> => {
+    try {
+      const redirectTo = Linking.createURL('/');
+      const { data, error } = await supabase.auth.signInWithOAuth({
+        provider: 'google',
+        options: { redirectTo, skipBrowserRedirect: true },
+      });
+      if (error) return { error: traducirErrorAuth(error.message) };
+      if (!data?.url) return { error: 'No se pudo iniciar el acceso con Google.' };
+
+      const resultado = await WebBrowser.openAuthSessionAsync(data.url, redirectTo);
+      // El usuario cerró el navegador sin completar: no es un error que mostrar.
+      if (resultado.type !== 'success' || !resultado.url) return { error: null };
+
+      return establecerSesionDesdeUrl(resultado.url);
+    } catch (err) {
+      return { error: traducirErrorAuth(String(err)) };
+    }
+  }, []);
+
   const resetPassword = useCallback(async (email: string): Promise<AuthResult> => {
-    const { error } = await supabase.auth.resetPasswordForEmail(email);
+    const { error } = await supabase.auth.resetPasswordForEmail(email, {
+      redirectTo: Linking.createURL('/reset-password'),
+    });
+    return { error: error ? traducirErrorAuth(error.message) : null };
+  }, []);
+
+  const updatePassword = useCallback(async (password: string): Promise<AuthResult> => {
+    const { error } = await supabase.auth.updateUser({ password });
+    if (!error) setRecovery(false);
     return { error: error ? traducirErrorAuth(error.message) : null };
   }, []);
 
@@ -104,9 +168,12 @@ export function useAuth() {
     session,
     user: (session?.user ?? null) as User | null,
     loading,
+    recovery,
     signIn,
     signUp,
+    signInWithGoogle,
     signOut,
     resetPassword,
+    updatePassword,
   };
 }
