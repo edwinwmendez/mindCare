@@ -6,6 +6,7 @@ import { ThemedText } from '@/components/themed-text';
 import { Aviso } from '@/components/ui/aviso';
 import { Button } from '@/components/ui/button';
 import { Card } from '@/components/ui/card';
+import { ResultadoEvaluacion } from '@/components/resultado-evaluacion';
 import { ScreenContainer } from '@/components/ui/screen-container';
 import { brandColors, Radius, Spacing } from '@/constants/theme';
 import { useAuth } from '@/hooks/use-auth';
@@ -38,29 +39,6 @@ const TESTS: Record<
     calcular: calcularGAD7,
   },
 };
-
-const COLOR_NIVEL: Record<NivelRiesgo, string> = {
-  Mínimo: brandColors.riskMinimo,
-  Leve: brandColors.riskLeve,
-  Moderado: brandColors.riskModerado,
-  Alto: brandColors.riskSevero,
-  Severo: brandColors.riskSevero,
-};
-
-function mensajeNivel(nivel: NivelRiesgo): string {
-  switch (nivel) {
-    case 'Mínimo':
-      return 'Tus respuestas sugieren un malestar mínimo. ¡Sigue cuidándote!';
-    case 'Leve':
-      return 'Hay señales leves. Pequeños hábitos de bienestar pueden ayudarte mucho.';
-    case 'Moderado':
-      return 'Hay un malestar moderado. Apóyate en MindCare y en las personas de tu entorno.';
-    case 'Alto':
-      return 'El malestar es alto. Te sugerimos buscar acompañamiento profesional.';
-    case 'Severo':
-      return 'El malestar es severo. Es importante que busques ayuda profesional pronto.';
-  }
-}
 
 export default function DetectionScreen() {
   const theme = useTheme();
@@ -238,8 +216,6 @@ export default function DetectionScreen() {
     );
   }
 
-  const color = resultado ? COLOR_NIVEL[resultado.nivel] : theme.primary;
-
   return (
     <ScreenContainer contentStyle={styles.content}>
       <View style={styles.darkHeader}>
@@ -254,47 +230,13 @@ export default function DetectionScreen() {
       {guardando ? <ActivityIndicator color={theme.primary} /> : null}
       {errorGuardar ? <Aviso tone="error">{errorGuardar}</Aviso> : null}
 
-      <Card style={styles.resultCard}>
-        <View style={[styles.scoreCircle, { borderColor: color }]}>
-          <ThemedText type="title" style={{ color }}>
-            {resultado?.puntuacion}
-          </ThemedText>
-          <ThemedText type="caption" themeColor="textSecondary">
-            puntos
-          </ThemedText>
-        </View>
-        <View style={[styles.nivelPill, { backgroundColor: `${color}22` }]}>
-          <ThemedText type="smallBold" style={{ color }}>
-            Nivel: {resultado?.nivel}
-          </ThemedText>
-        </View>
-        <ThemedText type="small" themeColor="textSecondary" style={styles.resultMessage}>
-          {resultado ? mensajeNivel(resultado.nivel) : ''}
-        </ThemedText>
-      </Card>
-
-      {resultado?.requiereDerivar ? (
-        <Card variant="soft" style={styles.derivCard}>
-          <ThemedText type="sectionTitle" style={{ color: theme.error }}>
-            Te recomendamos apoyo profesional
-          </ThemedText>
-          <ThemedText type="small" themeColor="textSecondary">
-            Tus respuestas sugieren que hablar con un profesional puede ayudarte. No estás solo/a.
-          </ThemedText>
-          <ThemedText type="smallBold">Recursos de ayuda en Perú</ThemedText>
-          <ThemedText type="small" themeColor="textSecondary">
-            • Línea 113 Salud, opción 5 — orientación en salud mental, 24/7 y gratuita.
-          </ThemedText>
-          <ThemedText type="small" themeColor="textSecondary">
-            • Línea 100 (MIMP) — apoyo ante violencia familiar o sexual.
-          </ThemedText>
-          <ThemedText type="small" themeColor="textSecondary">
-            • Emergencias: 106 (SAMU) o 105 (Policía).
-          </ThemedText>
-          <ThemedText type="caption" themeColor="textSecondary">
-            Si estás en peligro inmediato, busca ayuda ahora mismo.
-          </ThemedText>
-        </Card>
+      {resultado ? (
+        <ResultadoEvaluacion
+          tipo={tipo}
+          puntuacion={resultado.puntuacion}
+          nivel={resultado.nivel}
+          requiereDerivar={resultado.requiereDerivar}
+        />
       ) : null}
 
       <Button variant="secondary" label="Hacer otra evaluación" onPress={() => setFase('seleccion')} />
@@ -383,29 +325,6 @@ const styles = StyleSheet.create({
   },
   navBtn: {
     flex: 1,
-  },
-  resultCard: {
-    alignItems: 'center',
-    gap: Spacing.three,
-  },
-  scoreCircle: {
-    width: 120,
-    height: 120,
-    borderRadius: Radius.pill,
-    borderWidth: 6,
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-  nivelPill: {
-    borderRadius: Radius.pill,
-    paddingHorizontal: Spacing.four,
-    paddingVertical: Spacing.two,
-  },
-  resultMessage: {
-    textAlign: 'center',
-  },
-  derivCard: {
-    gap: Spacing.two,
   },
   cancelar: {
     alignSelf: 'flex-start',
